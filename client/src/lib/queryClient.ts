@@ -29,7 +29,30 @@ export const getQueryFn: <T>(options: {
 }) => QueryFunction<T> =
   ({ on401: unauthorizedBehavior }) =>
   async ({ queryKey }) => {
-    const res = await fetch(queryKey.join("/") as string, {
+    let url = "";
+    
+    if (typeof queryKey[0] === "string") {
+      url = queryKey[0];
+      
+      if (queryKey.length > 1 && typeof queryKey[1] === "object" && queryKey[1] !== null) {
+        const params = new URLSearchParams();
+        const paramsObj = queryKey[1] as Record<string, unknown>;
+        Object.entries(paramsObj).forEach(([key, value]) => {
+          if (value !== undefined && value !== null && value !== "") {
+            params.append(key, String(value));
+          }
+        });
+        if (params.toString()) {
+          url += `?${params.toString()}`;
+        }
+      } else if (queryKey.length > 1) {
+        url = queryKey.join("/");
+      }
+    } else {
+      url = queryKey.join("/");
+    }
+
+    const res = await fetch(url, {
       credentials: "include",
     });
 
