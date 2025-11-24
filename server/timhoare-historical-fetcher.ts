@@ -194,13 +194,13 @@ export async function fetchTimHoareHistoricalPlayers(): Promise<TransfermarktPla
   
   // Process team sheets for appearances and metadata
   for (const row of teamRows) {
-    if (!row.player_id || !row.player_name || row.type !== 'starting11') continue;
+    if (!row.player_id || !row.player_name) continue;
     
     const playerId = row.player_id;
     const matchId = row.match_id;
     const teamId = row.team_id;
     
-    // Create or update player entry
+    // Create or update player entry (for all players: starters, subs, bench)
     if (!playerMap.has(playerId)) {
       playerMap.set(playerId, {
         id: playerId,
@@ -216,20 +216,25 @@ export async function fetchTimHoareHistoricalPlayers(): Promise<TransfermarktPla
     }
     playerMatchTeams.get(playerId)!.set(matchId, teamId);
     
-    // Increment appearances for this club
-    const teamName = teamMapping.get(teamId);
-    if (teamName) {
-      const player = playerMap.get(playerId)!;
-      if (!player.clubStatsMap.has(teamName)) {
-        player.clubStatsMap.set(teamName, { goals: 0, appearances: 0 });
+    // Only count appearances for starting11 (subs tracked separately)
+    if (row.type === 'starting11') {
+      const teamName = teamMapping.get(teamId);
+      if (teamName) {
+        const player = playerMap.get(playerId)!;
+        if (!player.clubStatsMap.has(teamName)) {
+          player.clubStatsMap.set(teamName, { goals: 0, appearances: 0 });
+        }
+        player.clubStatsMap.get(teamName)!.appearances += 1;
       }
-      player.clubStatsMap.get(teamName)!.appearances += 1;
     }
   }
   
   // Process events for goals (track per club)
+  // Count both regular goals AND penalties as goals
+  const goalEventTypes = ['Goal', 'Penalty Scored'];
+  
   for (const row of eventRows) {
-    if (row.event_type === 'Goal' && row.player_id && row.player_id !== 'NA') {
+    if (goalEventTypes.includes(row.event_type) && row.player_id && row.player_id !== 'NA') {
       const playerId = row.player_id;
       const matchId = row.match_id;
       const teamId = row.team_id;

@@ -258,6 +258,15 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
         // ADD recent season stats (2021-2025) to their career totals
         const existing = playerMap.get(normalizedKey)!;
         
+        // Debug logging for Harry Kane
+        if (p.name.includes('Kane')) {
+          console.log('[FPL Merge DEBUG] Found Kane in FPL:', {
+            fplName: p.name,
+            fplStats: p.clubStats,
+            existingStats: existing.clubStats
+          });
+        }
+        
         // Prefer accented name for display
         if (hasAccents(p.name) && !hasAccents(existing.name)) {
           existing.name = p.name;
@@ -272,6 +281,13 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
         
         // Merge club stats (ADD stats for same clubs, create new entries for new clubs)
         existing.clubStats = mergeClubStats(existing.clubStats, incomingClubStats);
+        
+        // Debug logging for Harry Kane after merge
+        if (p.name.includes('Kane')) {
+          console.log('[FPL Merge DEBUG] Kane after merge:', {
+            finalStats: existing.clubStats
+          });
+        }
         
         mergedCount++;
       } else {
