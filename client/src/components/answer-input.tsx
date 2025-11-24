@@ -90,6 +90,8 @@ export function AnswerInput({ gameId, question, currentPlayer }: AnswerInputProp
     setSelectedPlayer(player);
     setInput(player.name);
     setOpen(false);
+    
+    submitAnswerMutation.mutate(player.name);
   };
 
   return (
@@ -157,21 +159,8 @@ export function AnswerInput({ gameId, question, currentPlayer }: AnswerInputProp
             </Popover>
           </div>
 
-          {selectedPlayer && (
-            <div className="p-4 bg-muted rounded-lg" data-testid="card-selected-player">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="font-semibold">{selectedPlayer.name}</p>
-                  <p className="text-sm text-muted-foreground">
-                    Selected - submit to check answer
-                  </p>
-                </div>
-              </div>
-            </div>
-          )}
-
           <p className="text-xs text-muted-foreground">
-            Press Enter or click send to submit your answer
+            Click a player name to submit your answer
           </p>
         </form>
       </Card>
