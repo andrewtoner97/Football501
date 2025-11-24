@@ -1,0 +1,8809 @@
+[
+  {
+    "id": "hist-alan shearer",
+    "name": "Alan Shearer",
+    "goals": 260,
+    "appearances": 441,
+    "nationality": "England",
+    "clubs": [
+      "Blackburn Rovers",
+      "Newcastle United"
+    ]
+  },
+  {
+    "id": "hist-wayne rooney",
+    "name": "Wayne Rooney",
+    "goals": 208,
+    "appearances": 491,
+    "nationality": "England",
+    "clubs": [
+      "Everton",
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-harry kane",
+    "name": "Harry Kane",
+    "goals": 213,
+    "appearances": 320,
+    "nationality": "England",
+    "clubs": [
+      "Tottenham Hotspur"
+    ]
+  },
+  {
+    "id": "hist-andy cole",
+    "name": "Andy Cole",
+    "goals": 187,
+    "appearances": 414,
+    "nationality": "England",
+    "clubs": [
+      "Newcastle United",
+      "Manchester United",
+      "Blackburn Rovers",
+      "Fulham",
+      "Manchester City",
+      "Portsmouth",
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "hist-sergio aguero",
+    "name": "Sergio Aguero",
+    "goals": 184,
+    "appearances": 275,
+    "nationality": "Argentina",
+    "clubs": [
+      "Manchester City"
+    ]
+  },
+  {
+    "id": "hist-frank lampard",
+    "name": "Frank Lampard",
+    "goals": 177,
+    "appearances": 609,
+    "nationality": "England",
+    "clubs": [
+      "West Ham United",
+      "Chelsea",
+      "Manchester City"
+    ]
+  },
+  {
+    "id": "hist-thierry henry",
+    "name": "Thierry Henry",
+    "goals": 175,
+    "appearances": 258,
+    "nationality": "France",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-robbie fowler",
+    "name": "Robbie Fowler",
+    "goals": 163,
+    "appearances": 379,
+    "nationality": "England",
+    "clubs": [
+      "Liverpool",
+      "Leeds United",
+      "Manchester City",
+      "Blackburn Rovers"
+    ]
+  },
+  {
+    "id": "hist-jermain defoe",
+    "name": "Jermain Defoe",
+    "goals": 162,
+    "appearances": 496,
+    "nationality": "England",
+    "clubs": [
+      "West Ham United",
+      "Tottenham Hotspur",
+      "Portsmouth",
+      "Sunderland",
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "hist-michael owen",
+    "name": "Michael Owen",
+    "goals": 150,
+    "appearances": 326,
+    "nationality": "England",
+    "clubs": [
+      "Liverpool",
+      "Newcastle United",
+      "Manchester United",
+      "Stoke City"
+    ]
+  },
+  {
+    "id": "hist-olivier giroud",
+    "name": "Olivier Giroud",
+    "goals": 73,
+    "appearances": 251,
+    "nationality": "France",
+    "clubs": [
+      "Arsenal",
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-les ferdinand",
+    "name": "Les Ferdinand",
+    "goals": 149,
+    "appearances": 351,
+    "nationality": "England",
+    "clubs": [
+      "Queens Park Rangers",
+      "Newcastle United",
+      "Tottenham Hotspur",
+      "West Ham United",
+      "Leicester City",
+      "Bolton Wanderers"
+    ]
+  },
+  {
+    "id": "hist-teddy sheringham",
+    "name": "Teddy Sheringham",
+    "goals": 146,
+    "appearances": 418,
+    "nationality": "England",
+    "clubs": [
+      "Nottingham Forest",
+      "Tottenham Hotspur",
+      "Manchester United",
+      "Portsmouth",
+      "West Ham United"
+    ]
+  },
+  {
+    "id": "hist-robin van persie",
+    "name": "Robin van Persie",
+    "goals": 144,
+    "appearances": 280,
+    "nationality": "Netherlands",
+    "clubs": [
+      "Arsenal",
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-jamie vardy",
+    "name": "Jamie Vardy",
+    "goals": 142,
+    "appearances": 349,
+    "nationality": "England",
+    "clubs": [
+      "Leicester City"
+    ]
+  },
+  {
+    "id": "hist-jimmy floyd hasselbaink",
+    "name": "Jimmy Floyd Hasselbaink",
+    "goals": 127,
+    "appearances": 288,
+    "nationality": "Netherlands",
+    "clubs": [
+      "Leeds United",
+      "Chelsea",
+      "Middlesbrough",
+      "Charlton Athletic"
+    ]
+  },
+  {
+    "id": "hist-robbie keane",
+    "name": "Robbie Keane",
+    "goals": 126,
+    "appearances": 349,
+    "nationality": "Ireland",
+    "clubs": [
+      "Coventry City",
+      "Leeds United",
+      "Tottenham Hotspur",
+      "Liverpool",
+      "West Ham United",
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "hist-nicolas anelka",
+    "name": "Nicolas Anelka",
+    "goals": 125,
+    "appearances": 364,
+    "nationality": "France",
+    "clubs": [
+      "Arsenal",
+      "Liverpool",
+      "Manchester City",
+      "Bolton Wanderers",
+      "Chelsea",
+      "West Bromwich Albion"
+    ]
+  },
+  {
+    "id": "hist-dwight yorke",
+    "name": "Dwight Yorke",
+    "goals": 123,
+    "appearances": 375,
+    "nationality": "Trinidad and Tobago",
+    "clubs": [
+      "Aston Villa",
+      "Manchester United",
+      "Blackburn Rovers",
+      "Birmingham City",
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "hist-steven gerrard",
+    "name": "Steven Gerrard",
+    "goals": 120,
+    "appearances": 504,
+    "nationality": "England",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "hist-romelu lukaku",
+    "name": "Romelu Lukaku",
+    "goals": 121,
+    "appearances": 278,
+    "nationality": "Belgium",
+    "clubs": [
+      "Chelsea",
+      "West Bromwich Albion",
+      "Everton",
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-mohamed salah",
+    "name": "Mohamed Salah",
+    "goals": 168,
+    "appearances": 281,
+    "nationality": "Egypt",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "hist-didier drogba",
+    "name": "Didier Drogba",
+    "goals": 104,
+    "appearances": 254,
+    "nationality": "Ivory Coast",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-raheem sterling",
+    "name": "Raheem Sterling",
+    "goals": 123,
+    "appearances": 379,
+    "nationality": "England",
+    "clubs": [
+      "Liverpool",
+      "Manchester City",
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-ryan giggs",
+    "name": "Ryan Giggs",
+    "goals": 109,
+    "appearances": 632,
+    "nationality": "Wales",
+    "clubs": [
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-paul scholes",
+    "name": "Paul Scholes",
+    "goals": 107,
+    "appearances": 499,
+    "nationality": "England",
+    "clubs": [
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-david silva",
+    "name": "David Silva",
+    "goals": 77,
+    "appearances": 309,
+    "nationality": "Spain",
+    "clubs": [
+      "Manchester City"
+    ]
+  },
+  {
+    "id": "hist-eden hazard",
+    "name": "Eden Hazard",
+    "goals": 85,
+    "appearances": 245,
+    "nationality": "Belgium",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-yaya toure",
+    "name": "Yaya Toure",
+    "goals": 59,
+    "appearances": 316,
+    "nationality": "Ivory Coast",
+    "clubs": [
+      "Manchester City"
+    ]
+  },
+  {
+    "id": "hist-kevin de bruyne",
+    "name": "Kevin De Bruyne",
+    "goals": 72,
+    "appearances": 267,
+    "nationality": "Belgium",
+    "clubs": [
+      "Chelsea",
+      "Manchester City"
+    ]
+  },
+  {
+    "id": "hist-sadio mane",
+    "name": "Sadio Mane",
+    "goals": 111,
+    "appearances": 269,
+    "nationality": "Senegal",
+    "clubs": [
+      "Southampton",
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "hist-heungmin son",
+    "name": "Heung-Min Son",
+    "goals": 121,
+    "appearances": 314,
+    "nationality": "South Korea",
+    "clubs": [
+      "Tottenham Hotspur"
+    ]
+  },
+  {
+    "id": "hist-erling haaland",
+    "name": "Erling Haaland",
+    "goals": 89,
+    "appearances": 89,
+    "nationality": "Norway",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "hist-dennis bergkamp",
+    "name": "Dennis Bergkamp",
+    "goals": 87,
+    "appearances": 315,
+    "nationality": "Netherlands",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-cristiano ronaldo",
+    "name": "Cristiano Ronaldo",
+    "goals": 103,
+    "appearances": 236,
+    "nationality": "Portugal",
+    "clubs": [
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-eric cantona",
+    "name": "Eric Cantona",
+    "goals": 64,
+    "appearances": 156,
+    "nationality": "France",
+    "clubs": [
+      "Leeds United",
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-gareth barry",
+    "name": "Gareth Barry",
+    "goals": 53,
+    "appearances": 653,
+    "nationality": "England",
+    "clubs": [
+      "Aston Villa",
+      "Manchester City",
+      "Everton",
+      "West Bromwich Albion"
+    ]
+  },
+  {
+    "id": "hist-james milner",
+    "name": "James Milner",
+    "goals": 61,
+    "appearances": 640,
+    "nationality": "England",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "hist-jamie carragher",
+    "name": "Jamie Carragher",
+    "goals": 5,
+    "appearances": 508,
+    "nationality": "England",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "hist-john terry",
+    "name": "John Terry",
+    "goals": 41,
+    "appearances": 492,
+    "nationality": "England",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-rio ferdinand",
+    "name": "Rio Ferdinand",
+    "goals": 8,
+    "appearances": 504,
+    "nationality": "England",
+    "clubs": [
+      "West Ham United",
+      "Leeds United",
+      "Manchester United",
+      "Queens Park Rangers"
+    ]
+  },
+  {
+    "id": "hist-patrick vieira",
+    "name": "Patrick Vieira",
+    "goals": 33,
+    "appearances": 307,
+    "nationality": "France",
+    "clubs": [
+      "Arsenal",
+      "Manchester City"
+    ]
+  },
+  {
+    "id": "hist-roy keane",
+    "name": "Roy Keane",
+    "goals": 33,
+    "appearances": 366,
+    "nationality": "Ireland",
+    "clubs": [
+      "Nottingham Forest",
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-ian wright",
+    "name": "Ian Wright",
+    "goals": 113,
+    "appearances": 213,
+    "nationality": "England",
+    "clubs": [
+      "Arsenal",
+      "West Ham United"
+    ]
+  },
+  {
+    "id": "hist-dion dublin",
+    "name": "Dion Dublin",
+    "goals": 111,
+    "appearances": 312,
+    "nationality": "England",
+    "clubs": [
+      "Manchester United",
+      "Coventry City",
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "hist-emile heskey",
+    "name": "Emile Heskey",
+    "goals": 110,
+    "appearances": 516,
+    "nationality": "England",
+    "clubs": [
+      "Leicester City",
+      "Liverpool",
+      "Birmingham City",
+      "Wigan Athletic",
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "hist-peter crouch",
+    "name": "Peter Crouch",
+    "goals": 108,
+    "appearances": 468,
+    "nationality": "England",
+    "clubs": [
+      "Aston Villa",
+      "Southampton",
+      "Liverpool",
+      "Portsmouth",
+      "Tottenham Hotspur",
+      "Stoke City"
+    ]
+  },
+  {
+    "id": "hist-darren bent",
+    "name": "Darren Bent",
+    "goals": 106,
+    "appearances": 276,
+    "nationality": "England",
+    "clubs": [
+      "Ipswich Town",
+      "Charlton Athletic",
+      "Tottenham Hotspur",
+      "Sunderland",
+      "Aston Villa",
+      "Fulham"
+    ]
+  },
+  {
+    "id": "hist-wilfried zaha",
+    "name": "Wilfried Zaha",
+    "goals": 70,
+    "appearances": 371,
+    "nationality": "Ivory Coast",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "hist-willian",
+    "name": "Willian",
+    "goals": 48,
+    "appearances": 322,
+    "nationality": "Brazil",
+    "clubs": [
+      "Chelsea",
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-cesc fabregas",
+    "name": "Cesc Fabregas",
+    "goals": 39,
+    "appearances": 455,
+    "nationality": "Spain",
+    "clubs": [
+      "Arsenal",
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-santi cazorla",
+    "name": "Santi Cazorla",
+    "goals": 29,
+    "appearances": 380,
+    "nationality": "Spain",
+    "clubs": [
+      "Arsenal",
+      "Villarreal"
+    ]
+  },
+  {
+    "id": "hist-jack wilshere",
+    "name": "Jack Wilshere",
+    "goals": 10,
+    "appearances": 198,
+    "nationality": "England",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-aaron ramsey",
+    "name": "Aaron Ramsey",
+    "goals": 64,
+    "appearances": 365,
+    "nationality": "Wales",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "hist-granit xhaka",
+    "name": "Granit Xhaka",
+    "goals": 13,
+    "appearances": 330,
+    "nationality": "Switzerland",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "hist-thomas partey",
+    "name": "Thomas Partey",
+    "goals": 7,
+    "appearances": 108,
+    "nationality": "Ghana",
+    "clubs": [
+      "Arsenal",
+      "Atletico Madrid"
+    ]
+  },
+  {
+    "id": "hist-jesse lingard",
+    "name": "Jesse Lingard",
+    "goals": 33,
+    "appearances": 232,
+    "nationality": "England",
+    "clubs": [
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-paul pogba",
+    "name": "Paul Pogba",
+    "goals": 32,
+    "appearances": 226,
+    "nationality": "France",
+    "clubs": [
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-scott mctominay",
+    "name": "Scott McTominay",
+    "goals": 7,
+    "appearances": 186,
+    "nationality": "Scotland",
+    "clubs": [
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-nemanja matic",
+    "name": "Nemanja Matic",
+    "goals": 11,
+    "appearances": 304,
+    "nationality": "Serbia",
+    "clubs": [
+      "Chelsea",
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-jadon sancho",
+    "name": "Jadon Sancho",
+    "goals": 16,
+    "appearances": 75,
+    "nationality": "England",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "hist-thiago alcantara",
+    "name": "Thiago Alcantara",
+    "goals": 7,
+    "appearances": 131,
+    "nationality": "Spain",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "hist-fabinho",
+    "name": "Fabinho",
+    "goals": 9,
+    "appearances": 239,
+    "nationality": "Brazil",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "hist-virgil van dijk",
+    "name": "Virgil van Dijk",
+    "goals": 12,
+    "appearances": 278,
+    "nationality": "Netherlands",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "hist-kyle walker",
+    "name": "Kyle Walker",
+    "goals": 6,
+    "appearances": 514,
+    "nationality": "England",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "hist-joao cancelo",
+    "name": "Joao Cancelo",
+    "goals": 8,
+    "appearances": 181,
+    "nationality": "Portugal",
+    "clubs": [
+      "Manchester City",
+      "Bayern Munich"
+    ]
+  },
+  {
+    "id": "hist-ruben dias",
+    "name": "Ruben Dias",
+    "goals": 5,
+    "appearances": 141,
+    "nationality": "Portugal",
+    "clubs": [
+      "Manchester City"
+    ]
+  },
+  {
+    "id": "hist-emi martinez",
+    "name": "Emi Martinez",
+    "goals": 0,
+    "appearances": 292,
+    "nationality": "Argentina",
+    "clubs": [
+      "Arsenal",
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "hist-jordan henderson",
+    "name": "Jordan Henderson",
+    "goals": 19,
+    "appearances": 521,
+    "nationality": "England",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "hist-sol campbell",
+    "name": "Sol Campbell",
+    "goals": 7,
+    "appearances": 393,
+    "nationality": "England",
+    "clubs": [
+      "Tottenham Hotspur",
+      "Arsenal",
+      "Portsmouth"
+    ]
+  },
+  {
+    "id": "hist-leandro trossard",
+    "name": "Leandro Trossard",
+    "goals": 39,
+    "appearances": 123,
+    "nationality": "Belgium",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-bukayo saka",
+    "name": "Bukayo Saka",
+    "goals": 50,
+    "appearances": 193,
+    "nationality": "England",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-martin odegaard",
+    "name": "Martin Odegaard",
+    "goals": 19,
+    "appearances": 102,
+    "nationality": "Norway",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-antony",
+    "name": "Antony",
+    "goals": 13,
+    "appearances": 63,
+    "nationality": "Brazil",
+    "clubs": [
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-gabriel jesus",
+    "name": "Gabriel Jesus",
+    "goals": 60,
+    "appearances": 180,
+    "nationality": "Brazil",
+    "clubs": [
+      "Arsenal",
+      "Manchester City"
+    ]
+  },
+  {
+    "id": "hist-leroy sane",
+    "name": "Leroy Sane",
+    "goals": 39,
+    "appearances": 135,
+    "nationality": "Germany",
+    "clubs": [
+      "Manchester City",
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-michy batshuayi",
+    "name": "Michy Batshuayi",
+    "goals": 21,
+    "appearances": 73,
+    "nationality": "Belgium",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-marouane fellaini",
+    "name": "Marouane Fellaini",
+    "goals": 11,
+    "appearances": 108,
+    "nationality": "Belgium",
+    "clubs": [
+      "Everton",
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-adnan januzaj",
+    "name": "Adnan Januzaj",
+    "goals": 6,
+    "appearances": 58,
+    "nationality": "Belgium",
+    "clubs": [
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-youri tielemans",
+    "name": "Youri Tielemans",
+    "goals": 19,
+    "appearances": 203,
+    "nationality": "Belgium",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "hist-moussa sissoko",
+    "name": "Moussa Sissoko",
+    "goals": 11,
+    "appearances": 240,
+    "nationality": "France",
+    "clubs": [
+      "Newcastle United",
+      "Tottenham Hotspur"
+    ]
+  },
+  {
+    "id": "hist-kalvin phillips",
+    "name": "Kalvin Phillips",
+    "goals": 1,
+    "appearances": 38,
+    "nationality": "England",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "hist-julian alvarez",
+    "name": "Julian Alvarez",
+    "goals": 28,
+    "appearances": 73,
+    "nationality": "Argentina",
+    "clubs": [
+      "Manchester City"
+    ]
+  },
+  {
+    "id": "hist-phil foden",
+    "name": "Phil Foden",
+    "goals": 69,
+    "appearances": 210,
+    "nationality": "England",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "hist-bruno fernandes",
+    "name": "Bruno Fernandes",
+    "goals": 55,
+    "appearances": 182,
+    "nationality": "Portugal",
+    "clubs": [
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-mason mount",
+    "name": "Mason Mount",
+    "goals": 26,
+    "appearances": 199,
+    "nationality": "England",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "hist-declan rice",
+    "name": "Declan Rice",
+    "goals": 7,
+    "appearances": 179,
+    "nationality": "England",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-reece james",
+    "name": "Reece James",
+    "goals": 7,
+    "appearances": 141,
+    "nationality": "England",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-luke shaw",
+    "name": "Luke Shaw",
+    "goals": 2,
+    "appearances": 248,
+    "nationality": "England",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "hist-jorginho",
+    "name": "Jorginho",
+    "goals": 10,
+    "appearances": 281,
+    "nationality": "Italy",
+    "clubs": [
+      "Chelsea",
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-ngolo kante",
+    "name": "N'Golo Kante",
+    "goals": 8,
+    "appearances": 226,
+    "nationality": "France",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-antonio rudiger",
+    "name": "Antonio Rudiger",
+    "goals": 8,
+    "appearances": 204,
+    "nationality": "Germany",
+    "clubs": [
+      "Chelsea",
+      "Real Madrid"
+    ]
+  },
+  {
+    "id": "hist-trent alexanderarnold",
+    "name": "Trent Alexander-Arnold",
+    "goals": 5,
+    "appearances": 247,
+    "nationality": "England",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "hist-joe gomez",
+    "name": "Joe Gomez",
+    "goals": 1,
+    "appearances": 139,
+    "nationality": "England",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "hist-ben white",
+    "name": "Ben White",
+    "goals": 2,
+    "appearances": 121,
+    "nationality": "England",
+    "clubs": [
+      "Arsenal",
+      "Brighton and Hove Albion"
+    ]
+  },
+  {
+    "id": "hist-lewis dunk",
+    "name": "Lewis Dunk",
+    "goals": 7,
+    "appearances": 425,
+    "nationality": "England",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "hist-harry maguire",
+    "name": "Harry Maguire",
+    "goals": 6,
+    "appearances": 307,
+    "nationality": "England",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "hist-lisandro martinez",
+    "name": "Lisandro Martinez",
+    "goals": 4,
+    "appearances": 76,
+    "nationality": "Argentina",
+    "clubs": [
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-kurt zouma",
+    "name": "Kurt Zouma",
+    "goals": 7,
+    "appearances": 278,
+    "nationality": "France",
+    "clubs": [
+      "Chelsea",
+      "Everton",
+      "West Ham United"
+    ]
+  },
+  {
+    "id": "hist-conor coady",
+    "name": "Conor Coady",
+    "goals": 1,
+    "appearances": 251,
+    "nationality": "England",
+    "clubs": [
+      "Wolverhampton Wanderers"
+    ]
+  },
+  {
+    "id": "hist-dominic solanke",
+    "name": "Dominic Solanke",
+    "goals": 43,
+    "appearances": 175,
+    "nationality": "England",
+    "clubs": [
+      "Bournemouth",
+      "Liverpool",
+      "Vitesse",
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-alexander isak",
+    "name": "Alexander Isak",
+    "goals": 27,
+    "appearances": 94,
+    "nationality": "Sweden",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "hist-ollie watkins",
+    "name": "Ollie Watkins",
+    "goals": 48,
+    "appearances": 158,
+    "nationality": "England",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "hist-danny ings",
+    "name": "Danny Ings",
+    "goals": 64,
+    "appearances": 286,
+    "nationality": "England",
+    "clubs": [
+      "Southampton",
+      "Liverpool",
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "hist-callum wilson",
+    "name": "Callum Wilson",
+    "goals": 83,
+    "appearances": 266,
+    "nationality": "England",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "hist-raul jimenez",
+    "name": "Raul Jimenez",
+    "goals": 37,
+    "appearances": 147,
+    "nationality": "Mexico",
+    "clubs": [
+      "Wolverhampton Wanderers"
+    ]
+  },
+  {
+    "id": "hist-james maddison",
+    "name": "James Maddison",
+    "goals": 27,
+    "appearances": 134,
+    "nationality": "England",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "hist-diego costa",
+    "name": "Diego Costa",
+    "goals": 59,
+    "appearances": 135,
+    "nationality": "Brazil",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-alvaro morata",
+    "name": "Alvaro Morata",
+    "goals": 51,
+    "appearances": 135,
+    "nationality": "Spain",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-loic remy",
+    "name": "Loic Remy",
+    "goals": 28,
+    "appearances": 116,
+    "nationality": "France",
+    "clubs": [
+      "Chelsea",
+      "Newcastle United"
+    ]
+  },
+  {
+    "id": "hist-papiss cisse",
+    "name": "Papiss Cisse",
+    "goals": 41,
+    "appearances": 149,
+    "nationality": "Senegal",
+    "clubs": [
+      "Newcastle United"
+    ]
+  },
+  {
+    "id": "hist-shola ameobi",
+    "name": "Shola Ameobi",
+    "goals": 42,
+    "appearances": 234,
+    "nationality": "Nigeria",
+    "clubs": [
+      "Newcastle United"
+    ]
+  },
+  {
+    "id": "hist-mark viduka",
+    "name": "Mark Viduka",
+    "goals": 42,
+    "appearances": 161,
+    "nationality": "Australia",
+    "clubs": [
+      "Leeds United",
+      "Middlesbrough"
+    ]
+  },
+  {
+    "id": "hist-matteo guendouzi",
+    "name": "Matteo Guendouzi",
+    "goals": 1,
+    "appearances": 79,
+    "nationality": "France",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-sead kolasinac",
+    "name": "Sead Kolasinac",
+    "goals": 1,
+    "appearances": 124,
+    "nationality": "Bosnia",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-cedric soares",
+    "name": "Cedric Soares",
+    "goals": 1,
+    "appearances": 247,
+    "nationality": "Portugal",
+    "clubs": [
+      "Southampton",
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-kieran tierney",
+    "name": "Kieran Tierney",
+    "goals": 0,
+    "appearances": 156,
+    "nationality": "Scotland",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-takehiro tomiyasu",
+    "name": "Takehiro Tomiyasu",
+    "goals": 2,
+    "appearances": 101,
+    "nationality": "Japan",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-marquinhos",
+    "name": "Marquinhos",
+    "goals": 8,
+    "appearances": 278,
+    "nationality": "Brazil",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-wesley fofana",
+    "name": "Wesley Fofana",
+    "goals": 2,
+    "appearances": 89,
+    "nationality": "France",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-axel tuanzebe",
+    "name": "Axel Tuanzebe",
+    "goals": 1,
+    "appearances": 83,
+    "nationality": "England",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "hist-bruno guimaraes",
+    "name": "Bruno Guimaraes",
+    "goals": 8,
+    "appearances": 108,
+    "nationality": "Brazil",
+    "clubs": [
+      "Newcastle United"
+    ]
+  },
+  {
+    "id": "hist-miguel almiron",
+    "name": "Miguel Almiron",
+    "goals": 10,
+    "appearances": 162,
+    "nationality": "Paraguay",
+    "clubs": [
+      "Newcastle United"
+    ]
+  },
+  {
+    "id": "hist-joelinton",
+    "name": "Joelinton",
+    "goals": 11,
+    "appearances": 155,
+    "nationality": "Brazil",
+    "clubs": [
+      "Newcastle United"
+    ]
+  },
+  {
+    "id": "hist-sean longstaff",
+    "name": "Sean Longstaff",
+    "goals": 3,
+    "appearances": 185,
+    "nationality": "England",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "hist-fabio silva",
+    "name": "Fabio Silva",
+    "goals": 6,
+    "appearances": 39,
+    "nationality": "Portugal",
+    "clubs": [
+      "Wolverhampton Wanderers"
+    ]
+  },
+  {
+    "id": "hist-pedro neto",
+    "name": "Pedro Neto",
+    "goals": 13,
+    "appearances": 79,
+    "nationality": "Portugal",
+    "clubs": [
+      "Wolverhampton Wanderers"
+    ]
+  },
+  {
+    "id": "hist-daniel podence",
+    "name": "Daniel Podence",
+    "goals": 13,
+    "appearances": 120,
+    "nationality": "Portugal",
+    "clubs": [
+      "Wolverhampton Wanderers"
+    ]
+  },
+  {
+    "id": "hist-conor gallagher",
+    "name": "Conor Gallagher",
+    "goals": 9,
+    "appearances": 98,
+    "nationality": "England",
+    "clubs": [
+      "Chelsea",
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "hist-ibrahim konate",
+    "name": "Ibrahim Konate",
+    "goals": 3,
+    "appearances": 71,
+    "nationality": "France",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "hist-naby keita",
+    "name": "Naby Keita",
+    "goals": 3,
+    "appearances": 117,
+    "nationality": "Guinea",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "hist-alex oxladechamberlain",
+    "name": "Alex Oxlade-Chamberlain",
+    "goals": 9,
+    "appearances": 222,
+    "nationality": "England",
+    "clubs": [
+      "Arsenal",
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "hist-oriol romeu",
+    "name": "Oriol Romeu",
+    "goals": 3,
+    "appearances": 294,
+    "nationality": "Spain",
+    "clubs": [
+      "Southampton"
+    ]
+  },
+  {
+    "id": "hist-hamza choudhury",
+    "name": "Hamza Choudhury",
+    "goals": 2,
+    "appearances": 115,
+    "nationality": "England",
+    "clubs": [
+      "Leicester City"
+    ]
+  },
+  {
+    "id": "hist-gianfranco zola",
+    "name": "Gianfranco Zola",
+    "goals": 59,
+    "appearances": 229,
+    "nationality": "Italy",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-peter schmeichel",
+    "name": "Peter Schmeichel",
+    "goals": 1,
+    "appearances": 310,
+    "nationality": "Denmark",
+    "clubs": [
+      "Manchester United",
+      "Aston Villa",
+      "Manchester City"
+    ]
+  },
+  {
+    "id": "hist-petr cech",
+    "name": "Petr Cech",
+    "goals": 0,
+    "appearances": 443,
+    "nationality": "Czech Republic",
+    "clubs": [
+      "Chelsea",
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-david beckham",
+    "name": "David Beckham",
+    "goals": 62,
+    "appearances": 265,
+    "nationality": "England",
+    "clubs": [
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "hist-ashley cole",
+    "name": "Ashley Cole",
+    "goals": 0,
+    "appearances": 385,
+    "nationality": "England",
+    "clubs": [
+      "Arsenal",
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-william gallas",
+    "name": "William Gallas",
+    "goals": 28,
+    "appearances": 227,
+    "nationality": "France",
+    "clubs": [
+      "Chelsea",
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "hist-ashley williams",
+    "name": "Ashley Williams",
+    "goals": 4,
+    "appearances": 255,
+    "nationality": "Wales",
+    "clubs": [
+      "Swansea City",
+      "Everton"
+    ]
+  },
+  {
+    "id": "hist-moiss caicedo",
+    "name": "Moisés Caicedo",
+    "goals": 5,
+    "appearances": 55,
+    "nationality": "Ecuador",
+    "clubs": [
+      "Brighton and Hove Albion",
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hist-alexis snchez",
+    "name": "Alexis Sánchez",
+    "goals": 74,
+    "appearances": 188,
+    "nationality": "Chile",
+    "clubs": [
+      "Arsenal",
+      "Manchester United"
+    ]
+  },
+  {
+    "id": "1",
+    "name": "David Raya Martín",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Kepa Arrizabalaga Revuelta",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Karl Hein",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Tommy Setford",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Gabriel dos Santos Magalhães",
+    "goals": 1,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "William Saliba",
+    "goals": 0,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Riccardo Calafiori",
+    "goals": 1,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Jurriën Timber",
+    "goals": 2,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Jakub Kiwior",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Myles Lewis-Skelly",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Benjamin White",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "13",
+    "name": "Brayden Clarke",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "14",
+    "name": "Maldini Kacurri",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "15",
+    "name": "Josh Nichols",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "17",
+    "name": "Martin Ødegaard",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "18",
+    "name": "Noni Madueke",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "19",
+    "name": "Gabriel Martinelli Silva",
+    "goals": 1,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "22",
+    "name": "Mikel Merino Zazón",
+    "goals": 1,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "23",
+    "name": "Fábio Ferreira Vieira",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "24",
+    "name": "Christian Nørgaard",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "25",
+    "name": "Ethan Nwaneri",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "26",
+    "name": "Martín Zubimendi Ibáñez",
+    "goals": 2,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "28",
+    "name": "Ismeal Kabia",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "29",
+    "name": "Albert Sambi Lokonga",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "30",
+    "name": "Kai Havertz",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "31",
+    "name": "Gabriel Fernando de Jesus",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "266",
+    "name": "Eberechi Eze",
+    "goals": 4,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "662",
+    "name": "Cristhian Mosquera",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "666",
+    "name": "Viktor Gyökeres",
+    "goals": 4,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "700",
+    "name": "Max Dowman",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "711",
+    "name": "Andre Harriman-Annous",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "725",
+    "name": "Piero Hincapié",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Arsenal"
+    ]
+  },
+  {
+    "id": "32",
+    "name": "Emiliano Martínez Romero",
+    "goals": 0,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "33",
+    "name": "Marco Bizot",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "34",
+    "name": "Joe Gauci",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "35",
+    "name": "Filip Marschall",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "36",
+    "name": "Matty Cash",
+    "goals": 2,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "37",
+    "name": "Lucas Digne",
+    "goals": 0,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "38",
+    "name": "Ezri Konsa Ngoyo",
+    "goals": 0,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "39",
+    "name": "Ian Maatsen",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "40",
+    "name": "Tyrone Mings",
+    "goals": 0,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "41",
+    "name": "Pau Torres",
+    "goals": 0,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "42",
+    "name": "Andrés García",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "43",
+    "name": "Álex Moreno Lopera",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "44",
+    "name": "Lamare Bogarde",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "45",
+    "name": "Lino da Cruz Sousa",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "46",
+    "name": "Yasin Özcan",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "47",
+    "name": "Morgan Rogers",
+    "goals": 3,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "49",
+    "name": "Leon Bailey",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "50",
+    "name": "Emiliano Buendía Stati",
+    "goals": 3,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "51",
+    "name": "Samuel Iling-Junior",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "53",
+    "name": "Donyell Malen",
+    "goals": 3,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "54",
+    "name": "John McGinn",
+    "goals": 1,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "55",
+    "name": "Ross Barkley",
+    "goals": 1,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "56",
+    "name": "Enzo Barrenechea",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "57",
+    "name": "Lewis Dobbin",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "58",
+    "name": "Boubacar Kamara",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "59",
+    "name": "Amadou Onana",
+    "goals": 1,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "60",
+    "name": "Ben Broggio",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "61",
+    "name": "Leander Dendoncker",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "62",
+    "name": "Jamaldeen Jimoh-Aloba",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "63",
+    "name": "Kadan Young",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "65",
+    "name": "Zépiqueno Redmond",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "389",
+    "name": "Harvey Elliott",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "677",
+    "name": "Evann Guessand",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "688",
+    "name": "James Wright",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "701",
+    "name": "Triston Rowe",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "702",
+    "name": "Bradley Burrowes",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "703",
+    "name": "Sam Proctor",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "710",
+    "name": "Travis Patterson",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "719",
+    "name": "Victor Lindelöf",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "754",
+    "name": "George Hemmings",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Aston Villa"
+    ]
+  },
+  {
+    "id": "183",
+    "name": "Max Weiß",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "184",
+    "name": "Etienne Green",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "185",
+    "name": "Václav Hladký",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "186",
+    "name": "Connor Roberts",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "188",
+    "name": "Hannes Delcroix",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "189",
+    "name": "Owen Dodgson",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "190",
+    "name": "Hjalmar Ekdal",
+    "goals": 0,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "191",
+    "name": "Maxime Estève",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "192",
+    "name": "Quilindschy Hartman",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "193",
+    "name": "Bashir Humphreys",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "194",
+    "name": "Jordan Beyer",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "195",
+    "name": "Lucas Pires Silva",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "196",
+    "name": "Shurandy Sambo",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "197",
+    "name": "Oliver Sonne",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "199",
+    "name": "Joe Worrall",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "200",
+    "name": "Jaidon Anthony",
+    "goals": 4,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "201",
+    "name": "Manuel Benson Hedilazio",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "202",
+    "name": "Jacob Bruun Larsen",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "203",
+    "name": "Enock Agyei",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "204",
+    "name": "Darko Churlinov",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "205",
+    "name": "Josh Cullen",
+    "goals": 2,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "206",
+    "name": "Marcus Edwards",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "207",
+    "name": "Hannibal Mejbri",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "208",
+    "name": "Luca Koleosho",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "209",
+    "name": "Josh Laurent",
+    "goals": 0,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "210",
+    "name": "Loum Tchaouna",
+    "goals": 1,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "212",
+    "name": "Oluwaseun Adewumi",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "213",
+    "name": "Jaydon Banel",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "214",
+    "name": "Mike Trésor Ndayishimiye",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "215",
+    "name": "Zian Flemming",
+    "goals": 3,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "216",
+    "name": "Zeki Amdouni",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "217",
+    "name": "Lyle Foster",
+    "goals": 2,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "218",
+    "name": "Ashley Barnes",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "219",
+    "name": "Michael Obafemi",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "470",
+    "name": "Martin Dúbravka",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "676",
+    "name": "Lesley Ugochukwu",
+    "goals": 2,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "680",
+    "name": "Armando Broja",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "722",
+    "name": "Florentino Ibrain Morris Luís",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Burnley"
+    ]
+  },
+  {
+    "id": "66",
+    "name": "Norberto Murara Neto",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "67",
+    "name": "Đorđe Petrović",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "68",
+    "name": "Will Dennis",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "69",
+    "name": "Callan McKenna",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "70",
+    "name": "Alex Paulsen",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "71",
+    "name": "Illia Zabarnyi",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "72",
+    "name": "Marcos Senesi Barón",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "73",
+    "name": "Adam Smith",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "74",
+    "name": "Adrien Truffert",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "75",
+    "name": "Matai Akinmboni",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "76",
+    "name": "Owen Bevan",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "77",
+    "name": "James Hill",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "78",
+    "name": "Julián Araujo Zúñiga",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "79",
+    "name": "Chris Mepham",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "80",
+    "name": "Julio Soler Barreto",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "81",
+    "name": "Justin Kluivert",
+    "goals": 1,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "82",
+    "name": "Antoine Semenyo",
+    "goals": 6,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "84",
+    "name": "Marcus Tavernier",
+    "goals": 3,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "85",
+    "name": "Tyler Adams",
+    "goals": 1,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "86",
+    "name": "David Brooks",
+    "goals": 0,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "87",
+    "name": "Ryan Christie",
+    "goals": 1,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "88",
+    "name": "Lewis Cook",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "89",
+    "name": "Philip Billing",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "90",
+    "name": "Alex Scott",
+    "goals": 1,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "91",
+    "name": "Luis Sinisterra Lucumí",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "92",
+    "name": "Romain Faivre",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "93",
+    "name": "Hamed Traorè",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "94",
+    "name": "Dominic Sadi",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "95",
+    "name": "Zain Silcott-Duberry",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "96",
+    "name": "Ben Winterburn",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "97",
+    "name": "Francisco Evanilson de Lima Barbosa",
+    "goals": 1,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "98",
+    "name": "Enes Ünal",
+    "goals": 1,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "99",
+    "name": "Daniel Adu-Adjei",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "100",
+    "name": "Junior Kroupi",
+    "goals": 4,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "391",
+    "name": "Ben Gannon-Doak",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "685",
+    "name": "Bafodé Diakité",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "687",
+    "name": "Remy Rees-Dottin",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "697",
+    "name": "Amine Adli",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "713",
+    "name": "Álex Jiménez Sánchez",
+    "goals": 0,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "721",
+    "name": "Veljko Milosavljevic",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Bournemouth"
+    ]
+  },
+  {
+    "id": "27",
+    "name": "Reiss Nelson",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "83",
+    "name": "Dango Ouattara",
+    "goals": 2,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "101",
+    "name": "Caoimhín Kelleher",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "102",
+    "name": "Ellery Balcombe",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "103",
+    "name": "Matthew Cox",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "104",
+    "name": "Julian Eyestone",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "105",
+    "name": "Hákon Rafn Valdimarsson",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "106",
+    "name": "Nathan Collins",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "107",
+    "name": "Keane Lewis-Potter",
+    "goals": 0,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "108",
+    "name": "Kristoffer Ajer",
+    "goals": 0,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "109",
+    "name": "Rico Henry",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "110",
+    "name": "Michael Kayode",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "111",
+    "name": "Ethan Pinnock",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "112",
+    "name": "Mads Roerslev Rasmussen",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "113",
+    "name": "Sepp van den Berg",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "114",
+    "name": "Benjamin Arthur",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "115",
+    "name": "Benjamin Fredrick",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "116",
+    "name": "Aaron Hickey",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "117",
+    "name": "Kim Ji-soo",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "118",
+    "name": "Jayden Meghoma",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "120",
+    "name": "Kevin Schade",
+    "goals": 3,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "121",
+    "name": "Mikkel Damsgaard",
+    "goals": 1,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "122",
+    "name": "Antoni Milambo",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "123",
+    "name": "Fábio Freitas Gouveia Carvalho",
+    "goals": 1,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "125",
+    "name": "Vitaly Janelt",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "126",
+    "name": "Mathias Jensen",
+    "goals": 2,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "127",
+    "name": "Gustavo Nunes Fernandes Gomes",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "128",
+    "name": "Frank Onyeka",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "129",
+    "name": "Yehor Yarmoliuk",
+    "goals": 0,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "130",
+    "name": "Romelle Donovan",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "131",
+    "name": "Yunus Emre Konak",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "132",
+    "name": "Paris Maghoma",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "133",
+    "name": "Myles Peart-Harris",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "134",
+    "name": "Ryan Trevitt",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "136",
+    "name": "Igor Thiago Nascimento Rodrigues",
+    "goals": 9,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "137",
+    "name": "Iwan Morgan",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "748",
+    "name": "Josh Dasilva",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brentford"
+    ]
+  },
+  {
+    "id": "138",
+    "name": "Jason Steele",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "139",
+    "name": "Bart Verbruggen",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "140",
+    "name": "Tom McGill",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "141",
+    "name": "Carl Rushworth",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "142",
+    "name": "Kjell Scherpen",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "143",
+    "name": "Olivier Boscagli",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "144",
+    "name": "Diego Coppola",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "145",
+    "name": "Maxim De Cuyper",
+    "goals": 1,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "147",
+    "name": "Pervis Estupiñán Tenorio",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "148",
+    "name": "Ferdi Kadıoğlu",
+    "goals": 0,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "150",
+    "name": "Tariq Lamptey",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "151",
+    "name": "Jan Paul van Hecke",
+    "goals": 1,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "152",
+    "name": "Joël Veltman",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "153",
+    "name": "Adam Webster",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "154",
+    "name": "Eiran Cashin",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "155",
+    "name": "Jacob Slater",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "156",
+    "name": "Charlie Tasker",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "157",
+    "name": "Mitoma Kaoru",
+    "goals": 1,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "158",
+    "name": "Georginio Rutter",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "159",
+    "name": "Solly March",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "160",
+    "name": "Yankuba Minteh",
+    "goals": 1,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "161",
+    "name": "Julio Enciso Espínola",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "162",
+    "name": "Brajan Gruda",
+    "goals": 1,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "163",
+    "name": "Jack Hinshelwood",
+    "goals": 1,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "164",
+    "name": "Matt O'Riley",
+    "goals": 1,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "165",
+    "name": "Abdallah Sima",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "166",
+    "name": "Yasin Ayari",
+    "goals": 1,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "167",
+    "name": "Carlos Baleba",
+    "goals": 0,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "169",
+    "name": "Diego Gómez Amarilla",
+    "goals": 2,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "171",
+    "name": "Jeremy Sarmiento Morante",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "172",
+    "name": "Tom Watson",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "173",
+    "name": "Mats Wieffer",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "174",
+    "name": "Malick Yalcouyé",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "175",
+    "name": "Joe Knight",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "176",
+    "name": "Adrian Mazilu",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "177",
+    "name": "Andrew Moran",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "178",
+    "name": "Danny Welbeck",
+    "goals": 7,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "179",
+    "name": "Evan Ferguson",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "180",
+    "name": "Stefanos Tzimas",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "181",
+    "name": "Charalampos Kostoulas",
+    "goals": 1,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "744",
+    "name": "Nehemiah Oriola",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Brighton"
+    ]
+  },
+  {
+    "id": "168",
+    "name": "Facundo Buonanotte",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "220",
+    "name": "Robert Lynch Sánchez",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "221",
+    "name": "Filip Jörgensen",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "222",
+    "name": "Mike Penders",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "223",
+    "name": "Gabriel Słonina",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "224",
+    "name": "Marc Cucurella Saseta",
+    "goals": 0,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "226",
+    "name": "Trevoh Chalobah",
+    "goals": 2,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "227",
+    "name": "Levi Samuels Colwill",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "228",
+    "name": "Malo Gusto",
+    "goals": 1,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "229",
+    "name": "Benoît Badiashile Mukinayi",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "231",
+    "name": "Mamadou Sarr",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "232",
+    "name": "Tosin Adarabioyo",
+    "goals": 0,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "233",
+    "name": "Josh Acheampong",
+    "goals": 1,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "234",
+    "name": "Aarón Anselmino",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "235",
+    "name": "Cole Palmer",
+    "goals": 1,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "236",
+    "name": "Pedro Lomba Neto",
+    "goals": 4,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "237",
+    "name": "Enzo Fernández",
+    "goals": 4,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "238",
+    "name": "Estêvão Almeida de Oliveira Gonçalves",
+    "goals": 1,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "239",
+    "name": "Jamie Bynoe-Gittens",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "240",
+    "name": "Christopher Nkunku",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "241",
+    "name": "Moisés Caicedo Corozo",
+    "goals": 3,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "243",
+    "name": "Tyrique George",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "244",
+    "name": "Roméo Lavia",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "245",
+    "name": "Mykhailo Mudryk",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "246",
+    "name": "Andrey Nascimento dos Santos",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "247",
+    "name": "Dário Luís Essugo",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "248",
+    "name": "Kendry Páez Andrade",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "249",
+    "name": "João Pedro Junqueira de Jesus",
+    "goals": 4,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "250",
+    "name": "Liam Delap",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "251",
+    "name": "Nicolas Jackson",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "252",
+    "name": "Marc Guiu Paz",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "453",
+    "name": "Alejandro Garnacho Ferreyra",
+    "goals": 1,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "672",
+    "name": "Jorrel Hato",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "743",
+    "name": "Landon Emenalo",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "253",
+    "name": "Dean Henderson",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "254",
+    "name": "Walter Benítez",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "255",
+    "name": "Remi Matthews",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "256",
+    "name": "Daniel Muñoz Mejía",
+    "goals": 2,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "257",
+    "name": "Maxence Lacroix",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "258",
+    "name": "Tyrick Mitchell",
+    "goals": 1,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "259",
+    "name": "Borna Sosa",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "260",
+    "name": "Marc Guéhi",
+    "goals": 1,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "261",
+    "name": "Chris Richards",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "262",
+    "name": "Chadi Riad Dnanou",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "263",
+    "name": "Nathaniel Clyne",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "264",
+    "name": "Rob Holding",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "265",
+    "name": "Caleb Kporha",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "267",
+    "name": "Ismaïla Sarr",
+    "goals": 3,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "268",
+    "name": "Cheick Doucouré",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "269",
+    "name": "Romain Esse",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "270",
+    "name": "Will Hughes",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "271",
+    "name": "Daichi Kamada",
+    "goals": 0,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "272",
+    "name": "Jefferson Lerma Solís",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "273",
+    "name": "Adam Wharton",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "274",
+    "name": "Asher Agbinone",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "275",
+    "name": "Naouirou Ahamada",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "276",
+    "name": "Justin Devenny",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "277",
+    "name": "Malcolm Ebiowei",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "278",
+    "name": "Jesurun Rak-Sakyi",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "279",
+    "name": "Matheus França de Oliveira",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "280",
+    "name": "David Ozoh",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "281",
+    "name": "Kaden Rodney",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "282",
+    "name": "Franco Umeh-Chibueze",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "283",
+    "name": "Jean-Philippe Mateta",
+    "goals": 6,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "284",
+    "name": "Eddie Nketiah",
+    "goals": 1,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "285",
+    "name": "Odsonne Édouard",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "286",
+    "name": "Zach Marsh",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "690",
+    "name": "Rio Cardines",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "712",
+    "name": "Yéremy Pino Santos",
+    "goals": 1,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "723",
+    "name": "Jaydee Canvot",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "732",
+    "name": "Christantus Uche",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Crystal Palace"
+    ]
+  },
+  {
+    "id": "242",
+    "name": "Kiernan Dewsbury-Hall",
+    "goals": 1,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "287",
+    "name": "Jordan Pickford",
+    "goals": 0,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "288",
+    "name": "Mark Travers",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "289",
+    "name": "Harry Tyrer",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "290",
+    "name": "Jarrad Branthwaite",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "291",
+    "name": "James Tarkowski",
+    "goals": 0,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "292",
+    "name": "Vitalii Mykolenko",
+    "goals": 0,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "293",
+    "name": "Jake O'Brien",
+    "goals": 0,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "294",
+    "name": "Séamus Coleman",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "295",
+    "name": "Michael Keane",
+    "goals": 2,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "296",
+    "name": "Nathan Patterson",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "297",
+    "name": "Roman Dixon",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "298",
+    "name": "Reece Welch",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "299",
+    "name": "Iliman Ndiaye",
+    "goals": 4,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "300",
+    "name": "Dwight McNeil",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "301",
+    "name": "Carlos Alcaraz Durán",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "302",
+    "name": "Idrissa Gana Gueye",
+    "goals": 2,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "303",
+    "name": "James Garner",
+    "goals": 1,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "304",
+    "name": "Tim Iroegbunam",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "305",
+    "name": "Harrison Armstrong",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "306",
+    "name": "Callum Bates",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "307",
+    "name": "Coby Ebere",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "308",
+    "name": "Isaac Heath",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "309",
+    "name": "Jenson Metcalfe",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "310",
+    "name": "Thierno Barry",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "311",
+    "name": "Norberto Bercique Gomes Betuncal",
+    "goals": 1,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "312",
+    "name": "Youssef Ramalho Chermiti",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "313",
+    "name": "Martin Sherif",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "419",
+    "name": "Jack Grealish",
+    "goals": 1,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "630",
+    "name": "Tom King",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "667",
+    "name": "Adam Aznou",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "704",
+    "name": "Tyler Onyango",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "705",
+    "name": "Elijah Campbell",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "707",
+    "name": "Tyler Dibling",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "728",
+    "name": "Merlin Röhl",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Everton"
+    ]
+  },
+  {
+    "id": "314",
+    "name": "Bernd Leno",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "315",
+    "name": "Steven Benda",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "316",
+    "name": "Antonee Robinson",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "317",
+    "name": "Joachim Andersen",
+    "goals": 0,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "318",
+    "name": "Calvin Bassey",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "319",
+    "name": "Timothy Castagne",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "320",
+    "name": "Issa Diop",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "321",
+    "name": "Jorge Cuenca Barreno",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "322",
+    "name": "Kenny Tete",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "323",
+    "name": "Samuel Amissah",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "324",
+    "name": "Alex Iwobi",
+    "goals": 1,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "325",
+    "name": "Emile Smith Rowe",
+    "goals": 1,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "326",
+    "name": "Adama Traoré Diarra",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "327",
+    "name": "Andreas Hoelgebaum Pereira",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "328",
+    "name": "Ryan Sessegnon",
+    "goals": 2,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "329",
+    "name": "Harry Wilson",
+    "goals": 2,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "330",
+    "name": "Sander Berge",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "331",
+    "name": "Tom Cairney",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "332",
+    "name": "Saša Lukić",
+    "goals": 1,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "333",
+    "name": "Martial Godo",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "334",
+    "name": "Luke Harris",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "335",
+    "name": "Josh King",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "336",
+    "name": "Harrison Reed",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "337",
+    "name": "Raúl Jiménez Rodríguez",
+    "goals": 2,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "338",
+    "name": "Rodrigo Muniz Carvalho",
+    "goals": 1,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "664",
+    "name": "Benjamin Lecomte",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "727",
+    "name": "Samuel Chukwueze",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "731",
+    "name": "Kevin Santos Lopes de Macedo",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "737",
+    "name": "Jonah Kusi-Asare",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Fulham"
+    ]
+  },
+  {
+    "id": "339",
+    "name": "Illan Meslier",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "340",
+    "name": "Alex Cairns",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "341",
+    "name": "Karl Darlow",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "342",
+    "name": "Jayden Bogle",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "343",
+    "name": "Pascal Struijk",
+    "goals": 0,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "344",
+    "name": "Jaka Bijol",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "345",
+    "name": "Sebastiaan Bornauw",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "346",
+    "name": "Sam Byram",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "347",
+    "name": "Gabriel Gudmundsson",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "348",
+    "name": "Joe Rodon",
+    "goals": 2,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "349",
+    "name": "Isaac Schmidt",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "350",
+    "name": "Brenden Aaronson",
+    "goals": 1,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "351",
+    "name": "Wilfried Gnonto",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "352",
+    "name": "Jack Harrison",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "353",
+    "name": "Daniel James",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "354",
+    "name": "Ethan Ampadu",
+    "goals": 0,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "355",
+    "name": "Sam Greenwood",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "356",
+    "name": "Ilia Gruev",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "357",
+    "name": "Largie Ramazani",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "358",
+    "name": "Tanaka Ao",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "359",
+    "name": "Charlie Crew",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "360",
+    "name": "Joe Gelhardt",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "361",
+    "name": "Darko Gyabi",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "362",
+    "name": "Joël Piroe",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "363",
+    "name": "Patrick Bamford",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "364",
+    "name": "Mateo Joseph Fernández-Regatillo",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "365",
+    "name": "Lukas Nmecha",
+    "goals": 3,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "660",
+    "name": "Anton Stach",
+    "goals": 1,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "665",
+    "name": "Lucas Estella Perri",
+    "goals": 0,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "691",
+    "name": "Dominic Calvert-Lewin",
+    "goals": 1,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "698",
+    "name": "Noah Okafor",
+    "goals": 2,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "706",
+    "name": "James Justin",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "741",
+    "name": "Harry Gray",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Leeds"
+    ]
+  },
+  {
+    "id": "366",
+    "name": "Alisson Becker",
+    "goals": 0,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "367",
+    "name": "Giorgi Mamardashvili",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "368",
+    "name": "Ármin Pécsi",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "369",
+    "name": "Freddie Woodman",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "370",
+    "name": "Jeremie Frimpong",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "371",
+    "name": "Milos Kerkez",
+    "goals": 1,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "372",
+    "name": "Andrew Robertson",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "374",
+    "name": "Ibrahima Konaté",
+    "goals": 0,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "375",
+    "name": "Conor Bradley",
+    "goals": 0,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "377",
+    "name": "Konstantinos Tsimikas",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "378",
+    "name": "Amara Nallo",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "379",
+    "name": "Rhys Williams",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "380",
+    "name": "Calvin Ramsay",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "382",
+    "name": "Florian Wirtz",
+    "goals": 0,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "383",
+    "name": "Luis Díaz Marulanda",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "384",
+    "name": "Cody Gakpo",
+    "goals": 3,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "385",
+    "name": "Federico Chiesa",
+    "goals": 2,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "386",
+    "name": "Alexis Mac Allister",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "387",
+    "name": "Dominik Szoboszlai",
+    "goals": 1,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "388",
+    "name": "Curtis Jones",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "390",
+    "name": "Ryan Gravenberch",
+    "goals": 3,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "392",
+    "name": "Endo Wataru",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "393",
+    "name": "Stefan Bajčetić Maquieira",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "394",
+    "name": "James McConnell",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "395",
+    "name": "Tyler Morton",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "396",
+    "name": "Trey Nyoni",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "397",
+    "name": "Darwin Núñez Ribeiro",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "398",
+    "name": "Jayden Danns",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "661",
+    "name": "Hugo Ekitiké",
+    "goals": 3,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "686",
+    "name": "Rio Ngumoha",
+    "goals": 1,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "692",
+    "name": "Giovanni Leoni",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "746",
+    "name": "Kieran Morrison",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Liverpool"
+    ]
+  },
+  {
+    "id": "182",
+    "name": "James Trafford",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "399",
+    "name": "Ederson Santana de Moraes",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "400",
+    "name": "Stefan Ortega Moreno",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "401",
+    "name": "Marcus Bettinelli",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "402",
+    "name": "Rayan Aït-Nouri",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "403",
+    "name": "Joško Gvardiol",
+    "goals": 0,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "404",
+    "name": "Manuel Akanji",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "405",
+    "name": "Nathan Aké",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "406",
+    "name": "Abdukodir Khusanov",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "407",
+    "name": "Matheus Nunes",
+    "goals": 1,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "408",
+    "name": "Rúben dos Santos Gato Alves Dias",
+    "goals": 1,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "409",
+    "name": "John Stones",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "410",
+    "name": "Rico Lewis",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "411",
+    "name": "Nico O'Reilly",
+    "goals": 1,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "412",
+    "name": "Vitor de Oliveira Nunes dos Reis",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "413",
+    "name": "Omar Marmoush",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "415",
+    "name": "Sávio Moreira de Oliveira",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "416",
+    "name": "Bernardo Mota Veiga de Carvalho e Silva",
+    "goals": 0,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "417",
+    "name": "Rayan Cherki",
+    "goals": 1,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "418",
+    "name": "Jérémy Doku",
+    "goals": 1,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "420",
+    "name": "İlkay Gündoğan",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "421",
+    "name": "Rodrigo 'Rodri' Hernandez Cascante",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "422",
+    "name": "Mateo Kovačić",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "423",
+    "name": "Nico González Iglesias",
+    "goals": 1,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "424",
+    "name": "Oscar Bobb",
+    "goals": 0,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "425",
+    "name": "Claudio Echeverri",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "427",
+    "name": "Tijjani Reijnders",
+    "goals": 1,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "428",
+    "name": "Sverre Nypan",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "736",
+    "name": "Gianluigi Donnarumma",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "739",
+    "name": "Divine Mukasa",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "740",
+    "name": "Stephen Mfuni",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "742",
+    "name": "Ryan McAidoo",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man City"
+    ]
+  },
+  {
+    "id": "119",
+    "name": "Bryan Mbeumo",
+    "goals": 5,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "431",
+    "name": "Altay Bayındır",
+    "goals": 0,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "432",
+    "name": "André Onana",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "433",
+    "name": "Elyh Harrison",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "434",
+    "name": "Tom Heaton",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "435",
+    "name": "Dermot Mee",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "436",
+    "name": "Matthijs de Ligt",
+    "goals": 1,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "437",
+    "name": "Lisandro Martínez",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "438",
+    "name": "Noussair Mazraoui",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "439",
+    "name": "Diego León Blanco",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "440",
+    "name": "Diogo Dalot Teixeira",
+    "goals": 0,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "441",
+    "name": "Patrick Dorgu",
+    "goals": 0,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "444",
+    "name": "Leny Yoro",
+    "goals": 0,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "445",
+    "name": "Harry Amass",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "446",
+    "name": "Tyler Fredricson",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "447",
+    "name": "Ayden Heaven",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "448",
+    "name": "Tyrell Malacia",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "449",
+    "name": "Bruno Borges Fernandes",
+    "goals": 2,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "450",
+    "name": "Matheus Santos Carneiro da Cunha",
+    "goals": 1,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "451",
+    "name": "Marcus Rashford",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "452",
+    "name": "Amad Diallo",
+    "goals": 1,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "454",
+    "name": "Antony dos Santos",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "457",
+    "name": "Carlos Henrique Casimiro",
+    "goals": 3,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "458",
+    "name": "Kobbie Mainoo",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "459",
+    "name": "Manuel Ugarte Ribeiro",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "460",
+    "name": "Toby Collyer",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "461",
+    "name": "Jayce Fitzgerald",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "462",
+    "name": "Jack Fletcher",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "463",
+    "name": "Sékou Koné",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "464",
+    "name": "Jack Moorhouse",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "465",
+    "name": "Rasmus Højlund",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "466",
+    "name": "Joshua Zirkzee",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "467",
+    "name": "Chido Obi",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "468",
+    "name": "Ethan Wheatley",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "681",
+    "name": "Benjamin Sesko",
+    "goals": 2,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "733",
+    "name": "Senne Lammens",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Man Utd"
+    ]
+  },
+  {
+    "id": "52",
+    "name": "Jacob Ramsey",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "135",
+    "name": "Yoane Wissa",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "469",
+    "name": "Nick Pope",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "471",
+    "name": "Mark Gillespie",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "472",
+    "name": "Odysseas Vlachodimos",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "473",
+    "name": "Lewis Hall",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "474",
+    "name": "Fabian Schär",
+    "goals": 0,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "475",
+    "name": "Sven Botman",
+    "goals": 0,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "476",
+    "name": "Dan Burn",
+    "goals": 0,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "477",
+    "name": "Tino Livramento",
+    "goals": 0,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "478",
+    "name": "Kieran Trippier",
+    "goals": 0,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "479",
+    "name": "Emil Krafth",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "480",
+    "name": "Jamaal Lascelles",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "481",
+    "name": "Alex Murphy",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "482",
+    "name": "Harrison Ashby",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "483",
+    "name": "Miodrag Pivaš",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "484",
+    "name": "Matt Targett",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "485",
+    "name": "Anthony Gordon",
+    "goals": 0,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "486",
+    "name": "Anthony Elanga",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "487",
+    "name": "Harvey Barnes",
+    "goals": 3,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "488",
+    "name": "Bruno Guimarães Rodriguez Moura",
+    "goals": 3,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "489",
+    "name": "Jacob Murphy",
+    "goals": 2,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "490",
+    "name": "Joelinton Cássio Apolinário de Lira",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "491",
+    "name": "Sandro Tonali",
+    "goals": 0,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "492",
+    "name": "Antoñito Cordero Campillo",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "494",
+    "name": "Joe Willock",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "495",
+    "name": "Isaac Hayden",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "496",
+    "name": "Garang Kuol",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "497",
+    "name": "Lewis Miley",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "498",
+    "name": "Joe White",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "500",
+    "name": "William Osula",
+    "goals": 1,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "501",
+    "name": "Sean Neave",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "674",
+    "name": "Aaron Ramsdale",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "684",
+    "name": "Malick Thiaw",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "689",
+    "name": "Seung-Soo Park",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "714",
+    "name": "Nick Woltemade",
+    "goals": 4,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "753",
+    "name": "John Ruddy",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Newcastle"
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Oleksandr Zinchenko",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "426",
+    "name": "James McAtee",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "502",
+    "name": "Matz Sels",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "503",
+    "name": "Carlos Miguel dos Santos Pereira",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "504",
+    "name": "Matt Turner",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "505",
+    "name": "Nikola Milenković",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "506",
+    "name": "Murillo Costa dos Santos",
+    "goals": 1,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "507",
+    "name": "Ola Aina",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "508",
+    "name": "Neco Williams",
+    "goals": 1,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "509",
+    "name": "David Mota Veiga Teixeira do Carmo",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "510",
+    "name": "Jair Paula da Cunha Filho",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "511",
+    "name": "Felipe Rodrigues da Silva",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "512",
+    "name": "Omar Richards",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "513",
+    "name": "Zach Abbott",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "514",
+    "name": "Willy Boly",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "515",
+    "name": "Morgan Gibbs-White",
+    "goals": 3,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "516",
+    "name": "Callum Hudson-Odoi",
+    "goals": 1,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "517",
+    "name": "Elliot Anderson",
+    "goals": 1,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "518",
+    "name": "João Pedro Ferreira da Silva",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "519",
+    "name": "Nicolás Domínguez",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "520",
+    "name": "Lewis O'Brien",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "521",
+    "name": "Ibrahim Sangaré",
+    "goals": 1,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "522",
+    "name": "Ryan Yates",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "523",
+    "name": "Eric da Silva Moreira",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "524",
+    "name": "Marko Stamenić",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "525",
+    "name": "Chris Wood",
+    "goals": 2,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "526",
+    "name": "Igor Jesus Maciel da Cruz",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "527",
+    "name": "Taiwo Awoniyi",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "669",
+    "name": "Dan Ndoye",
+    "goals": 1,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "675",
+    "name": "Angus Gunn",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "693",
+    "name": "Omari Hutchinson",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "696",
+    "name": "Arnaud Kalimuendo",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "699",
+    "name": "Douglas Luiz Soares de Paulo",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "715",
+    "name": "John Victor Maciel Furtado",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "716",
+    "name": "Nicolò Savona",
+    "goals": 2,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "729",
+    "name": "Luis Eduardo Soares da Silva",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "734",
+    "name": "Dilane Bakwa",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Nott'm Forest"
+    ]
+  },
+  {
+    "id": "528",
+    "name": "Anthony Patterson",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "529",
+    "name": "Simon Moore",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "530",
+    "name": "Blondy Nna Noukeu",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "531",
+    "name": "Daniel Ballard",
+    "goals": 2,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "532",
+    "name": "Trai Hume",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "533",
+    "name": "Aji Alese",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "534",
+    "name": "Joe Anderson",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "535",
+    "name": "Dennis Cirkin",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "536",
+    "name": "Leo Fuhr Hjelde",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "537",
+    "name": "Niall Huggins",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "538",
+    "name": "Zak Johnson",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "539",
+    "name": "Luke O'Nien",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "540",
+    "name": "Timothée Pembélé",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "541",
+    "name": "Reinildo Mandava",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "542",
+    "name": "Jenson Seelt",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "543",
+    "name": "Simon Adingra",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "544",
+    "name": "Habib Diarra",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "545",
+    "name": "Patrick Roberts",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "546",
+    "name": "Milan Aleksić",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "547",
+    "name": "Enzo Le Fée",
+    "goals": 1,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "548",
+    "name": "Romaine Mundle",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "549",
+    "name": "Dan Neil",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "550",
+    "name": "Ian Poveda-Ocampo",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "551",
+    "name": "Chris Rigg",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "552",
+    "name": "Noah Sadiki",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "553",
+    "name": "Chemsdine Talbi",
+    "goals": 1,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "554",
+    "name": "Abdoullah Ba",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "555",
+    "name": "Alan Browne",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "556",
+    "name": "Pierre Ekwah Elimby",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "557",
+    "name": "Harrison Jones",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "558",
+    "name": "Jay Matete",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "559",
+    "name": "Nectarios Triantis",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "560",
+    "name": "Wilson Isidor",
+    "goals": 4,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "561",
+    "name": "Eliezer Mayenda Dossou",
+    "goals": 1,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "562",
+    "name": "Ahmed Abdullahi",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "563",
+    "name": "Luís Hemir Silva Semedo",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "564",
+    "name": "Nazarii Rusyn",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "670",
+    "name": "Robin Roefs",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "678",
+    "name": "Arthur Masuaku",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "683",
+    "name": "Omar Alderete",
+    "goals": 1,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "694",
+    "name": "Nordi Mukiele",
+    "goals": 1,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "724",
+    "name": "Lutsharel Geertruida",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "730",
+    "name": "Brian Brobbey",
+    "goals": 1,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "735",
+    "name": "Bertrand Traoré",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Sunderland"
+    ]
+  },
+  {
+    "id": "565",
+    "name": "Guglielmo Vicario",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "566",
+    "name": "Brandon Austin",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "567",
+    "name": "Antonín Kinský",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "568",
+    "name": "Pedro Porro Sauceda",
+    "goals": 0,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "569",
+    "name": "Cristian Romero",
+    "goals": 0,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "570",
+    "name": "Kevin Danso",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "571",
+    "name": "Ben Davies",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "572",
+    "name": "Radu Drăgușin",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "573",
+    "name": "Djed Spence",
+    "goals": 0,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "574",
+    "name": "Destiny Udogie",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "575",
+    "name": "Micky van de Ven",
+    "goals": 3,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "576",
+    "name": "Ashley Phillips",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "577",
+    "name": "Takai Kōta",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "578",
+    "name": "Luka Vušković",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "579",
+    "name": "Son Heung-min",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "580",
+    "name": "Brennan Johnson",
+    "goals": 2,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "582",
+    "name": "Mohammed Kudus",
+    "goals": 1,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "583",
+    "name": "Dejan Kulusevski",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "584",
+    "name": "Mathys Tel",
+    "goals": 2,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "585",
+    "name": "Rodrigo Bentancur",
+    "goals": 1,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "586",
+    "name": "Lucas Bergvall",
+    "goals": 1,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "587",
+    "name": "Yves Bissouma",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "588",
+    "name": "Wilson Odobert",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "589",
+    "name": "Manor Solomon",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "590",
+    "name": "Bryan Gil Salvatierra",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "591",
+    "name": "Archie Gray",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "592",
+    "name": "Mikey Moore",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "593",
+    "name": "Pape Matar Sarr",
+    "goals": 2,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "594",
+    "name": "Yang Min-hyeok",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "595",
+    "name": "Callum Olusesi",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "596",
+    "name": "Dominic Solanke-Mitchell",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "597",
+    "name": "Richarlison de Andrade",
+    "goals": 5,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "598",
+    "name": "Will Lankshear",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "599",
+    "name": "Dane Scarlett",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "673",
+    "name": "João Maria Lobo Alves Palhares Costa Palhinha Gonçalves",
+    "goals": 2,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "717",
+    "name": "Xavi Simons",
+    "goals": 0,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "726",
+    "name": "Randal Kolo Muani",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "745",
+    "name": "Jun'ai Byfield",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "750",
+    "name": "James Rowswell",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "751",
+    "name": "Yusuf Akhamrich",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Spurs"
+    ]
+  },
+  {
+    "id": "149",
+    "name": "Igor Julio dos Santos de Paulo",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "600",
+    "name": "Alphonse Areola",
+    "goals": 0,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "601",
+    "name": "Wes Foderingham",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "602",
+    "name": "Krisztián Hegyi",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "603",
+    "name": "El Hadji Malick Diouf",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "604",
+    "name": "Emerson Palmieri dos Santos",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "605",
+    "name": "Maximilian Kilman",
+    "goals": 0,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "606",
+    "name": "Konstantinos Mavropanos",
+    "goals": 0,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "607",
+    "name": "Nayef Aguerd",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "608",
+    "name": "Ollie Scarles",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "609",
+    "name": "Jean-Clair Todibo",
+    "goals": 0,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "610",
+    "name": "Aaron Wan-Bissaka",
+    "goals": 0,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "611",
+    "name": "Kaelan Casey",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "612",
+    "name": "Lucas Tolentino Coelho de Lima",
+    "goals": 3,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "613",
+    "name": "Tomáš Souček",
+    "goals": 2,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "614",
+    "name": "James Ward-Prowse",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "615",
+    "name": "Crysencio Summerville",
+    "goals": 0,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "616",
+    "name": "Edson Álvarez Velázquez",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "617",
+    "name": "Maxwel Cornet",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "618",
+    "name": "Guido Rodríguez",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "619",
+    "name": "Luis Guilherme Lira dos Santos",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "620",
+    "name": "George Earthy",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "621",
+    "name": "Andy Irving",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "622",
+    "name": "Lewis Orford",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "623",
+    "name": "Freddie Potts",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "624",
+    "name": "Jarrod Bowen",
+    "goals": 3,
+    "appearances": 12,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "625",
+    "name": "Niclas Füllkrug",
+    "goals": 0,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "626",
+    "name": "Callum Marshall",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "659",
+    "name": "Kyle Walker-Peters",
+    "goals": 1,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "679",
+    "name": "Mads Hermansen",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "708",
+    "name": "Mateus Gonçalo Espanha Fernandes",
+    "goals": 1,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "718",
+    "name": "Soungoutou Magassa",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "738",
+    "name": "Lukasz Fabianski",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "747",
+    "name": "Ezra Mayers",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "752",
+    "name": "Airidas Golambeckis",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "West Ham"
+    ]
+  },
+  {
+    "id": "627",
+    "name": "Sam Johnstone",
+    "goals": 0,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "628",
+    "name": "José Malheiro de Sá",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "629",
+    "name": "Daniel Bentley",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "631",
+    "name": "Emmanuel Agbadou",
+    "goals": 0,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "632",
+    "name": "Matt Doherty",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "633",
+    "name": "Hugo Bueno López",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "634",
+    "name": "Yerson Mosquera Valdelamar",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "635",
+    "name": "Rodrigo Martins Gomes",
+    "goals": 1,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "636",
+    "name": "Santiago Ignacio Bueno",
+    "goals": 1,
+    "appearances": 8,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "637",
+    "name": "Toti Gomes",
+    "goals": 0,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "638",
+    "name": "Ki-Jana Hoever",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "639",
+    "name": "Bastien Meupiyou Menadjou",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "640",
+    "name": "Pedro Cardoso de Lima",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "641",
+    "name": "Alfie Pond",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "642",
+    "name": "Hwang Hee-chan",
+    "goals": 1,
+    "appearances": 5,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "643",
+    "name": "André Trindade da Costa Neto",
+    "goals": 0,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "644",
+    "name": "Jean-Ricner Bellegarde",
+    "goals": 0,
+    "appearances": 6,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "645",
+    "name": "Fer López González",
+    "goals": 0,
+    "appearances": 2,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "646",
+    "name": "João Victor Gomes da Silva",
+    "goals": 0,
+    "appearances": 11,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "647",
+    "name": "Gonçalo Manuel Ganchinho Guedes",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "648",
+    "name": "Marshall Munetsi",
+    "goals": 1,
+    "appearances": 10,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "649",
+    "name": "Boubacar Traoré",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "650",
+    "name": "Tawanda Chirewa",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "651",
+    "name": "Tom Edozie",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "652",
+    "name": "Enso González Medina",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "653",
+    "name": "Joe Hodge",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "654",
+    "name": "Jørgen Strand Larsen",
+    "goals": 1,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "655",
+    "name": "Fábio Soares Silva",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "656",
+    "name": "Saša Kalajdžić",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "657",
+    "name": "Leon Chiwome",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "658",
+    "name": "Nathan Fraser",
+    "goals": 0,
+    "appearances": 0,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "663",
+    "name": "Jhon Arias",
+    "goals": 0,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "682",
+    "name": "David Møller Wolfe",
+    "goals": 0,
+    "appearances": 3,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "695",
+    "name": "Jackson Tchatchoua",
+    "goals": 0,
+    "appearances": 7,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "709",
+    "name": "Ladislav Krejcí",
+    "goals": 1,
+    "appearances": 9,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "720",
+    "name": "Tolu Arokodare",
+    "goals": 0,
+    "appearances": 4,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  },
+  {
+    "id": "749",
+    "name": "Mateus Mané",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Wolves"
+    ]
+  }
+]

@@ -8,7 +8,7 @@ import express, {
 } from "express";
 
 import { registerRoutes } from "./routes";
-import { initializePlayerDatabase } from "./transfermarkt-scraper";
+import { initializePlayerDatabase } from "./transfermarkt-api-client";
 
 export function log(message: string, source = "express") {
   const formattedTime = new Date().toLocaleTimeString("en-US", {

@@ -1,4 +1,4 @@
-import { getPlayers, searchPlayers as tmSearchPlayers, findPlayerExact as tmFindPlayerExact, filterPlayersByNationality as tmFilterByNationality } from './transfermarkt-scraper';
+import { getPlayers as getTransfermarktPlayers, searchPlayers as tmSearchPlayers, findPlayerByName as tmFindPlayerByName } from './transfermarkt-api-client';
 
 export interface FootballPlayer {
   name: string;
@@ -202,22 +202,53 @@ const fallbackPlayers: FootballPlayer[] = [
   { name: "Carl Jenkinson", goals: 0, appearances: 23, clubs: ["Arsenal"], nationality: "England" },
 ];
 
-// Use getter to always access the latest data
+// Use getter to always access the latest data from Transfermarkt API
 export function getPremierLeaguePlayers(): FootballPlayer[] {
-  const players = getPlayers();
-  return players.length > 0 ? players : fallbackPlayers;
+  const players = getTransfermarktPlayers();
+  
+  // Convert Transfermarkt players to FootballPlayer format
+  const converted = players.map(p => ({
+    name: p.name,
+    goals: p.goals,
+    appearances: p.appearances,
+    clubs: p.clubs,
+    nationality: p.nationality,
+  }));
+  
+  return converted.length > 0 ? converted : fallbackPlayers;
 }
 
 export function searchPlayers(query: string): FootballPlayer[] {
   const results = tmSearchPlayers(query);
-  return results.length > 0 ? results : fallbackPlayers
+  
+  if (results.length > 0) {
+    return results.map(p => ({
+      name: p.name,
+      goals: p.goals,
+      appearances: p.appearances,
+      clubs: p.clubs,
+      nationality: p.nationality,
+    }));
+  }
+  
+  // Fallback search
+  return fallbackPlayers
     .filter(player => player.name.toLowerCase().includes(query.toLowerCase().trim()))
     .slice(0, 10);
 }
 
 export function findPlayerExact(name: string): FootballPlayer | undefined {
-  const result = tmFindPlayerExact(name);
-  if (result) return result;
+  const result = tmFindPlayerByName(name);
+  
+  if (result) {
+    return {
+      name: result.name,
+      goals: result.goals,
+      appearances: result.appearances,
+      clubs: result.clubs,
+      nationality: result.nationality,
+    };
+  }
   
   const normalizedName = name.toLowerCase().trim();
   return fallbackPlayers.find(
@@ -238,8 +269,8 @@ export function filterPlayersByClub(club: string): FootballPlayer[] {
 }
 
 export function filterPlayersByNationality(nationality: string): FootballPlayer[] {
-  const results = tmFilterByNationality(nationality);
-  return results.length > 0 ? results : fallbackPlayers.filter(player =>
+  const allPlayers = getPremierLeaguePlayers();
+  return allPlayers.filter(player =>
     player.nationality.toLowerCase() === nationality.toLowerCase()
   );
 }
