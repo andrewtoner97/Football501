@@ -50,26 +50,31 @@ Preferred communication style: Simple, everyday language.
 - Server-authoritative game state with validation on all moves
 - Question generation using template system with random club/nationality filters
 - Answer validation checking player existence, category match, and filter compliance
+- **Club-specific scoring**: Questions filtered by club award club-specific points (e.g., "goals for Southampton" = Southampton goals only, not career total)
 - Scoring engine with bust detection (>180) and checkout rules (0 to -10)
 
 **Data Layer**
-- Comprehensive player database with **4,798 Premier League players** across four data sources (1992-2025):
+- Comprehensive player database with **4,798 Premier League players** across three data sources (1992-2025):
   - **TimHoare historical archive (1992-2020)**: 3,773 players parsed from 332K CSV rows (teams.csv + events.csv)
     - Match-based statistics (more accurate than fantasy scoring)
-    - Complete club histories for each player
+    - **Club-specific breakdowns**: Each player has per-club goals and appearances
     - Goals from event logs, appearances from team sheets
-  - **Curated historical players**: 143 legends with detailed club histories (supplements TimHoare data)
   - **FPL archive (2021-2025)**: 1,021 players from recent seasons (avoids overlap with TimHoare)
+    - **Per-club aggregation**: Stats aggregated by club across multiple seasons
   - **Live FPL API (2024-25)**: 754 current season players for latest data
-- Four-tier merge architecture with intelligent deduplication:
-  - TimHoare as authoritative source for 1992-2020
-  - FPL archive adds 2021-2025 stats to existing players or creates new entries
-  - Live API updates club transfers without double-counting stats
+    - Club transfers tracked without double-counting stats
+- Three-tier merge architecture with intelligent deduplication:
+  - TimHoare as authoritative source for 1992-2020 club-specific data
+  - FPL archive ADDS stats to existing players or creates new entries (merges same-club stats)
+  - Live API updates current club without overwriting historical data
+  - **Curated fallback**: Empty (removed to prevent synthetic evenly-split stats from corrupting club-specific scoring)
+- **Club-specific data structure**: `clubStats: [{club: string, goals: number, appearances: number}]`
+  - Helper functions: `getClubGoals()`, `getClubAppearances()`, `getTotalGoals()`, `getTotalAppearances()`
+  - Example: Sadio Mané has Southampton: 21 goals/54 apps, Liverpool: 79 goals/151 apps
 - Comprehensive club normalization covering all 51 Premier League teams (1992-2025):
   - Handles rebrands, abbreviations, and FPL naming conventions
   - Canonical mapping: "Man City" → "Manchester City", "Spurs" → "Tottenham Hotspur", etc.
 - Player search functionality with fuzzy matching for autocomplete
-- Structured player data including goals, appearances, clubs[], and nationality
 - Filter-based querying for club-specific and nationality-specific questions
 - JSON file caching for performance with automatic rebuild on server restart
 
