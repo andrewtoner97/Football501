@@ -136,7 +136,6 @@ export function AnswerInput({ gameId, question, currentPlayer }: AnswerInputProp
               </PopoverTrigger>
               <PopoverContent className="w-[var(--radix-popover-trigger-width)] p-0" align="start">
                 <Command>
-                  <CommandInput placeholder="Search players..." value={input} />
                   <CommandList>
                     <CommandEmpty>No players found.</CommandEmpty>
                     <CommandGroup>
@@ -148,16 +147,7 @@ export function AnswerInput({ gameId, question, currentPlayer }: AnswerInputProp
                           className="cursor-pointer"
                           data-testid={`option-player-${idx}`}
                         >
-                          <div className="flex items-center justify-between w-full">
-                            <span className="font-medium">{player.name}</span>
-                            <span className="text-sm text-muted-foreground">
-                              {question.category === "goals" && player.goals !== undefined
-                                ? `${player.goals} goals`
-                                : question.category === "appearances" && player.appearances !== undefined
-                                ? `${player.appearances} apps`
-                                : ""}
-                            </span>
-                          </div>
+                          <span className="font-medium">{player.name}</span>
                         </CommandItem>
                       ))}
                     </CommandGroup>
