@@ -6228,7 +6228,7 @@
     "id": "timhoare-2417",
     "name": "Cesc Fàbregas",
     "goals": 45,
-    "appearances": 295,
+    "appearances": 455,
     "nationality": "Spain",
     "clubs": [
       "Arsenal",
@@ -6492,8 +6492,8 @@
   {
     "id": "timhoare-3600",
     "name": "Séamus Coleman",
-    "goals": 20,
-    "appearances": 248,
+    "goals": 22,
+    "appearances": 306,
     "nationality": "Ireland",
     "clubs": [
       "Everton"
@@ -7758,8 +7758,8 @@
   {
     "id": "timhoare-6519",
     "name": "Sadio Mané",
-    "goals": 100,
-    "appearances": 205,
+    "goals": 127,
+    "appearances": 300,
     "nationality": "Senegal",
     "clubs": [
       "Liverpool",
@@ -7770,7 +7770,7 @@
     "id": "timhoare-11347",
     "name": "Cédric Soares",
     "goals": 3,
-    "appearances": 136,
+    "appearances": 263,
     "nationality": "Portugal",
     "clubs": [
       "Arsenal",
@@ -8231,8 +8231,8 @@
   {
     "id": "timhoare-4148",
     "name": "Yaya Touré",
-    "goals": 51,
-    "appearances": 211,
+    "goals": 59,
+    "appearances": 316,
     "nationality": "Cote D'Ivoire",
     "clubs": [
       "Manchester City"
@@ -8561,8 +8561,8 @@
   {
     "id": "timhoare-4328",
     "name": "Sergio Agüero",
-    "goals": 154,
-    "appearances": 228,
+    "goals": 184,
+    "appearances": 275,
     "nationality": "Argentina",
     "clubs": [
       "Manchester City"
@@ -8570,15 +8570,16 @@
   },
   {
     "id": "timhoare-2537",
-    "name": "Asmir Begovic",
+    "name": "Asmir Begović",
     "goals": 1,
-    "appearances": 247,
+    "appearances": 251,
     "nationality": "Bosnia And Herzegovina",
     "clubs": [
       "Bournemouth",
       "Chelsea",
       "Portsmouth",
-      "Stoke City"
+      "Stoke City",
+      "Everton"
     ]
   },
   {
@@ -8677,9 +8678,9 @@
   },
   {
     "id": "timhoare-5879",
-    "name": "Aleksandar Mitrovic",
-    "goals": 18,
-    "appearances": 59,
+    "name": "Aleksandar Mitrović",
+    "goals": 32,
+    "appearances": 82,
     "nationality": "Serbia",
     "clubs": [
       "Fulham",
@@ -8926,7 +8927,7 @@
     "id": "timhoare-13492",
     "name": "N'Golo Kanté",
     "goals": 12,
-    "appearances": 183,
+    "appearances": 251,
     "nationality": "France",
     "clubs": [
       "Chelsea",
@@ -9486,8 +9487,8 @@
   {
     "id": "timhoare-4572",
     "name": "Loïc Rémy",
-    "goals": 27,
-    "appearances": 49,
+    "goals": 28,
+    "appearances": 116,
     "nationality": "France",
     "clubs": [
       "Chelsea",
@@ -13151,11 +13152,12 @@
   {
     "id": "timhoare-5384",
     "name": "Leroy Sané",
-    "goals": 25,
-    "appearances": 68,
+    "goals": 39,
+    "appearances": 135,
     "nationality": "Germany",
     "clubs": [
-      "Manchester City"
+      "Manchester City",
+      "Chelsea"
     ]
   },
   {
@@ -17610,11 +17612,12 @@
   {
     "id": "timhoare-16801",
     "name": "Antonio Rüdiger",
-    "goals": 8,
-    "appearances": 111,
+    "goals": 11,
+    "appearances": 238,
     "nationality": "Germany",
     "clubs": [
-      "Chelsea"
+      "Chelsea",
+      "Real Madrid"
     ]
   },
   {
@@ -17955,8 +17958,8 @@
   {
     "id": "timhoare-5804",
     "name": "Álvaro Morata",
-    "goals": 16,
-    "appearances": 35,
+    "goals": 51,
+    "appearances": 135,
     "nationality": "Spain",
     "clubs": [
       "Chelsea"
@@ -18754,12 +18757,13 @@
   },
   {
     "id": "timhoare-6451",
-    "name": "Martin Dubravka",
+    "name": "Martin Dúbravka",
     "goals": 0,
     "appearances": 148,
     "nationality": "Slovakia",
     "clubs": [
-      "Newcastle United"
+      "Newcastle United",
+      "Burnley"
     ]
   },
   {
@@ -24809,8 +24813,8 @@
   {
     "id": "timhoare-11071",
     "name": "Raúl Jiménez",
-    "goals": 49,
-    "appearances": 155,
+    "goals": 62,
+    "appearances": 229,
     "nationality": "Mexico",
     "clubs": [
       "Wolverhampton Wanderers",
@@ -25016,12 +25020,13 @@
   },
   {
     "id": "timhoare-12520",
-    "name": "Mateo Kovacic",
-    "goals": 4,
-    "appearances": 80,
+    "name": "Mateo Kovačić",
+    "goals": 11,
+    "appearances": 121,
     "nationality": "Croatia",
     "clubs": [
-      "Chelsea"
+      "Chelsea",
+      "Manchester City"
     ]
   },
   {
@@ -25613,8 +25618,8 @@
   {
     "id": "timhoare-54312",
     "name": "Miguel Almirón",
-    "goals": 5,
-    "appearances": 63,
+    "goals": 11,
+    "appearances": 181,
     "nationality": "Paraguay",
     "clubs": [
       "Newcastle United"
@@ -28846,7 +28851,7 @@
   },
   {
     "id": "timhoare-49796",
-    "name": "Ismaila Sarr",
+    "name": "Ismaïla Sarr",
     "goals": 18,
     "appearances": 73,
     "nationality": "Senegal",
@@ -28868,11 +28873,12 @@
   {
     "id": "timhoare-5051",
     "name": "João Cancelo",
-    "goals": 2,
-    "appearances": 27,
+    "goals": 10,
+    "appearances": 195,
     "nationality": "Portugal",
     "clubs": [
-      "Manchester City"
+      "Manchester City",
+      "Bayern Munich"
     ]
   },
   {
@@ -29257,9 +29263,9 @@
   },
   {
     "id": "timhoare-25183",
-    "name": "Tomas Soucek",
-    "goals": 10,
-    "appearances": 77,
+    "name": "Tomáš Souček",
+    "goals": 26,
+    "appearances": 137,
     "nationality": "Czech Republic",
     "clubs": [
       "West Ham United"
@@ -39753,37 +39759,6 @@
     ]
   },
   {
-    "id": "hist-sergio aguero",
-    "name": "Sergio Aguero",
-    "goals": 184,
-    "appearances": 275,
-    "nationality": "Argentina",
-    "clubs": [
-      "Manchester City"
-    ]
-  },
-  {
-    "id": "hist-yaya toure",
-    "name": "Yaya Toure",
-    "goals": 59,
-    "appearances": 316,
-    "nationality": "Ivory Coast",
-    "clubs": [
-      "Manchester City"
-    ]
-  },
-  {
-    "id": "hist-sadio mane",
-    "name": "Sadio Mane",
-    "goals": 111,
-    "appearances": 269,
-    "nationality": "Senegal",
-    "clubs": [
-      "Southampton",
-      "Liverpool"
-    ]
-  },
-  {
     "id": "hist-heungmin son",
     "name": "Heung-Min Son",
     "goals": 144,
@@ -39801,17 +39776,6 @@
     "nationality": "Norway",
     "clubs": [
       "Manchester City"
-    ]
-  },
-  {
-    "id": "hist-cesc fabregas",
-    "name": "Cesc Fabregas",
-    "goals": 39,
-    "appearances": 455,
-    "nationality": "Spain",
-    "clubs": [
-      "Arsenal",
-      "Chelsea"
     ]
   },
   {
@@ -39846,17 +39810,6 @@
     "nationality": "Spain",
     "clubs": [
       "Liverpool"
-    ]
-  },
-  {
-    "id": "hist-joao cancelo",
-    "name": "Joao Cancelo",
-    "goals": 8,
-    "appearances": 181,
-    "nationality": "Portugal",
-    "clubs": [
-      "Manchester City",
-      "Bayern Munich"
     ]
   },
   {
@@ -39901,17 +39854,6 @@
     ]
   },
   {
-    "id": "hist-leroy sane",
-    "name": "Leroy Sane",
-    "goals": 39,
-    "appearances": 135,
-    "nationality": "Germany",
-    "clubs": [
-      "Manchester City",
-      "Chelsea"
-    ]
-  },
-  {
     "id": "hist-kalvin phillips",
     "name": "Kalvin Phillips",
     "goals": 1,
@@ -39926,33 +39868,12 @@
   },
   {
     "id": "hist-julian alvarez",
-    "name": "Julian Alvarez",
-    "goals": 28,
-    "appearances": 73,
+    "name": "Julián Álvarez",
+    "goals": 48,
+    "appearances": 118,
     "nationality": "Argentina",
     "clubs": [
       "Manchester City"
-    ]
-  },
-  {
-    "id": "hist-ngolo kante",
-    "name": "N'Golo Kante",
-    "goals": 8,
-    "appearances": 226,
-    "nationality": "France",
-    "clubs": [
-      "Chelsea"
-    ]
-  },
-  {
-    "id": "hist-antonio rudiger",
-    "name": "Antonio Rudiger",
-    "goals": 8,
-    "appearances": 204,
-    "nationality": "Germany",
-    "clubs": [
-      "Chelsea",
-      "Real Madrid"
     ]
   },
   {
@@ -39978,9 +39899,9 @@
   },
   {
     "id": "hist-lisandro martinez",
-    "name": "Lisandro Martinez",
-    "goals": 4,
-    "appearances": 76,
+    "name": "Lisandro Martínez",
+    "goals": 7,
+    "appearances": 126,
     "nationality": "Argentina",
     "clubs": [
       "Manchester United"
@@ -40009,37 +39930,6 @@
     ]
   },
   {
-    "id": "hist-raul jimenez",
-    "name": "Raul Jimenez",
-    "goals": 37,
-    "appearances": 147,
-    "nationality": "Mexico",
-    "clubs": [
-      "Wolverhampton Wanderers"
-    ]
-  },
-  {
-    "id": "hist-alvaro morata",
-    "name": "Alvaro Morata",
-    "goals": 51,
-    "appearances": 135,
-    "nationality": "Spain",
-    "clubs": [
-      "Chelsea"
-    ]
-  },
-  {
-    "id": "hist-loic remy",
-    "name": "Loic Remy",
-    "goals": 28,
-    "appearances": 116,
-    "nationality": "France",
-    "clubs": [
-      "Chelsea",
-      "Newcastle United"
-    ]
-  },
-  {
     "id": "hist-papiss cisse",
     "name": "Papiss Cisse",
     "goals": 41,
@@ -40047,17 +39937,6 @@
     "nationality": "Senegal",
     "clubs": [
       "Newcastle United"
-    ]
-  },
-  {
-    "id": "hist-cedric soares",
-    "name": "Cedric Soares",
-    "goals": 1,
-    "appearances": 247,
-    "nationality": "Portugal",
-    "clubs": [
-      "Southampton",
-      "Arsenal"
     ]
   },
   {
@@ -40102,16 +39981,6 @@
     ]
   },
   {
-    "id": "hist-miguel almiron",
-    "name": "Miguel Almiron",
-    "goals": 10,
-    "appearances": 162,
-    "nationality": "Paraguay",
-    "clubs": [
-      "Newcastle United"
-    ]
-  },
-  {
     "id": "hist-fabio silva",
     "name": "Fabio Silva",
     "goals": 6,
@@ -40143,7 +40012,7 @@
     ]
   },
   {
-    "id": "hist-moiss caicedo",
+    "id": "hist-moises caicedo",
     "name": "Moisés Caicedo",
     "goals": 6,
     "appearances": 62,
@@ -40174,7 +40043,7 @@
     ]
   },
   {
-    "id": "fpl-gabriel magalhes",
+    "id": "fpl-gabriel magalhaes",
     "name": "Gabriel Magalhães",
     "goals": 5,
     "appearances": 34,
@@ -40247,7 +40116,7 @@
     ]
   },
   {
-    "id": "fpl-emiliano buenda stati",
+    "id": "fpl-emiliano buendia stati",
     "name": "Emiliano Buendía Stati",
     "goals": 9,
     "appearances": 49,
@@ -40385,7 +40254,7 @@
   },
   {
     "id": "fpl-david raya martin",
-    "name": "David Raya Martin",
+    "name": "David Raya Martín",
     "goals": 0,
     "appearances": 132,
     "nationality": "Unknown",
@@ -40395,7 +40264,7 @@
     ]
   },
   {
-    "id": "fpl-sergi cans",
+    "id": "fpl-sergi canos",
     "name": "Sergi Canós",
     "goals": 3,
     "appearances": 23,
@@ -40567,7 +40436,7 @@
     ]
   },
   {
-    "id": "fpl-lvaro fernndez",
+    "id": "fpl-alvaro fernandez",
     "name": "Álvaro Fernández",
     "goals": 0,
     "appearances": 12,
@@ -40607,7 +40476,7 @@
     ]
   },
   {
-    "id": "fpl-jol veltman",
+    "id": "fpl-joel veltman",
     "name": "Joël Veltman",
     "goals": 3,
     "appearances": 93,
@@ -40617,7 +40486,7 @@
     ]
   },
   {
-    "id": "fpl-robert snchez",
+    "id": "fpl-robert sanchez",
     "name": "Robert Sánchez",
     "goals": 0,
     "appearances": 108,
@@ -40818,7 +40687,7 @@
     ]
   },
   {
-    "id": "fpl-sal guez",
+    "id": "fpl-saul niguez",
     "name": "Saúl Ñíguez",
     "goals": 0,
     "appearances": 5,
@@ -40869,7 +40738,7 @@
     ]
   },
   {
-    "id": "fpl-marc guhi",
+    "id": "fpl-marc guehi",
     "name": "Marc Guéhi",
     "goals": 6,
     "appearances": 129,
@@ -40901,23 +40770,13 @@
   },
   {
     "id": "fpl-odsonne edouard",
-    "name": "Odsonne Edouard",
+    "name": "Odsonne Édouard",
     "goals": 18,
     "appearances": 56,
     "nationality": "Unknown",
     "clubs": [
       "Crystal Palace",
       "Leicester City"
-    ]
-  },
-  {
-    "id": "fpl-seamus coleman",
-    "name": "Seamus Coleman",
-    "goals": 2,
-    "appearances": 58,
-    "nationality": "Unknown",
-    "clubs": [
-      "Everton"
     ]
   },
   {
@@ -40931,7 +40790,7 @@
     ]
   },
   {
-    "id": "fpl-andr filipe tavares gomes",
+    "id": "fpl-andre filipe tavares gomes",
     "name": "André Filipe Tavares Gomes",
     "goals": 0,
     "appearances": 7,
@@ -40967,16 +40826,6 @@
     "name": "Bamidele Alli",
     "goals": 1,
     "appearances": 11,
-    "nationality": "Unknown",
-    "clubs": [
-      "Everton"
-    ]
-  },
-  {
-    "id": "fpl-asmir begovi",
-    "name": "Asmir Begović",
-    "goals": 0,
-    "appearances": 4,
     "nationality": "Unknown",
     "clubs": [
       "Everton"
@@ -41055,7 +40904,7 @@
     ]
   },
   {
-    "id": "fpl-boubakary soumar",
+    "id": "fpl-boubakary soumare",
     "name": "Boubakary Soumaré",
     "goals": 0,
     "appearances": 54,
@@ -41208,7 +41057,7 @@
     ]
   },
   {
-    "id": "fpl-hctor junior firpo adames",
+    "id": "fpl-hector junior firpo adames",
     "name": "Héctor Junior Firpo Adames",
     "goals": 0,
     "appearances": 19,
@@ -41290,7 +41139,7 @@
     ]
   },
   {
-    "id": "fpl-thiago alcntara do nascimento",
+    "id": "fpl-thiago alcantara do nascimento",
     "name": "Thiago Alcántara do Nascimento",
     "goals": 1,
     "appearances": 31,
@@ -41321,16 +41170,17 @@
   },
   {
     "id": "fpl-caoimhin kelleher",
-    "name": "Caoimhin Kelleher",
+    "name": "Caoimhín Kelleher",
     "goals": 0,
     "appearances": 23,
     "nationality": "Unknown",
     "clubs": [
-      "Liverpool"
+      "Liverpool",
+      "Brentford"
     ]
   },
   {
-    "id": "fpl-ibrahima konat",
+    "id": "fpl-ibrahima konate",
     "name": "Ibrahima Konaté",
     "goals": 1,
     "appearances": 74,
@@ -41371,7 +41221,7 @@
     ]
   },
   {
-    "id": "fpl-luis daz",
+    "id": "fpl-luis diaz",
     "name": "Luis Díaz",
     "goals": 29,
     "appearances": 77,
@@ -41381,7 +41231,7 @@
     ]
   },
   {
-    "id": "fpl-joo pedro cavaco cancelo",
+    "id": "fpl-joao pedro cavaco cancelo",
     "name": "João Pedro Cavaco Cancelo",
     "goals": 1,
     "appearances": 36,
@@ -41421,7 +41271,7 @@
     ]
   },
   {
-    "id": "fpl-rben santos gato alves dias",
+    "id": "fpl-ruben santos gato alves dias",
     "name": "Rúben Santos Gato Alves Dias",
     "goals": 2,
     "appearances": 27,
@@ -41547,7 +41397,7 @@
     ]
   },
   {
-    "id": "fpl-jos diogo dalot teixeira",
+    "id": "fpl-jose diogo dalot teixeira",
     "name": "José Diogo Dalot Teixeira",
     "goals": 0,
     "appearances": 20,
@@ -41569,7 +41419,7 @@
     ]
   },
   {
-    "id": "fpl-raphal varane",
+    "id": "fpl-raphael varane",
     "name": "Raphaël Varane",
     "goals": 2,
     "appearances": 57,
@@ -41600,7 +41450,7 @@
     ]
   },
   {
-    "id": "fpl-joelinton cssio apolinrio de lira",
+    "id": "fpl-joelinton cassio apolinario de lira",
     "name": "Joelinton Cássio Apolinário de Lira",
     "goals": 16,
     "appearances": 99,
@@ -41621,7 +41471,7 @@
     ]
   },
   {
-    "id": "fpl-bruno guimares rodriguez moura",
+    "id": "fpl-bruno guimaraes rodriguez moura",
     "name": "Bruno Guimarães Rodriguez Moura",
     "goals": 21,
     "appearances": 114,
@@ -41857,7 +41707,7 @@
     ]
   },
   {
-    "id": "fpl-sergio reguiln",
+    "id": "fpl-sergio reguilon",
     "name": "Sergio Reguilón",
     "goals": 2,
     "appearances": 40,
@@ -41939,7 +41789,7 @@
     ]
   },
   {
-    "id": "fpl-francisco femena far",
+    "id": "fpl-francisco femenia far",
     "name": "Francisco Femenía Far",
     "goals": 0,
     "appearances": 24,
@@ -41979,7 +41829,7 @@
     ]
   },
   {
-    "id": "fpl-imrn louza",
+    "id": "fpl-imran louza",
     "name": "Imrân Louza",
     "goals": 0,
     "appearances": 16,
@@ -41989,7 +41839,7 @@
     ]
   },
   {
-    "id": "fpl-joo pedro junqueira de jesus",
+    "id": "fpl-joao pedro junqueira de jesus",
     "name": "João Pedro Junqueira de Jesus",
     "goals": 22,
     "appearances": 62,
@@ -42022,7 +41872,7 @@
     ]
   },
   {
-    "id": "fpl-juan camilo hernndez surez",
+    "id": "fpl-juan camilo hernandez suarez",
     "name": "Juan Camilo Hernández Suárez",
     "goals": 5,
     "appearances": 13,
@@ -42112,7 +41962,7 @@
     ]
   },
   {
-    "id": "fpl-sad benrahma",
+    "id": "fpl-said benrahma",
     "name": "Saïd Benrahma",
     "goals": 14,
     "appearances": 54,
@@ -42132,7 +41982,7 @@
     ]
   },
   {
-    "id": "fpl-joo filipe iria santos moutinho",
+    "id": "fpl-joao filipe iria santos moutinho",
     "name": "João Filipe Iria Santos Moutinho",
     "goals": 2,
     "appearances": 53,
@@ -42142,7 +41992,7 @@
     ]
   },
   {
-    "id": "fpl-fernando maral",
+    "id": "fpl-fernando marcal",
     "name": "Fernando Marçal",
     "goals": 0,
     "appearances": 16,
@@ -42162,7 +42012,7 @@
     ]
   },
   {
-    "id": "fpl-rben diogo da silva neves",
+    "id": "fpl-ruben diogo da silva neves",
     "name": "Rúben Diogo da Silva Neves",
     "goals": 4,
     "appearances": 30,
@@ -42172,7 +42022,7 @@
     ]
   },
   {
-    "id": "fpl-nlson cabral semedo",
+    "id": "fpl-nelson cabral semedo",
     "name": "Nélson Cabral Semedo",
     "goals": 0,
     "appearances": 119,
@@ -42224,7 +42074,7 @@
     ]
   },
   {
-    "id": "fpl-francisco machado mota de castro trinco",
+    "id": "fpl-francisco machado mota de castro trincao",
     "name": "Francisco Machado Mota de Castro Trincão",
     "goals": 2,
     "appearances": 15,
@@ -42244,7 +42094,7 @@
     ]
   },
   {
-    "id": "fpl-jos malheiro de s",
+    "id": "fpl-jose malheiro de sa",
     "name": "José Malheiro de Sá",
     "goals": 0,
     "appearances": 135,
@@ -42284,7 +42134,7 @@
     ]
   },
   {
-    "id": "fpl-toti antnio gomes",
+    "id": "fpl-toti antonio gomes",
     "name": "Toti António Gomes",
     "goals": 2,
     "appearances": 75,
@@ -42294,7 +42144,7 @@
     ]
   },
   {
-    "id": "fpl-francisco jorge toms oliveira",
+    "id": "fpl-francisco jorge tomas oliveira",
     "name": "Francisco Jorge Tomás Oliveira",
     "goals": 0,
     "appearances": 2,
@@ -42314,7 +42164,7 @@
     ]
   },
   {
-    "id": "fpl-gabriel dos santos magalhes",
+    "id": "fpl-gabriel dos santos magalhaes",
     "name": "Gabriel dos Santos Magalhães",
     "goals": 9,
     "appearances": 98,
@@ -42334,7 +42184,7 @@
     ]
   },
   {
-    "id": "fpl-fbio ferreira vieira",
+    "id": "fpl-fabio ferreira vieira",
     "name": "Fábio Ferreira Vieira",
     "goals": 2,
     "appearances": 9,
@@ -42374,7 +42224,7 @@
     ]
   },
   {
-    "id": "fpl-emiliano martnez romero",
+    "id": "fpl-emiliano martinez romero",
     "name": "Emiliano Martínez Romero",
     "goals": 0,
     "appearances": 104,
@@ -42434,7 +42284,7 @@
     ]
   },
   {
-    "id": "fpl-jhon durn",
+    "id": "fpl-jhon duran",
     "name": "Jhon Durán",
     "goals": 12,
     "appearances": 13,
@@ -42454,7 +42304,7 @@
     ]
   },
   {
-    "id": "fpl-jefferson lerma sols",
+    "id": "fpl-jefferson lerma solis",
     "name": "Jefferson Lerma Solís",
     "goals": 6,
     "appearances": 88,
@@ -42485,7 +42335,7 @@
     ]
   },
   {
-    "id": "fpl-siriki dembl",
+    "id": "fpl-siriki dembele",
     "name": "Siriki Dembélé",
     "goals": 0,
     "appearances": 1,
@@ -42578,7 +42428,7 @@
     ]
   },
   {
-    "id": "fpl-matas via",
+    "id": "fpl-matias vina",
     "name": "Matías Viña",
     "goals": 2,
     "appearances": 5,
@@ -42598,7 +42448,7 @@
     ]
   },
   {
-    "id": "fpl-hamed traor",
+    "id": "fpl-hamed traore",
     "name": "Hamed Traorè",
     "goals": 0,
     "appearances": 5,
@@ -42608,7 +42458,7 @@
     ]
   },
   {
-    "id": "fpl-sergi cans tens",
+    "id": "fpl-sergi canos tenes",
     "name": "Sergi Canós Tenés",
     "goals": 0,
     "appearances": 1,
@@ -42678,7 +42528,7 @@
     ]
   },
   {
-    "id": "fpl-moiss caicedo corozo",
+    "id": "fpl-moises caicedo corozo",
     "name": "Moisés Caicedo Corozo",
     "goals": 3,
     "appearances": 104,
@@ -42741,7 +42591,7 @@
     ]
   },
   {
-    "id": "fpl-pervis estupin",
+    "id": "fpl-pervis estupinan",
     "name": "Pervis Estupiñán",
     "goals": 4,
     "appearances": 70,
@@ -42845,7 +42695,7 @@
     ]
   },
   {
-    "id": "fpl-benot badiashile",
+    "id": "fpl-benoit badiashile",
     "name": "Benoît Badiashile",
     "goals": 1,
     "appearances": 29,
@@ -42855,7 +42705,7 @@
     ]
   },
   {
-    "id": "fpl-joo flix sequeira",
+    "id": "fpl-joao felix sequeira",
     "name": "João Félix Sequeira",
     "goals": 5,
     "appearances": 14,
@@ -42886,7 +42736,7 @@
     ]
   },
   {
-    "id": "fpl-enzo fernndez",
+    "id": "fpl-enzo fernandez",
     "name": "Enzo Fernández",
     "goals": 9,
     "appearances": 74,
@@ -42907,7 +42757,7 @@
     ]
   },
   {
-    "id": "fpl-cheick doucour",
+    "id": "fpl-cheick doucoure",
     "name": "Cheick Doucouré",
     "goals": 0,
     "appearances": 46,
@@ -42988,7 +42838,7 @@
     ]
   },
   {
-    "id": "fpl-cdric alves soares",
+    "id": "fpl-cedric alves soares",
     "name": "Cédric Alves Soares",
     "goals": 0,
     "appearances": 3,
@@ -43020,17 +42870,7 @@
     ]
   },
   {
-    "id": "fpl-aleksandar mitrovi",
-    "name": "Aleksandar Mitrović",
-    "goals": 14,
-    "appearances": 23,
-    "nationality": "Unknown",
-    "clubs": [
-      "Fulham"
-    ]
-  },
-  {
-    "id": "fpl-marek rodk",
+    "id": "fpl-marek rodak",
     "name": "Marek Rodák",
     "goals": 0,
     "appearances": 2,
@@ -43070,7 +42910,7 @@
     ]
   },
   {
-    "id": "fpl-joo palhinha gonalves",
+    "id": "fpl-joao palhinha goncalves",
     "name": "João Palhinha Gonçalves",
     "goals": 7,
     "appearances": 65,
@@ -43131,7 +42971,7 @@
     ]
   },
   {
-    "id": "fpl-carlos vincius alves morais",
+    "id": "fpl-carlos vinicius alves morais",
     "name": "Carlos Vinícius Alves Morais",
     "goals": 7,
     "appearances": 16,
@@ -43142,9 +42982,9 @@
   },
   {
     "id": "fpl-sasa lukic",
-    "name": "Sasa Lukic",
-    "goals": 0,
-    "appearances": 5,
+    "name": "Saša Lukić",
+    "goals": 1,
+    "appearances": 43,
     "nationality": "Unknown",
     "clubs": [
       "Fulham"
@@ -43231,7 +43071,7 @@
     ]
   },
   {
-    "id": "fpl-marc roca junqu",
+    "id": "fpl-marc roca junque",
     "name": "Marc Roca Junqué",
     "goals": 1,
     "appearances": 26,
@@ -43262,7 +43102,7 @@
     ]
   },
   {
-    "id": "fpl-luis sinisterra lucum",
+    "id": "fpl-luis sinisterra lucumi",
     "name": "Luis Sinisterra Lucumí",
     "goals": 5,
     "appearances": 10,
@@ -43283,7 +43123,7 @@
     ]
   },
   {
-    "id": "fpl-maximilian wber",
+    "id": "fpl-maximilian wober",
     "name": "Maximilian Wöber",
     "goals": 0,
     "appearances": 14,
@@ -43324,7 +43164,7 @@
     ]
   },
   {
-    "id": "fpl-fbio freitas gouveia carvalho",
+    "id": "fpl-fabio freitas gouveia carvalho",
     "name": "Fábio Freitas Gouveia Carvalho",
     "goals": 4,
     "appearances": 9,
@@ -43335,7 +43175,7 @@
     ]
   },
   {
-    "id": "fpl-darwin nez ribeiro",
+    "id": "fpl-darwin nunez ribeiro",
     "name": "Darwin Núñez Ribeiro",
     "goals": 25,
     "appearances": 54,
@@ -43395,20 +43235,10 @@
     ]
   },
   {
-    "id": "fpl-rben gato alves dias",
+    "id": "fpl-ruben gato alves dias",
     "name": "Rúben Gato Alves Dias",
     "goals": 0,
     "appearances": 76,
-    "nationality": "Unknown",
-    "clubs": [
-      "Manchester City"
-    ]
-  },
-  {
-    "id": "fpl-julin lvarez",
-    "name": "Julián Álvarez",
-    "goals": 20,
-    "appearances": 45,
     "nationality": "Unknown",
     "clubs": [
       "Manchester City"
@@ -43435,7 +43265,7 @@
     ]
   },
   {
-    "id": "fpl-sergio gmez",
+    "id": "fpl-sergio gomez",
     "name": "Sergio Gómez",
     "goals": 0,
     "appearances": 4,
@@ -43505,16 +43335,6 @@
     ]
   },
   {
-    "id": "fpl-lisandro martnez",
-    "name": "Lisandro Martínez",
-    "goals": 3,
-    "appearances": 50,
-    "nationality": "Unknown",
-    "clubs": [
-      "Manchester United"
-    ]
-  },
-  {
     "id": "fpl-alejandro garnacho",
     "name": "Alejandro Garnacho",
     "goals": 16,
@@ -43565,7 +43385,7 @@
     ]
   },
   {
-    "id": "fpl-miguel almirn rejala",
+    "id": "fpl-miguel almiron rejala",
     "name": "Miguel Almirón Rejala",
     "goals": 14,
     "appearances": 51,
@@ -43678,7 +43498,7 @@
     ]
   },
   {
-    "id": "fpl-moussa niakhat",
+    "id": "fpl-moussa niakhate",
     "name": "Moussa Niakhaté",
     "goals": 1,
     "appearances": 29,
@@ -43779,7 +43599,7 @@
     ]
   },
   {
-    "id": "fpl-romo lavia",
+    "id": "fpl-romeo lavia",
     "name": "Roméo Lavia",
     "goals": 1,
     "appearances": 34,
@@ -43830,7 +43650,7 @@
     ]
   },
   {
-    "id": "fpl-skou mara",
+    "id": "fpl-sekou mara",
     "name": "Sékou Mara",
     "goals": 1,
     "appearances": 6,
@@ -43840,7 +43660,7 @@
     ]
   },
   {
-    "id": "fpl-juan larios lpez",
+    "id": "fpl-juan larios lopez",
     "name": "Juan Larios López",
     "goals": 0,
     "appearances": 2,
@@ -43920,7 +43740,7 @@
     ]
   },
   {
-    "id": "fpl-ivan perii",
+    "id": "fpl-ivan perisic",
     "name": "Ivan Perišić",
     "goals": 1,
     "appearances": 24,
@@ -43940,7 +43760,7 @@
     ]
   },
   {
-    "id": "fpl-clment lenglet",
+    "id": "fpl-clement lenglet",
     "name": "Clément Lenglet",
     "goals": 0,
     "appearances": 35,
@@ -44053,7 +43873,7 @@
     ]
   },
   {
-    "id": "fpl-rben da silva neves",
+    "id": "fpl-ruben da silva neves",
     "name": "Rúben da Silva Neves",
     "goals": 6,
     "appearances": 34,
@@ -44073,7 +43893,7 @@
     ]
   },
   {
-    "id": "fpl-rayan atnouri",
+    "id": "fpl-rayan aitnouri",
     "name": "Rayan Aït-Nouri",
     "goals": 7,
     "appearances": 72,
@@ -44084,7 +43904,7 @@
     ]
   },
   {
-    "id": "fpl-adama traor diarra",
+    "id": "fpl-adama traore diarra",
     "name": "Adama Traoré Diarra",
     "goals": 2,
     "appearances": 16,
@@ -44095,7 +43915,7 @@
     ]
   },
   {
-    "id": "fpl-hugo bueno lpez",
+    "id": "fpl-hugo bueno lopez",
     "name": "Hugo Bueno López",
     "goals": 0,
     "appearances": 23,
@@ -44115,7 +43935,7 @@
     ]
   },
   {
-    "id": "fpl-gonalo manuel ganchinho guedes",
+    "id": "fpl-goncalo manuel ganchinho guedes",
     "name": "Gonçalo Manuel Ganchinho Guedes",
     "goals": 3,
     "appearances": 19,
@@ -44137,7 +43957,7 @@
   },
   {
     "id": "fpl-sasa kalajdzic",
-    "name": "Sasa Kalajdzic",
+    "name": "Saša Kalajdžić",
     "goals": 2,
     "appearances": 2,
     "nationality": "Unknown",
@@ -44156,7 +43976,7 @@
     ]
   },
   {
-    "id": "fpl-boubacar traor",
+    "id": "fpl-boubacar traore",
     "name": "Boubacar Traoré",
     "goals": 0,
     "appearances": 13,
@@ -44197,7 +44017,7 @@
     ]
   },
   {
-    "id": "fpl-joo victor gomes da silva",
+    "id": "fpl-joao victor gomes da silva",
     "name": "João Victor Gomes da Silva",
     "goals": 6,
     "appearances": 70,
@@ -44207,7 +44027,7 @@
     ]
   },
   {
-    "id": "fpl-jurrin timber",
+    "id": "fpl-jurrien timber",
     "name": "Jurriën Timber",
     "goals": 1,
     "appearances": 28,
@@ -44237,7 +44057,7 @@
     ]
   },
   {
-    "id": "fpl-nicol zaniolo",
+    "id": "fpl-nicolo zaniolo",
     "name": "Nicolò Zaniolo",
     "goals": 2,
     "appearances": 9,
@@ -44288,7 +44108,7 @@
     ]
   },
   {
-    "id": "fpl-ionu radu",
+    "id": "fpl-ionut radu",
     "name": "Ionuț Radu",
     "goals": 0,
     "appearances": 2,
@@ -44318,7 +44138,7 @@
     ]
   },
   {
-    "id": "fpl-enes nal",
+    "id": "fpl-enes unal",
     "name": "Enes Ünal",
     "goals": 4,
     "appearances": 7,
@@ -44440,7 +44260,7 @@
     ]
   },
   {
-    "id": "fpl-valentn barco",
+    "id": "fpl-valentin barco",
     "name": "Valentín Barco",
     "goals": 0,
     "appearances": 3,
@@ -44614,7 +44434,7 @@
     ]
   },
   {
-    "id": "fpl-mike trsor",
+    "id": "fpl-mike tresor",
     "name": "Mike Trésor",
     "goals": 0,
     "appearances": 5,
@@ -44635,7 +44455,7 @@
   },
   {
     "id": "fpl-maxime esteve",
-    "name": "Maxime Esteve",
+    "name": "Maxime Estève",
     "goals": 0,
     "appearances": 15,
     "nationality": "Unknown",
@@ -44708,7 +44528,7 @@
     ]
   },
   {
-    "id": "fpl-ore petrovi",
+    "id": "fpl-ore petrovic",
     "name": "Đorđe Petrović",
     "goals": 0,
     "appearances": 22,
@@ -44749,7 +44569,7 @@
     ]
   },
   {
-    "id": "fpl-matheus frana de oliveira",
+    "id": "fpl-matheus franca de oliveira",
     "name": "Matheus França de Oliveira",
     "goals": 1,
     "appearances": 3,
@@ -44759,7 +44579,7 @@
     ]
   },
   {
-    "id": "fpl-daniel muoz",
+    "id": "fpl-daniel munoz",
     "name": "Daniel Muñoz",
     "goals": 4,
     "appearances": 52,
@@ -44779,7 +44599,7 @@
     ]
   },
   {
-    "id": "fpl-andr tavares gomes",
+    "id": "fpl-andre tavares gomes",
     "name": "André Tavares Gomes",
     "goals": 1,
     "appearances": 6,
@@ -44809,16 +44629,6 @@
     ]
   },
   {
-    "id": "fpl-saa luki",
-    "name": "Saša Lukić",
-    "goals": 1,
-    "appearances": 38,
-    "nationality": "Unknown",
-    "clubs": [
-      "Fulham"
-    ]
-  },
-  {
     "id": "fpl-rodrigo muniz carvalho",
     "name": "Rodrigo Muniz Carvalho",
     "goals": 17,
@@ -44839,7 +44649,7 @@
     ]
   },
   {
-    "id": "fpl-fod ballotour",
+    "id": "fpl-fode ballotoure",
     "name": "Fodé Ballo-Touré",
     "goals": 0,
     "appearances": 1,
@@ -45050,7 +44860,7 @@
     ]
   },
   {
-    "id": "fpl-issa kabor",
+    "id": "fpl-issa kabore",
     "name": "Issa Kaboré",
     "goals": 0,
     "appearances": 19,
@@ -45110,17 +44920,7 @@
     ]
   },
   {
-    "id": "fpl-mateo kovai",
-    "name": "Mateo Kovačić",
-    "goals": 7,
-    "appearances": 41,
-    "nationality": "Unknown",
-    "clubs": [
-      "Manchester City"
-    ]
-  },
-  {
-    "id": "fpl-joko gvardiol",
+    "id": "fpl-josko gvardiol",
     "name": "Joško Gvardiol",
     "goals": 9,
     "appearances": 62,
@@ -45130,7 +44930,7 @@
     ]
   },
   {
-    "id": "fpl-jrmy doku",
+    "id": "fpl-jeremy doku",
     "name": "Jérémy Doku",
     "goals": 6,
     "appearances": 34,
@@ -45150,7 +44950,7 @@
     ]
   },
   {
-    "id": "fpl-andr onana",
+    "id": "fpl-andre onana",
     "name": "André Onana",
     "goals": 0,
     "appearances": 72,
@@ -45261,7 +45061,7 @@
     ]
   },
   {
-    "id": "fpl-nicols domnguez",
+    "id": "fpl-nicolas dominguez",
     "name": "Nicolás Domínguez",
     "goals": 2,
     "appearances": 38,
@@ -45271,7 +45071,7 @@
     ]
   },
   {
-    "id": "fpl-ibrahim sangar",
+    "id": "fpl-ibrahim sangare",
     "name": "Ibrahim Sangaré",
     "goals": 0,
     "appearances": 18,
@@ -45311,7 +45111,7 @@
     ]
   },
   {
-    "id": "fpl-anel ahmedhodi",
+    "id": "fpl-anel ahmedhodzic",
     "name": "Anel Ahmedhodžić",
     "goals": 2,
     "appearances": 29,
@@ -45415,7 +45215,7 @@
     ]
   },
   {
-    "id": "fpl-bnie traor",
+    "id": "fpl-benie traore",
     "name": "Bénie Traoré",
     "goals": 0,
     "appearances": 4,
@@ -45515,7 +45315,7 @@
     ]
   },
   {
-    "id": "fpl-alejo vliz",
+    "id": "fpl-alejo veliz",
     "name": "Alejo Véliz",
     "goals": 1,
     "appearances": 1,
@@ -45526,9 +45326,9 @@
   },
   {
     "id": "fpl-radu dragusin",
-    "name": "Radu Dragusin",
+    "name": "Radu Drăgușin",
     "goals": 0,
-    "appearances": 5,
+    "appearances": 19,
     "nationality": "Unknown",
     "clubs": [
       "Tottenham Hotspur"
@@ -45545,17 +45345,7 @@
     ]
   },
   {
-    "id": "fpl-tom souek",
-    "name": "Tomáš Souček",
-    "goals": 16,
-    "appearances": 60,
-    "nationality": "Unknown",
-    "clubs": [
-      "West Ham United"
-    ]
-  },
-  {
-    "id": "fpl-edson lvarez velzquez",
+    "id": "fpl-edson alvarez velazquez",
     "name": "Edson Álvarez Velázquez",
     "goals": 1,
     "appearances": 46,
@@ -45656,7 +45446,7 @@
     ]
   },
   {
-    "id": "fpl-kosta nedeljkovi",
+    "id": "fpl-kosta nedeljkovic",
     "name": "Kosta Nedeljković",
     "goals": 0,
     "appearances": 1,
@@ -45686,7 +45476,7 @@
     ]
   },
   {
-    "id": "fpl-andrs garca",
+    "id": "fpl-andres garcia",
     "name": "Andrés García",
     "goals": 0,
     "appearances": 4,
@@ -45716,7 +45506,7 @@
     ]
   },
   {
-    "id": "fpl-julin araujo ziga",
+    "id": "fpl-julian araujo zuniga",
     "name": "Julián Araujo Zúñiga",
     "goals": 0,
     "appearances": 5,
@@ -45756,7 +45546,7 @@
     ]
   },
   {
-    "id": "fpl-hkon valdimarsson",
+    "id": "fpl-hakon valdimarsson",
     "name": "Hákon Valdimarsson",
     "goals": 0,
     "appearances": 2,
@@ -45866,7 +45656,7 @@
     ]
   },
   {
-    "id": "fpl-diego gmez",
+    "id": "fpl-diego gomez",
     "name": "Diego Gómez",
     "goals": 1,
     "appearances": 6,
@@ -45976,7 +45766,7 @@
     ]
   },
   {
-    "id": "fpl-carlos alcaraz durn",
+    "id": "fpl-carlos alcaraz duran",
     "name": "Carlos Alcaraz Durán",
     "goals": 2,
     "appearances": 9,
@@ -46367,7 +46157,7 @@
     ]
   },
   {
-    "id": "fpl-svio savinho moreira de oliveira",
+    "id": "fpl-savio savinho moreira de oliveira",
     "name": "Sávio 'Savinho' Moreira de Oliveira",
     "goals": 1,
     "appearances": 20,
@@ -46417,7 +46207,7 @@
     ]
   },
   {
-    "id": "fpl-nico gonzlez",
+    "id": "fpl-nico gonzalez",
     "name": "Nico González",
     "goals": 1,
     "appearances": 8,
@@ -46547,7 +46337,7 @@
     ]
   },
   {
-    "id": "fpl-lex moreno lopera",
+    "id": "fpl-alex moreno lopera",
     "name": "Álex Moreno Lopera",
     "goals": 0,
     "appearances": 11,
@@ -46568,7 +46358,7 @@
     ]
   },
   {
-    "id": "fpl-nikola milenkovi",
+    "id": "fpl-nikola milenkovic",
     "name": "Nikola Milenković",
     "goals": 5,
     "appearances": 37,
@@ -46578,7 +46368,7 @@
     ]
   },
   {
-    "id": "fpl-joo pedro ferreira silva",
+    "id": "fpl-joao pedro ferreira silva",
     "name": "João Pedro Ferreira Silva",
     "goals": 3,
     "appearances": 9,
@@ -46588,7 +46378,7 @@
     ]
   },
   {
-    "id": "fpl-ramn sosa",
+    "id": "fpl-ramon sosa",
     "name": "Ramón Sosa",
     "goals": 1,
     "appearances": 3,
@@ -46688,7 +46478,7 @@
     ]
   },
   {
-    "id": "fpl-ben brereton daz",
+    "id": "fpl-ben brereton diaz",
     "name": "Ben Brereton Díaz",
     "goals": 0,
     "appearances": 5,
@@ -46709,7 +46499,7 @@
     ]
   },
   {
-    "id": "fpl-mateus gonalo espanha fernandes",
+    "id": "fpl-mateus goncalo espanha fernandes",
     "name": "Mateus Gonçalo Espanha Fernandes",
     "goals": 2,
     "appearances": 32,
@@ -46780,16 +46570,6 @@
     ]
   },
   {
-    "id": "fpl-radu drguin",
-    "name": "Radu Drăgușin",
-    "goals": 0,
-    "appearances": 14,
-    "nationality": "Unknown",
-    "clubs": [
-      "Tottenham Hotspur"
-    ]
-  },
-  {
     "id": "fpl-archie gray",
     "name": "Archie Gray",
     "goals": 0,
@@ -46800,7 +46580,7 @@
     ]
   },
   {
-    "id": "fpl-antonn kinsky",
+    "id": "fpl-antonin kinsky",
     "name": "Antonín Kinsky",
     "goals": 0,
     "appearances": 6,
@@ -46820,7 +46600,7 @@
     ]
   },
   {
-    "id": "fpl-ukasz fabiaski",
+    "id": "fpl-ukasz fabianski",
     "name": "Łukasz Fabiański",
     "goals": 0,
     "appearances": 13,
@@ -46850,7 +46630,7 @@
     ]
   },
   {
-    "id": "fpl-guido rodrguez",
+    "id": "fpl-guido rodriguez",
     "name": "Guido Rodríguez",
     "goals": 0,
     "appearances": 13,
@@ -46860,7 +46640,7 @@
     ]
   },
   {
-    "id": "fpl-niclas fllkrug",
+    "id": "fpl-niclas fullkrug",
     "name": "Niclas Füllkrug",
     "goals": 3,
     "appearances": 9,
@@ -46950,7 +46730,7 @@
     ]
   },
   {
-    "id": "fpl-andr trindade da costa neto",
+    "id": "fpl-andre trindade da costa neto",
     "name": "André Trindade da Costa Neto",
     "goals": 0,
     "appearances": 27,
@@ -46997,16 +46777,6 @@
     "nationality": "Unknown",
     "clubs": [
       "Wolverhampton Wanderers"
-    ]
-  },
-  {
-    "id": "1",
-    "name": "David Raya Martín",
-    "goals": 0,
-    "appearances": 12,
-    "nationality": "Unknown",
-    "clubs": [
-      "Arsenal"
     ]
   },
   {
@@ -47370,16 +47140,6 @@
     ]
   },
   {
-    "id": "191",
-    "name": "Maxime Estève",
-    "goals": 0,
-    "appearances": 12,
-    "nationality": "Unknown",
-    "clubs": [
-      "Burnley"
-    ]
-  },
-  {
     "id": "192",
     "name": "Quilindschy Hartman",
     "goals": 0,
@@ -47514,16 +47274,6 @@
     "name": "Zian Flemming",
     "goals": 3,
     "appearances": 5,
-    "nationality": "Unknown",
-    "clubs": [
-      "Burnley"
-    ]
-  },
-  {
-    "id": "470",
-    "name": "Martin Dúbravka",
-    "goals": 0,
-    "appearances": 12,
     "nationality": "Unknown",
     "clubs": [
       "Burnley"
@@ -47737,16 +47487,6 @@
     "nationality": "Unknown",
     "clubs": [
       "Bournemouth"
-    ]
-  },
-  {
-    "id": "101",
-    "name": "Caoimhín Kelleher",
-    "goals": 0,
-    "appearances": 12,
-    "nationality": "Unknown",
-    "clubs": [
-      "Brentford"
     ]
   },
   {
@@ -48120,6 +47860,16 @@
     ]
   },
   {
+    "id": "221",
+    "name": "Filip Jörgensen",
+    "goals": 0,
+    "appearances": 1,
+    "nationality": "Unknown",
+    "clubs": [
+      "Chelsea"
+    ]
+  },
+  {
     "id": "222",
     "name": "Mike Penders",
     "goals": 0,
@@ -48310,16 +48060,6 @@
     ]
   },
   {
-    "id": "267",
-    "name": "Ismaïla Sarr",
-    "goals": 3,
-    "appearances": 10,
-    "nationality": "Unknown",
-    "clubs": [
-      "Crystal Palace"
-    ]
-  },
-  {
     "id": "274",
     "name": "Asher Agbinone",
     "goals": 0,
@@ -48354,16 +48094,6 @@
     "name": "Franco Umeh-Chibueze",
     "goals": 0,
     "appearances": 0,
-    "nationality": "Unknown",
-    "clubs": [
-      "Crystal Palace"
-    ]
-  },
-  {
-    "id": "285",
-    "name": "Odsonne Édouard",
-    "goals": 0,
-    "appearances": 1,
     "nationality": "Unknown",
     "clubs": [
       "Crystal Palace"
@@ -49034,16 +48764,6 @@
     "name": "Rayan Cherki",
     "goals": 1,
     "appearances": 4,
-    "nationality": "Unknown",
-    "clubs": [
-      "Manchester City"
-    ]
-  },
-  {
-    "id": "420",
-    "name": "İlkay Gündoğan",
-    "goals": 0,
-    "appearances": 0,
     "nationality": "Unknown",
     "clubs": [
       "Manchester City"
@@ -49950,16 +49670,6 @@
     ]
   },
   {
-    "id": "567",
-    "name": "Antonín Kinský",
-    "goals": 0,
-    "appearances": 0,
-    "nationality": "Unknown",
-    "clubs": [
-      "Tottenham Hotspur"
-    ]
-  },
-  {
     "id": "568",
     "name": "Pedro Porro Sauceda",
     "goals": 0,
@@ -50274,16 +49984,6 @@
     "name": "Fábio Soares Silva",
     "goals": 0,
     "appearances": 0,
-    "nationality": "Unknown",
-    "clubs": [
-      "Wolverhampton Wanderers"
-    ]
-  },
-  {
-    "id": "656",
-    "name": "Saša Kalajdžić",
-    "goals": 0,
-    "appearances": 1,
     "nationality": "Unknown",
     "clubs": [
       "Wolverhampton Wanderers"
