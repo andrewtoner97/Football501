@@ -1,3 +1,5 @@
+import { getPlayers, searchPlayers as tmSearchPlayers, findPlayerExact as tmFindPlayerExact, filterPlayersByNationality as tmFilterByNationality } from './transfermarkt-scraper';
+
 export interface FootballPlayer {
   name: string;
   goals: number;
@@ -6,7 +8,8 @@ export interface FootballPlayer {
   nationality: string;
 }
 
-export const premierLeaguePlayers: FootballPlayer[] = [
+// Fallback players if Transfermarkt is unavailable
+const fallbackPlayers: FootballPlayer[] = [
   // Historic Greats (1990s-2000s)
   { name: "Alan Shearer", goals: 260, appearances: 441, clubs: ["Blackburn Rovers", "Newcastle United"], nationality: "England" },
   { name: "Wayne Rooney", goals: 208, appearances: 491, clubs: ["Everton", "Manchester United"], nationality: "England" },
@@ -199,37 +202,44 @@ export const premierLeaguePlayers: FootballPlayer[] = [
   { name: "Carl Jenkinson", goals: 0, appearances: 23, clubs: ["Arsenal"], nationality: "England" },
 ];
 
+// Use getter to always access the latest data
+export function getPremierLeaguePlayers(): FootballPlayer[] {
+  const players = getPlayers();
+  return players.length > 0 ? players : fallbackPlayers;
+}
+
 export function searchPlayers(query: string): FootballPlayer[] {
-  const normalizedQuery = query.toLowerCase().trim();
-  if (normalizedQuery.length < 2) return [];
-  
-  return premierLeaguePlayers
-    .filter(player => 
-      player.name.toLowerCase().includes(normalizedQuery)
-    )
+  const results = tmSearchPlayers(query);
+  return results.length > 0 ? results : fallbackPlayers
+    .filter(player => player.name.toLowerCase().includes(query.toLowerCase().trim()))
     .slice(0, 10);
 }
 
 export function findPlayerExact(name: string): FootballPlayer | undefined {
+  const result = tmFindPlayerExact(name);
+  if (result) return result;
+  
   const normalizedName = name.toLowerCase().trim();
-  return premierLeaguePlayers.find(
+  return fallbackPlayers.find(
     player => player.name.toLowerCase() === normalizedName
   );
 }
 
 export function getRandomPlayers(count: number): FootballPlayer[] {
-  const shuffled = [...premierLeaguePlayers].sort(() => Math.random() - 0.5);
+  const players = getPremierLeaguePlayers();
+  const shuffled = [...players].sort(() => Math.random() - 0.5);
   return shuffled.slice(0, count);
 }
 
 export function filterPlayersByClub(club: string): FootballPlayer[] {
-  return premierLeaguePlayers.filter(player =>
+  return getPremierLeaguePlayers().filter(player =>
     player.clubs.some(c => c.toLowerCase().includes(club.toLowerCase()))
   );
 }
 
 export function filterPlayersByNationality(nationality: string): FootballPlayer[] {
-  return premierLeaguePlayers.filter(player =>
+  const results = tmFilterByNationality(nationality);
+  return results.length > 0 ? results : fallbackPlayers.filter(player =>
     player.nationality.toLowerCase() === nationality.toLowerCase()
   );
 }
