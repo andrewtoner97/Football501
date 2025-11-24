@@ -183,10 +183,19 @@ export async function fetchTimHoareHistoricalPlayers(): Promise<TransfermarktPla
   const teamRows = parseCSV<TeamRow>(TEAMS_CSV);
   console.log(`[TimHoare] Found ${teamRows.length} team sheet entries`);
   
-  // Parse events.csv for goals
+  // Parse events.csv for goals AND substitution events
   console.log('[TimHoare] Parsing events.csv...');
   const eventRows = parseCSV<EventRow>(EVENTS_CSV);
   console.log(`[TimHoare] Found ${eventRows.length} event entries`);
+  
+  // Build set of players who actually came on as substitutes (player_id + match_id)
+  const subbedOnPlayers = new Set<string>();
+  for (const row of eventRows) {
+    if (row.event_type === 'Substitution' && row.event_desc === 'Subbed-on' && row.player_id && row.player_id !== 'NA') {
+      subbedOnPlayers.add(`${row.player_id}-${row.match_id}`);
+    }
+  }
+  console.log(`[TimHoare] Found ${subbedOnPlayers.size} actual substitute appearances`);
   
   // Build player data map with club-specific stats
   const playerMap = new Map<string, PlayerData>();
@@ -216,8 +225,16 @@ export async function fetchTimHoareHistoricalPlayers(): Promise<TransfermarktPla
     }
     playerMatchTeams.get(playerId)!.set(matchId, teamId);
     
-    // Only count appearances for starting11 (subs tracked separately)
+    // Count actual appearances: starters + substitutes who actually came on
+    let countAsAppearance = false;
     if (row.type === 'starting11') {
+      countAsAppearance = true;
+    } else if (row.type === 'substitute') {
+      // Only count if they actually came on (have Subbed-on event)
+      countAsAppearance = subbedOnPlayers.has(`${playerId}-${matchId}`);
+    }
+    
+    if (countAsAppearance) {
       const teamName = teamMapping.get(teamId);
       if (teamName) {
         const player = playerMap.get(playerId)!;

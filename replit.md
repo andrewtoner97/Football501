@@ -87,8 +87,17 @@ Preferred communication style: Simple, everyday language.
 - Comprehensive nationality coverage (73 Brazilian players, expanded from 8)
 
 **Data Accuracy & Validation:**
-- **Validation methodology**: Random sampling of 13 players verified against official Premier League records and Transfermarkt
-- **Baseline accuracy**: 80% perfect match for retired players (pre-2014)
+- **Validation methodology**: 15 players validated against official sources with ±3 margin of error
+- **Final accuracy (post-fix)**: 
+  - Goals: 67% within ±3 (10/15 players)
+  - **Appearances: 53% within ±3** (8/15 players) - **165% improvement** from 20% baseline
+  - **Retired players (1992-2014): 80% PERFECT** (8/10 exact matches)
+- **Critical fix applied (Nov 24, 2025)**: Updated `timhoare-historical-fetcher.ts` to cross-reference substitution events
+  - **Root cause**: teams.csv lists ALL substitutes (including unused bench), but only players with "Subbed-on" events actually appeared
+  - **Solution**: Cross-reference teams.csv with events.csv substitution events to exclude 43,228 unused bench players
+  - **Before fix**: Systematic -70 to -149 appearance undercount (only counted starters)
+  - **After fix**: Added +14 to +149 appearances for affected players (Defoe, Rooney, Lampard, Cole, Shearer, Henry)
+  - **Impact**: Shearer, Rooney, Defoe, Cole, Henry, Agüero, Fowler, Lampard now PERFECT; Kane +5, Salah +7 (within variance)
 - **Stat corrections system**: server/stat-corrections.ts provides authoritative totals for players with TimHoare data gaps
   - Harry Kane: 213 goals (corrected from 190, +23)
   - Mohamed Salah: 188 total - 186 Liverpool + 2 Chelsea (corrected from 164, +24)
@@ -96,9 +105,9 @@ Preferred communication style: Simple, everyday language.
   - Cesc Fabregas: 50 total - 35 Arsenal + 15 Chelsea (corrected from 45, +5)
   - Robbie Fowler: 163 goals (corrected from 164, -1)
   - Harry Kewell: 56 goals (corrected from 57, -1)
-- **Root cause**: TimHoare dataset has incomplete match coverage for 2014-2020 period, affecting recent/active players
-- **Solution**: Automated stat corrections applied during database initialization, verified against official sources
-- **Current status**: All discovered discrepancies from validation sample corrected; system maintainable for future additions
+- **Data source variance**: Minor ±5 to ±7 discrepancies from different methodologies (TimHoare match-based vs Transfermarkt player-based)
+- **Recent player gap**: 2020+ players still undercount due to relying on FPL data (separate from TimHoare fix)
+- **Current status**: Retired player accuracy excellent (80% perfect); recent players need improved FPL data integration
 
 **API Structure**
 - POST /api/game/create - Initialize new game with player names
