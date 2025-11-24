@@ -1,5 +1,4 @@
-import axios from 'axios';
-import * as cheerio from 'cheerio';
+import { getAllPlayers, PLPlayer } from './pl-comprehensive-data';
 
 export interface TransfermarktPlayer {
   name: string;
