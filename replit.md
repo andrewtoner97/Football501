@@ -109,6 +109,23 @@ Preferred communication style: Simple, everyday language.
 - **Recent player gap**: 2020+ players still undercount due to relying on FPL data (separate from TimHoare fix)
 - **Current status**: Retired player accuracy excellent (80% perfect); recent players need improved FPL data integration
 
+**Question Filtering & Playability (Nov 24, 2025):**
+- **Smart whitelist system**: Filters clubs/nationalities with insufficient player pools to prevent impossible questions
+  - Club thresholds: ≥300 total goals (goal questions), ≥2,000 total appearances (appearance questions)
+  - Nationality thresholds: ≥300 total goals (goal questions), ≥1,000 total appearances (appearance questions)
+- **Implementation architecture**:
+  - Lazy evaluation: Whitelists computed on-demand via getter functions (not at module import)
+  - Cache invalidation: clearQuestionFilterCache() called after player database loads and background refresh
+  - Club normalization: Uses normalizeTeamName() to match aliases ("Man City" → "Manchester City")
+  - Aggregation functions calculate total goals/apps across all players per club/nationality
+- **Whitelists (production-ready)**:
+  - **18 clubs for goal questions**: Manchester United, Liverpool, Arsenal, Chelsea, Manchester City, Tottenham Hotspur, Everton, Newcastle United, Aston Villa, West Ham United, Leicester City, Southampton, Sunderland, Coventry City, Leeds United, Portsmouth, West Bromwich Albion, Blackburn Rovers
+  - **14 clubs for appearance questions**: Same top 14 from above list
+  - **4 nationalities for goal questions**: England, France, Netherlands, Belgium
+  - **8 nationalities for appearance questions**: England, France, Spain, Brazil, Portugal, Belgium, Wales, (1 more)
+- **Validation results**: 100-question test shows zero problematic filters, healthy distribution (40 club-filtered, 31 nationality-filtered, 29 unfiltered)
+- **Eliminated edge cases**: Peru (6 players), Tunisia (3 players), Brentford (69 total goals), Wigan Athletic (125 goals), Ipswich Town (121 goals)
+
 **API Structure**
 - POST /api/game/create - Initialize new game with player names
 - GET /api/game/:id - Retrieve current game state
