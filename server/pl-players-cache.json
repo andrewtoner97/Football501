@@ -2664,23 +2664,23 @@
     "clubStats": [
       {
         "club": "Liverpool",
-        "goals": 129,
-        "appearances": 225
+        "goals": 128,
+        "appearances": 266
       },
       {
         "club": "Leeds United",
-        "goals": 14,
-        "appearances": 24
+        "goals": 12,
+        "appearances": 31
       },
       {
         "club": "Manchester City",
-        "goals": 21,
-        "appearances": 63
+        "goals": 23,
+        "appearances": 79
       },
       {
         "club": "Blackburn Rovers",
         "goals": 0,
-        "appearances": 1
+        "appearances": 3
       }
     ],
     "nationality": "England"
@@ -10044,14 +10044,14 @@
     "name": "Cesc Fàbregas",
     "clubStats": [
       {
-        "club": "Chelsea",
-        "goals": 15,
-        "appearances": 105
-      },
-      {
         "club": "Arsenal",
         "goals": 35,
-        "appearances": 190
+        "appearances": 212
+      },
+      {
+        "club": "Chelsea",
+        "goals": 15,
+        "appearances": 129
       }
     ],
     "nationality": "Spain"
@@ -12151,13 +12151,13 @@
     "clubStats": [
       {
         "club": "Tottenham Hotspur",
-        "goals": 190,
-        "appearances": 266
+        "goals": 213,
+        "appearances": 320
       },
       {
         "club": "Norwich City",
         "goals": 0,
-        "appearances": 1
+        "appearances": 5
       }
     ],
     "nationality": "England"
@@ -15355,8 +15355,8 @@
     "clubStats": [
       {
         "club": "Manchester City",
-        "goals": 180,
-        "appearances": 228
+        "goals": 184,
+        "appearances": 275
       }
     ],
     "nationality": "Argentina"
@@ -23897,12 +23897,12 @@
       {
         "club": "Leeds United",
         "goals": 45,
-        "appearances": 169
+        "appearances": 181
       },
       {
         "club": "Liverpool",
-        "goals": 12,
-        "appearances": 81
+        "goals": 11,
+        "appearances": 89
       }
     ],
     "nationality": "Australia"
@@ -28412,13 +28412,13 @@
     "clubStats": [
       {
         "club": "Liverpool",
-        "goals": 162,
-        "appearances": 237
+        "goals": 186,
+        "appearances": 293
       },
       {
         "club": "Chelsea",
         "goals": 2,
-        "appearances": 6
+        "appearances": 13
       }
     ],
     "nationality": "Egypt"

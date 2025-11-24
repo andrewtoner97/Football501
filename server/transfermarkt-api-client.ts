@@ -61,6 +61,7 @@ import { fallbackPlayers } from './football-data-historical';
 import { fetchAllHistoricalPlayers, FPLHistoricalPlayer } from './fpl-historical-fetcher';
 import { fetchTimHoareHistoricalPlayers } from './timhoare-historical-fetcher';
 import { normalizeTeamName as normalizeTeamNameUtil } from './club-normalization';
+import { statCorrections } from './stat-corrections';
 
 interface APIPlayerSearchResult {
   id: string;
@@ -258,15 +259,6 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
         // ADD recent season stats (2021-2025) to their career totals
         const existing = playerMap.get(normalizedKey)!;
         
-        // Debug logging for Harry Kane
-        if (p.name.includes('Kane')) {
-          console.log('[FPL Merge DEBUG] Found Kane in FPL:', {
-            fplName: p.name,
-            fplStats: p.clubStats,
-            existingStats: existing.clubStats
-          });
-        }
-        
         // Prefer accented name for display
         if (hasAccents(p.name) && !hasAccents(existing.name)) {
           existing.name = p.name;
@@ -281,13 +273,6 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
         
         // Merge club stats (ADD stats for same clubs, create new entries for new clubs)
         existing.clubStats = mergeClubStats(existing.clubStats, incomingClubStats);
-        
-        // Debug logging for Harry Kane after merge
-        if (p.name.includes('Kane')) {
-          console.log('[FPL Merge DEBUG] Kane after merge:', {
-            finalStats: existing.clubStats
-          });
-        }
         
         mergedCount++;
       } else {
@@ -399,6 +384,37 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
   } catch (error) {
     console.log(`[Player Database] FPL API fetch failed (using historical data only):`, (error as any).message || error);
   }
+  
+  // Step 5: Apply stat corrections for players with incomplete TimHoare data
+  console.log('[Player Database] Applying stat corrections for players with data gaps...');
+  let correctionsApplied = 0;
+  
+  statCorrections.forEach(correction => {
+    const normalizedKey = normalizeName(correction.name);
+    
+    if (playerMap.has(normalizedKey)) {
+      const existing = playerMap.get(normalizedKey)!;
+      
+      // Replace with authoritative stats from corrections file
+      existing.clubStats = correction.clubStats.map(cs => ({
+        club: normalizeTeamName(cs.club),
+        goals: cs.goals,
+        appearances: cs.appearances
+      }));
+      
+      // Update nationality if provided
+      if (correction.nationality && correction.nationality !== 'Unknown') {
+        existing.nationality = correction.nationality;
+      }
+      
+      correctionsApplied++;
+      console.log(`[Player Database] ✓ Corrected ${correction.name}: ${correction.reason}`);
+    } else {
+      console.log(`[Player Database] ⚠ Correction target not found: ${correction.name}`);
+    }
+  });
+  
+  console.log(`[Player Database] Applied ${correctionsApplied} stat corrections`);
   
   const allPlayers = Array.from(playerMap.values());
   console.log(`[Player Database] ✅ Total comprehensive database: ${allPlayers.length} Premier League players`);

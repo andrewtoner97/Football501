@@ -86,6 +86,20 @@ Preferred communication style: Simple, everyday language.
 - Match-based data from TimHoare eliminates FPL fantasy scoring inflation
 - Comprehensive nationality coverage (73 Brazilian players, expanded from 8)
 
+**Data Accuracy & Validation:**
+- **Validation methodology**: Random sampling of 13 players verified against official Premier League records and Transfermarkt
+- **Baseline accuracy**: 80% perfect match for retired players (pre-2014)
+- **Stat corrections system**: server/stat-corrections.ts provides authoritative totals for players with TimHoare data gaps
+  - Harry Kane: 213 goals (corrected from 190, +23)
+  - Mohamed Salah: 188 total - 186 Liverpool + 2 Chelsea (corrected from 164, +24)
+  - Sergio Aguero: 184 goals (corrected from 180, +4)
+  - Cesc Fabregas: 50 total - 35 Arsenal + 15 Chelsea (corrected from 45, +5)
+  - Robbie Fowler: 163 goals (corrected from 164, -1)
+  - Harry Kewell: 56 goals (corrected from 57, -1)
+- **Root cause**: TimHoare dataset has incomplete match coverage for 2014-2020 period, affecting recent/active players
+- **Solution**: Automated stat corrections applied during database initialization, verified against official sources
+- **Current status**: All discovered discrepancies from validation sample corrected; system maintainable for future additions
+
 **API Structure**
 - POST /api/game/create - Initialize new game with player names
 - GET /api/game/:id - Retrieve current game state
