@@ -68,9 +68,45 @@ interface APIClubPlayer {
 let cachedPlayers: TransfermarktPlayer[] = [];
 let isInitialized = false;
 
-// Normalize name for deduplication
+// Normalize name for deduplication (removes accents/diacritics)
 function normalizeName(name: string): string {
-  return name.toLowerCase().trim().replace(/[^\w\s]/g, '');
+  // Normalize to NFD (decomposed form), remove diacritical marks, lowercase, trim
+  return name
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '') // Remove diacritical marks (é→e, ü→u, etc.)
+    .toLowerCase()
+    .trim()
+    .replace(/[^\w\s]/g, ''); // Remove remaining non-word chars
+}
+
+// Check if name has accented characters (prefer for display)
+function hasAccents(name: string): boolean {
+  return name.normalize('NFD') !== name.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
+
+// Merge two players, preferring accented name and higher stats
+function mergePlayers(existing: TransfermarktPlayer, incoming: TransfermarktPlayer): TransfermarktPlayer {
+  // Prefer name with accents (more accurate)
+  const name = hasAccents(incoming.name) ? incoming.name : 
+               hasAccents(existing.name) ? existing.name : 
+               existing.name;
+  
+  // Sum stats (combining data from multiple sources)
+  const goals = existing.goals + incoming.goals;
+  const appearances = existing.appearances + incoming.appearances;
+  
+  // Combine unique clubs
+  const clubSet = new Set([...existing.clubs, ...incoming.clubs]);
+  const clubs = Array.from(clubSet);
+  
+  return {
+    id: existing.id, // Keep original ID
+    name,
+    goals,
+    appearances,
+    nationality: existing.nationality !== 'Unknown' ? existing.nationality : incoming.nationality,
+    clubs,
+  };
 }
 
 // Use comprehensive club normalization
@@ -115,18 +151,28 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
     const normalizedKey = normalizeName(p.name);
     
     if (playerMap.has(normalizedKey)) {
-      // Merge with TimHoare data - prefer curated club history if more detailed
+      // Merge with TimHoare data using intelligent merging
       const existing = playerMap.get(normalizedKey)!;
+      const incoming: TransfermarktPlayer = {
+        id: `hist-${normalizedKey}`,
+        name: p.name,
+        goals: p.goals,
+        appearances: p.appearances,
+        nationality: p.nationality,
+        clubs: p.clubs,
+      };
       
-      // If curated has more clubs (more detailed history), use it
-      if (p.clubs.length > existing.clubs.length) {
-        existing.clubs = p.clubs;
-      }
+      // Use mergePlayers but DON'T sum stats (choose higher)
+      // For curated data, we want to pick the better source, not combine
+      const merged = {
+        ...existing,
+        name: hasAccents(incoming.name) ? incoming.name : existing.name,
+        goals: Math.max(existing.goals, incoming.goals),
+        appearances: Math.max(existing.appearances, incoming.appearances),
+        clubs: p.clubs.length > existing.clubs.length ? p.clubs : existing.clubs,
+      };
       
-      // Prefer higher stats
-      if (p.goals > existing.goals) existing.goals = p.goals;
-      if (p.appearances > existing.appearances) existing.appearances = p.appearances;
-      
+      playerMap.set(normalizedKey, merged);
       curatedMergedCount++;
     } else {
       // New player from curated data (pre-1992 or missing from TimHoare)
@@ -161,6 +207,11 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
         // Player exists in TimHoare or curated data
         // ADD recent season stats (2021-2025) to their career totals
         const existing = playerMap.get(normalizedKey)!;
+        
+        // Prefer accented name for display
+        if (hasAccents(p.name) && !hasAccents(existing.name)) {
+          existing.name = p.name;
+        }
         
         existing.goals += p.goals;
         existing.appearances += p.appearances;
@@ -233,6 +284,11 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
           // Current season (2024-25) stats should already be in FPL archive
           // Just update club if they transferred mid-season
           const existing = playerMap.get(normalizedKey)!;
+          
+          // Prefer accented name for display
+          if (hasAccents(fullName) && !hasAccents(existing.name)) {
+            existing.name = fullName;
+          }
           
           // Update club list if new club (transfers)
           if (!existing.clubs.some(c => normalizeTeamName(c) === teamName) && teamName !== 'Unknown') {
