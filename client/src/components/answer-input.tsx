@@ -1,25 +1,12 @@
-import { useState } from "react";
+import { useState, useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card } from "@/components/ui/card";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { apiRequest, queryClient } from "@/lib/queryClient";
 import { useToast } from "@/hooks/use-toast";
-import { Send, Loader2 } from "lucide-react";
+import { Loader2 } from "lucide-react";
 import type { Question, Player, Answer } from "@shared/schema";
-import {
-  Command,
-  CommandEmpty,
-  CommandGroup,
-  CommandInput,
-  CommandItem,
-  CommandList,
-} from "@/components/ui/command";
-import {
-  Popover,
-  PopoverContent,
-  PopoverTrigger,
-} from "@/components/ui/popover";
 import { ResultModal } from "@/components/result-modal";
 
 interface AnswerInputProps {
@@ -36,10 +23,10 @@ interface PlayerSearchResult {
 
 export function AnswerInput({ gameId, question, currentPlayer }: AnswerInputProps) {
   const [input, setInput] = useState("");
-  const [selectedPlayer, setSelectedPlayer] = useState<PlayerSearchResult | null>(null);
-  const [open, setOpen] = useState(false);
+  const [showDropdown, setShowDropdown] = useState(false);
   const [showResult, setShowResult] = useState(false);
   const [result, setResult] = useState<Answer | null>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
   const { toast } = useToast();
 
   const { data: searchResults = [] } = useQuery<PlayerSearchResult[]>({
@@ -59,7 +46,7 @@ export function AnswerInput({ gameId, question, currentPlayer }: AnswerInputProp
       setResult(data);
       setShowResult(true);
       setInput("");
-      setSelectedPlayer(null);
+      setShowDropdown(false);
     },
     onError: (error: Error) => {
       toast({
@@ -70,99 +57,71 @@ export function AnswerInput({ gameId, question, currentPlayer }: AnswerInputProp
     },
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    
-    const playerName = selectedPlayer?.name || input.trim();
-    if (!playerName) {
-      toast({
-        title: "No player selected",
-        description: "Please enter a player name",
-        variant: "destructive",
-      });
-      return;
-    }
-
-    submitAnswerMutation.mutate(playerName);
-  };
-
   const handleSelectPlayer = (player: PlayerSearchResult) => {
-    setSelectedPlayer(player);
-    setInput(player.name);
-    setOpen(false);
-    
     submitAnswerMutation.mutate(player.name);
   };
 
   return (
     <>
       <Card className="p-6" data-testid="card-answer-input">
-        <form onSubmit={handleSubmit} className="space-y-4">
+        <div className="space-y-4">
           <div className="space-y-2">
             <label className="text-sm font-semibold" data-testid="text-input-label">
               {currentPlayer.name}'s Answer
             </label>
             
-            <Popover open={open} onOpenChange={setOpen}>
-              <PopoverTrigger asChild>
-                <div className="relative">
-                  <Input
-                    placeholder="Start typing a player name..."
-                    value={input}
-                    onChange={(e) => {
-                      setInput(e.target.value);
-                      setSelectedPlayer(null);
-                      if (e.target.value.length >= 2) {
-                        setOpen(true);
-                      }
-                    }}
-                    className="h-14 text-lg pr-24"
-                    data-testid="input-player-answer"
-                    autoComplete="off"
-                    disabled={submitAnswerMutation.isPending}
-                  />
-                  <Button
-                    type="submit"
-                    size="sm"
-                    disabled={!input.trim() || submitAnswerMutation.isPending}
-                    className="absolute right-2 top-1/2 -translate-y-1/2"
-                    data-testid="button-submit-answer"
-                  >
-                    {submitAnswerMutation.isPending ? (
-                      <Loader2 className="h-4 w-4 animate-spin" />
-                    ) : (
-                      <Send className="h-4 w-4" />
-                    )}
-                  </Button>
+            <div className="relative">
+              <Input
+                ref={inputRef}
+                placeholder="Start typing a player name..."
+                value={input}
+                onChange={(e) => {
+                  setInput(e.target.value);
+                  if (e.target.value.length >= 2) {
+                    setShowDropdown(true);
+                  } else {
+                    setShowDropdown(false);
+                  }
+                }}
+                onFocus={() => {
+                  if (input.length >= 2) {
+                    setShowDropdown(true);
+                  }
+                }}
+                className="h-14 text-lg"
+                data-testid="input-player-answer"
+                autoComplete="off"
+                disabled={submitAnswerMutation.isPending}
+              />
+              
+              {showDropdown && input.trim().length >= 2 && (
+                <div className="absolute top-full left-0 right-0 bg-background border border-input rounded-md shadow-lg z-50 mt-1 max-h-64 overflow-y-auto">
+                  {searchResults.length === 0 ? (
+                    <div className="p-4 text-center text-sm text-muted-foreground">
+                      No players found.
+                    </div>
+                  ) : (
+                    searchResults.map((player, idx) => (
+                      <button
+                        key={idx}
+                        onClick={() => handleSelectPlayer(player)}
+                        onMouseDown={(e) => e.preventDefault()}
+                        className="w-full text-left px-4 py-3 hover:bg-accent hover:text-accent-foreground transition-colors border-b last:border-b-0"
+                        data-testid={`option-player-${idx}`}
+                      >
+                        <span className="font-medium">{player.name}</span>
+                      </button>
+                    ))
+                  )}
                 </div>
-              </PopoverTrigger>
-              <PopoverContent className="w-[var(--radix-popover-trigger-width)] p-0" align="start">
-                <Command>
-                  <CommandList>
-                    <CommandEmpty>No players found.</CommandEmpty>
-                    <CommandGroup>
-                      {searchResults.map((player, idx) => (
-                        <CommandItem
-                          key={idx}
-                          value={player.name}
-                          onSelect={() => handleSelectPlayer(player)}
-                          className="cursor-pointer"
-                          data-testid={`option-player-${idx}`}
-                        >
-                          <span className="font-medium">{player.name}</span>
-                        </CommandItem>
-                      ))}
-                    </CommandGroup>
-                  </CommandList>
-                </Command>
-              </PopoverContent>
-            </Popover>
+              )}
+            </div>
           </div>
 
           <p className="text-xs text-muted-foreground">
-            Click a player name to submit your answer
+            Type a player name and click from the dropdown to submit
           </p>
-        </form>
+        </div>
       </Card>
 
       {result && (
