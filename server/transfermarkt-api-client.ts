@@ -4,6 +4,64 @@ import * as path from 'path';
 
 const FPL_API_BASE = 'https://fantasy.premierleague.com/api';
 
+// FPL Region code to nationality mapping (derived from API player data)
+const FPL_REGION_TO_NATIONALITY: Record<number, string> = {
+  2: 'Albania',
+  3: 'Algeria',
+  6: 'Angola',
+  10: 'Argentina',
+  13: 'Australia',
+  14: 'Austria',
+  21: 'Belgium',
+  30: 'Brazil',
+  34: 'Burkina Faso',
+  35: 'Cameroon',
+  38: 'Chile',
+  39: 'China',
+  48: 'Colombia',
+  50: 'Costa Rica',
+  54: 'Croatia',
+  57: 'Czech Republic',
+  58: 'Denmark',
+  62: 'Ecuador',
+  63: 'Egypt',
+  67: 'England',
+  73: 'France',
+  78: 'Gabon',
+  79: 'Gambia',
+  80: 'Georgia',
+  81: 'Germany',
+  83: 'Ghana',
+  90: 'Greece',
+  92: 'Guinea',
+  97: 'Iceland',
+  98: 'India',
+  99: 'Indonesia',
+  104: 'Republic of Ireland',
+  105: 'Israel',
+  106: 'Italy',
+  107: 'Ivory Coast',
+  108: 'Jamaica',
+  114: 'Japan',
+  132: 'Mali',
+  139: 'Mexico',
+  145: 'Morocco',
+  146: 'Netherlands',
+  152: 'Netherlands',
+  154: 'New Zealand',
+  157: 'Nigeria',
+  161: 'Norway',
+  168: 'Paraguay',
+  169: 'Peru',
+  172: 'Poland',
+  173: 'Portugal',
+  200: 'Spain',
+  241: 'England',
+  243: 'Scotland',
+  244: 'Wales',
+  // Additional common codes can be added as discovered
+};
+
 // Handle cache file path for both root and server/ cwd
 const getCacheFilePath = (): string => {
   const rootPath = path.join(process.cwd(), 'server', 'pl-players-cache.json');
@@ -330,6 +388,10 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
         const rawTeamName = teamMap.get(player.team) || 'Unknown';
         const teamName = normalizeTeamName(rawTeamName);
         
+        // Extract nationality from region code
+        const regionCode = player.region;
+        const nationality = (regionCode && FPL_REGION_TO_NATIONALITY[regionCode]) || 'Unknown';
+        
         const currentSeasonGoals = player.goals_scored || 0;
         const currentSeasonApps = player.starts || player.minutes > 0 ? Math.ceil(player.minutes / 90) : 0;
         
@@ -342,6 +404,11 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
           // Prefer accented name for display
           if (hasAccents(fullName) && !hasAccents(existing.name)) {
             existing.name = fullName;
+          }
+          
+          // Update nationality if we have it and existing is Unknown
+          if (nationality !== 'Unknown' && existing.nationality === 'Unknown') {
+            existing.nationality = nationality;
           }
           
           // Check if player has this club in their clubStats
@@ -372,7 +439,7 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
             id: player.id.toString(),
             name: fullName,
             clubStats,
-            nationality: 'Unknown',
+            nationality,
           });
           newCount++;
         }
