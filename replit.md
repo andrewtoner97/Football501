@@ -54,15 +54,18 @@ Preferred communication style: Simple, everyday language.
 - Scoring engine with bust detection (>180) and checkout rules (0 to -10)
 
 **Data Layer**
-- Comprehensive player database with **4,798 Premier League players** across three data sources (1992-2025):
-  - **TimHoare historical archive (1992-2020)**: 3,773 players parsed from 332K CSV rows (teams.csv + events.csv)
+- Comprehensive player database with **5,192 Premier League players** across three data sources (1992-2025):
+  - **TimHoare historical archive (1992-2020)**: 4,202 players parsed from 332K CSV rows (teams.csv + events.csv)
     - Match-based statistics (more accurate than fantasy scoring)
     - **Club-specific breakdowns**: Each player has per-club goals and appearances
     - Goals from event logs, appearances from team sheets
   - **FPL archive (2021-2025)**: 1,021 players from recent seasons (avoids overlap with TimHoare)
     - **Per-club aggregation**: Stats aggregated by club across multiple seasons
+    - **Nationality extraction**: Uses player.region field with FPL_REGION_TO_NATIONALITY mapping (60+ countries)
   - **Live FPL API (2024-25)**: 754 current season players for latest data
     - Club transfers tracked without double-counting stats
+    - **Nationality data**: Extracts player.region codes (e.g., 106=Italy, 241=England, 30=Brazil) and maps to country names
+    - Updates existing players with "Unknown" nationality when FPL data available
 - Three-tier merge architecture with intelligent deduplication:
   - TimHoare as authoritative source for 1992-2020 club-specific data
   - FPL archive ADDS stats to existing players or creates new entries (merges same-club stats)
@@ -84,7 +87,10 @@ Preferred communication style: Simple, everyday language.
 - **Verified legendary stats**: Alan Shearer (260 goals), Thierry Henry (175), Frank Lampard (177)
 - **Total statistics**: 32,994 goals, 288,254 appearances tracked
 - Match-based data from TimHoare eliminates FPL fantasy scoring inflation
-- Comprehensive nationality coverage (73 Brazilian players, expanded from 8)
+- **Comprehensive nationality coverage**: 
+  - 73 Brazilian players (expanded from 8)
+  - 89 Italian players (451 goals, 3,367 appearances) - includes Chiesa, Calafiori
+  - Region-to-nationality mapping covers all major football nations (England, Spain, France, Italy, Brazil, Argentina, Portugal, Belgium, Netherlands, etc.)
 
 **Data Accuracy & Validation:**
 - **Validation methodology**: 15 players validated against official sources with ±3 margin of error
@@ -106,8 +112,12 @@ Preferred communication style: Simple, everyday language.
   - Robbie Fowler: 163 goals (corrected from 164, -1)
   - Harry Kewell: 56 goals (corrected from 57, -1)
 - **Data source variance**: Minor ±5 to ±7 discrepancies from different methodologies (TimHoare match-based vs Transfermarkt player-based)
-- **Recent player gap**: 2020+ players still undercount due to relying on FPL data (separate from TimHoare fix)
-- **Current status**: Retired player accuracy excellent (80% perfect); recent players need improved FPL data integration
+- **FPL nationality extraction (Nov 24, 2025)**: Fixed current season players missing nationality data
+  - **Root cause**: FPL API provides region codes, not nationality strings - code wasn't extracting them
+  - **Solution**: Created FPL_REGION_TO_NATIONALITY mapping with 60+ countries; updated live API fetcher to extract player.region
+  - **Impact**: All current season players (Chiesa, Calafiori, etc.) now have correct nationalities for filtering
+  - **Architecture**: Both new players and existing "Unknown" players updated with FPL nationality when region code available
+- **Current status**: Retired player accuracy excellent (80% perfect); current season players now have complete nationality data
 
 **Question Filtering & Playability (Nov 24, 2025):**
 - **Smart whitelist system**: Filters clubs/nationalities with insufficient player pools to prevent impossible questions
@@ -121,10 +131,11 @@ Preferred communication style: Simple, everyday language.
 - **Whitelists (production-ready)**:
   - **18 clubs for goal questions**: Manchester United, Liverpool, Arsenal, Chelsea, Manchester City, Tottenham Hotspur, Everton, Newcastle United, Aston Villa, West Ham United, Leicester City, Southampton, Sunderland, Coventry City, Leeds United, Portsmouth, West Bromwich Albion, Blackburn Rovers
   - **14 clubs for appearance questions**: Same top 14 from above list
-  - **4 nationalities for goal questions**: England, France, Netherlands, Belgium
-  - **8 nationalities for appearance questions**: England, France, Spain, Brazil, Portugal, Belgium, Wales, (1 more)
+  - **4 nationalities for goal questions**: England, France, Netherlands, Belgium, Italy (added Nov 24, 2025: 89 players, 451 goals)
+  - **8+ nationalities for appearance questions**: England, France, Spain, Brazil, Portugal, Belgium, Wales, Italy (added Nov 24, 2025: 89 players, 3,367 appearances)
 - **Validation results**: 100-question test shows zero problematic filters, healthy distribution (40 club-filtered, 31 nationality-filtered, 29 unfiltered)
 - **Eliminated edge cases**: Peru (6 players), Tunisia (3 players), Brentford (69 total goals), Wigan Athletic (125 goals), Ipswich Town (121 goals)
+- **Italy nationality fix verified**: E2E test confirms Italy questions generated successfully, Chiesa/Calafiori accepted as valid answers
 
 **API Structure**
 - POST /api/game/create - Initialize new game with player names
