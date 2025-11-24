@@ -389,15 +389,15 @@ export function getPlayers(): TransfermarktPlayer[] {
 }
 
 export function searchPlayers(query: string): TransfermarktPlayer[] {
-  const normalized = query.toLowerCase().trim();
+  const normalized = normalizeName(query);
   if (normalized.length < 1) return [];
   
   return cachedPlayers
-    .filter(p => p.name.toLowerCase().includes(normalized))
+    .filter(p => normalizeName(p.name).includes(normalized))
     .slice(0, 15);
 }
 
 export function findPlayerByName(name: string): TransfermarktPlayer | undefined {
-  const normalized = name.toLowerCase().trim();
-  return cachedPlayers.find(p => p.name.toLowerCase() === normalized);
+  const normalized = normalizeName(name);
+  return cachedPlayers.find(p => normalizeName(p.name) === normalized);
 }
