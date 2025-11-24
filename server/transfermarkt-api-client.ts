@@ -455,6 +455,14 @@ export async function initializePlayerDatabase(): Promise<void> {
             if (players.length > 0) {
               cachedPlayers = players;
               console.log(`[Player Database] Background refresh complete: ${players.length} players`);
+              
+              // Clear question filter cache so whitelists recompute with fresh data
+              try {
+                const { clearQuestionFilterCache } = require('./football-data');
+                clearQuestionFilterCache();
+              } catch (err) {
+                console.warn('[Player Database] Could not clear question filter cache:', err);
+              }
             }
           })
           .catch(err => console.error('[Player Database] Background refresh failed:', err));
@@ -473,6 +481,14 @@ export async function initializePlayerDatabase(): Promise<void> {
     
     if (cachedPlayers.length === 0) {
       console.error('[Player Database] No players fetched! Using empty database.');
+    } else {
+      // Clear question filter cache so whitelists compute with fresh data
+      try {
+        const { clearQuestionFilterCache } = require('./football-data');
+        clearQuestionFilterCache();
+      } catch (err) {
+        console.warn('[Player Database] Could not clear question filter cache:', err);
+      }
     }
   } catch (error) {
     console.error('[Player Database] Initialization failed:', error);

@@ -8,6 +8,7 @@ import {
   getTotalAppearances,
   getClubs
 } from './transfermarkt-api-client';
+import { normalizeTeamName } from './club-normalization';
 
 // Legacy format for fallback players (only used if Transfermarkt API is unavailable)
 interface LegacyFootballPlayer {
@@ -337,10 +338,21 @@ interface AggregateStats {
 }
 
 function calculateClubAggregates(): AggregateStats[] {
+  const allPlayers = getPremierLeaguePlayers();
+  
   return clubs.map(club => {
-    const players = filterPlayersByClub(club);
+    const normalizedClub = normalizeTeamName(club);
+    
+    // Filter players who played for this club (using normalized names)
+    const players = allPlayers.filter(player => 
+      getClubs(player).some(playerClub => 
+        normalizeTeamName(playerClub) === normalizedClub
+      )
+    );
+    
     const totalGoals = players.reduce((sum, p) => sum + getTotalGoals(p), 0);
     const totalApps = players.reduce((sum, p) => sum + getTotalAppearances(p), 0);
+    
     return {
       name: club,
       totalGoals,
@@ -371,28 +383,65 @@ const CLUB_APPEARANCES_THRESHOLD = 2000;
 const NATIONALITY_GOALS_THRESHOLD = 300;
 const NATIONALITY_APPEARANCES_THRESHOLD = 1000;
 
-// Calculate and cache whitelists on module load
-const clubAggregates = calculateClubAggregates();
-const nationalityAggregates = calculateNationalityAggregates();
+// Lazy-computed whitelists (calculated on first access after player data loads)
+let cachedValidClubsForGoals: string[] | null = null;
+let cachedValidClubsForAppearances: string[] | null = null;
+let cachedValidNationalitiesForGoals: string[] | null = null;
+let cachedValidNationalitiesForAppearances: string[] | null = null;
 
-export const validClubsForGoals = clubAggregates
-  .filter(c => c.totalGoals >= CLUB_GOALS_THRESHOLD)
-  .map(c => c.name);
+// Clear cached whitelists (called after player database refresh)
+export function clearQuestionFilterCache(): void {
+  cachedValidClubsForGoals = null;
+  cachedValidClubsForAppearances = null;
+  cachedValidNationalitiesForGoals = null;
+  cachedValidNationalitiesForAppearances = null;
+  console.log('[Question Filtering] Cache cleared, will recompute on next access');
+}
 
-export const validClubsForAppearances = clubAggregates
-  .filter(c => c.totalAppearances >= CLUB_APPEARANCES_THRESHOLD)
-  .map(c => c.name);
+export function getValidClubsForGoals(): string[] {
+  if (cachedValidClubsForGoals === null) {
+    const clubAggregates = calculateClubAggregates();
+    cachedValidClubsForGoals = clubAggregates
+      .filter(c => c.totalGoals >= CLUB_GOALS_THRESHOLD)
+      .map(c => c.name);
+    
+    console.log(`[Question Filtering] Valid clubs for goals: ${cachedValidClubsForGoals.length}/${clubs.length}`);
+  }
+  return cachedValidClubsForGoals;
+}
 
-export const validNationalitiesForGoals = nationalityAggregates
-  .filter(n => n.totalGoals >= NATIONALITY_GOALS_THRESHOLD)
-  .map(n => n.name);
+export function getValidClubsForAppearances(): string[] {
+  if (cachedValidClubsForAppearances === null) {
+    const clubAggregates = calculateClubAggregates();
+    cachedValidClubsForAppearances = clubAggregates
+      .filter(c => c.totalAppearances >= CLUB_APPEARANCES_THRESHOLD)
+      .map(c => c.name);
+    
+    console.log(`[Question Filtering] Valid clubs for appearances: ${cachedValidClubsForAppearances.length}/${clubs.length}`);
+  }
+  return cachedValidClubsForAppearances;
+}
 
-export const validNationalitiesForAppearances = nationalityAggregates
-  .filter(n => n.totalAppearances >= NATIONALITY_APPEARANCES_THRESHOLD)
-  .map(n => n.name);
+export function getValidNationalitiesForGoals(): string[] {
+  if (cachedValidNationalitiesForGoals === null) {
+    const nationalityAggregates = calculateNationalityAggregates();
+    cachedValidNationalitiesForGoals = nationalityAggregates
+      .filter(n => n.totalGoals >= NATIONALITY_GOALS_THRESHOLD)
+      .map(n => n.name);
+    
+    console.log(`[Question Filtering] Valid nationalities for goals: ${cachedValidNationalitiesForGoals.length}/${nationalities.length}`);
+  }
+  return cachedValidNationalitiesForGoals;
+}
 
-// Log whitelists on startup for debugging
-console.log(`[Question Filtering] Valid clubs for goals: ${validClubsForGoals.length}/${clubs.length}`);
-console.log(`[Question Filtering] Valid clubs for appearances: ${validClubsForAppearances.length}/${clubs.length}`);
-console.log(`[Question Filtering] Valid nationalities for goals: ${validNationalitiesForGoals.length}/${nationalities.length}`);
-console.log(`[Question Filtering] Valid nationalities for appearances: ${validNationalitiesForAppearances.length}/${nationalities.length}`);
+export function getValidNationalitiesForAppearances(): string[] {
+  if (cachedValidNationalitiesForAppearances === null) {
+    const nationalityAggregates = calculateNationalityAggregates();
+    cachedValidNationalitiesForAppearances = nationalityAggregates
+      .filter(n => n.totalAppearances >= NATIONALITY_APPEARANCES_THRESHOLD)
+      .map(n => n.name);
+    
+    console.log(`[Question Filtering] Valid nationalities for appearances: ${cachedValidNationalitiesForAppearances.length}/${nationalities.length}`);
+  }
+  return cachedValidNationalitiesForAppearances;
+}

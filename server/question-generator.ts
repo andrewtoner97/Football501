@@ -1,10 +1,10 @@
 import { randomUUID } from "crypto";
 import type { Question } from "@shared/schema";
 import { 
-  validClubsForGoals,
-  validClubsForAppearances,
-  validNationalitiesForGoals,
-  validNationalitiesForAppearances
+  getValidClubsForGoals,
+  getValidClubsForAppearances,
+  getValidNationalitiesForGoals,
+  getValidNationalitiesForAppearances
 } from "./football-data";
 
 const goalQuestionTemplates = [
@@ -29,11 +29,12 @@ export function generateRandomQuestion(): Question {
   let filter: Question["filter"] = undefined;
 
   if (template.filterType === "club") {
-    // Use whitelisted clubs based on category
-    const validClubs = category === "goals" ? validClubsForGoals : validClubsForAppearances;
+    // Use whitelisted clubs based on category (lazy-evaluated after player data loads)
+    const validClubs = category === "goals" ? getValidClubsForGoals() : getValidClubsForAppearances();
     
     if (validClubs.length === 0) {
       // Fallback to unfiltered question if no valid clubs
+      console.warn('[Question Generator] No valid clubs available, falling back to unfiltered question');
       const unfilteredTemplate = templates.find(t => t.filter === null);
       if (unfilteredTemplate) {
         return {
@@ -49,11 +50,12 @@ export function generateRandomQuestion(): Question {
     questionText = questionText.replace("{club}", club);
     filter = { club };
   } else if (template.filterType === "nationality") {
-    // Use whitelisted nationalities based on category
-    const validNationalities = category === "goals" ? validNationalitiesForGoals : validNationalitiesForAppearances;
+    // Use whitelisted nationalities based on category (lazy-evaluated after player data loads)
+    const validNationalities = category === "goals" ? getValidNationalitiesForGoals() : getValidNationalitiesForAppearances();
     
     if (validNationalities.length === 0) {
       // Fallback to unfiltered question if no valid nationalities
+      console.warn('[Question Generator] No valid nationalities available, falling back to unfiltered question');
       const unfilteredTemplate = templates.find(t => t.filter === null);
       if (unfilteredTemplate) {
         return {
