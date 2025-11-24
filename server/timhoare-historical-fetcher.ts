@@ -3,9 +3,19 @@ import * as path from 'path';
 import { TransfermarktPlayer } from './transfermarkt-api-client';
 import { normalizeTeamName } from './club-normalization';
 
-// CSV file paths
-const TEAMS_CSV = path.join(process.cwd(), 'server', 'data', 'timhoare', 'teams.csv');
-const EVENTS_CSV = path.join(process.cwd(), 'server', 'data', 'timhoare', 'events.csv');
+// CSV file paths (handle both root and server/ cwd)
+const getCsvPath = (filename: string): string => {
+  const rootPath = path.join(process.cwd(), 'server', 'data', 'timhoare', filename);
+  const serverPath = path.join(process.cwd(), 'data', 'timhoare', filename);
+  
+  // Try root path first, fall back to server path
+  if (fs.existsSync(rootPath)) return rootPath;
+  if (fs.existsSync(serverPath)) return serverPath;
+  return rootPath; // Return root path as default
+};
+
+const TEAMS_CSV = getCsvPath('teams.csv');
+const EVENTS_CSV = getCsvPath('events.csv');
 const MATCHES_CSV_URL = 'https://raw.githubusercontent.com/TimHoare/Premier_League_Data/master/data/matches.csv';
 
 interface TeamRow {

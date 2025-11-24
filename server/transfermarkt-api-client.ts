@@ -3,7 +3,20 @@ import * as fs from 'fs';
 import * as path from 'path';
 
 const FPL_API_BASE = 'https://fantasy.premierleague.com/api';
-const CACHE_FILE = path.join(process.cwd(), 'server', 'pl-players-cache.json');
+
+// Handle cache file path for both root and server/ cwd
+const getCacheFilePath = (): string => {
+  const rootPath = path.join(process.cwd(), 'server', 'pl-players-cache.json');
+  const serverPath = path.join(process.cwd(), 'pl-players-cache.json');
+  
+  // If running from server/, use current dir; otherwise use server/ subdir
+  if (fs.existsSync(path.join(process.cwd(), 'transfermarkt-api-client.ts'))) {
+    return serverPath;
+  }
+  return rootPath;
+};
+
+const CACHE_FILE = getCacheFilePath();
 
 export interface TransfermarktPlayer {
   id: string;
