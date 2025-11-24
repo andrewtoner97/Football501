@@ -158,7 +158,10 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
           const existing = playerMap.get(normalizedKey)!;
           existing.goals += currentSeasonGoals;
           existing.appearances += currentSeasonApps;
-          existing.clubs = [teamName];
+          // Preserve historical clubs and add current team if not already present
+          if (!existing.clubs.includes(teamName) && teamName !== 'Unknown') {
+            existing.clubs.push(teamName);
+          }
           updatedCount++;
         } else {
           // New player not in historical data

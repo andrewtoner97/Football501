@@ -267,6 +267,7 @@
     "appearances": 281,
     "nationality": "Egypt",
     "clubs": [
+      "Chelsea",
       "Liverpool"
     ]
   },
@@ -381,6 +382,7 @@
     "appearances": 89,
     "nationality": "Norway",
     "clubs": [
+      "Manchester City",
       "Man City"
     ]
   },
@@ -435,6 +437,11 @@
     "appearances": 640,
     "nationality": "England",
     "clubs": [
+      "Leeds United",
+      "Newcastle United",
+      "Aston Villa",
+      "Manchester City",
+      "Liverpool",
       "Brighton"
     ]
   },
@@ -620,6 +627,9 @@
     "appearances": 365,
     "nationality": "Wales",
     "clubs": [
+      "Arsenal",
+      "Juventus",
+      "Cardiff City",
       "Burnley"
     ]
   },
@@ -630,6 +640,7 @@
     "appearances": 330,
     "nationality": "Switzerland",
     "clubs": [
+      "Arsenal",
       "Sunderland"
     ]
   },
@@ -692,6 +703,8 @@
     "appearances": 75,
     "nationality": "England",
     "clubs": [
+      "Borussia Dortmund",
+      "Manchester United",
       "Aston Villa"
     ]
   },
@@ -732,6 +745,8 @@
     "appearances": 514,
     "nationality": "England",
     "clubs": [
+      "Manchester City",
+      "Sheffield United",
       "Burnley"
     ]
   },
@@ -774,6 +789,8 @@
     "appearances": 521,
     "nationality": "England",
     "clubs": [
+      "Liverpool",
+      "Sunderland",
       "Brentford"
     ]
   },
@@ -796,6 +813,7 @@
     "appearances": 123,
     "nationality": "Belgium",
     "clubs": [
+      "Brighton and Hove Albion",
       "Arsenal"
     ]
   },
@@ -889,6 +907,7 @@
     "appearances": 203,
     "nationality": "Belgium",
     "clubs": [
+      "Leicester City",
       "Aston Villa"
     ]
   },
@@ -910,6 +929,8 @@
     "appearances": 38,
     "nationality": "England",
     "clubs": [
+      "Leeds United",
+      "Manchester City",
       "Man City"
     ]
   },
@@ -930,6 +951,7 @@
     "appearances": 210,
     "nationality": "England",
     "clubs": [
+      "Manchester City",
       "Man City"
     ]
   },
@@ -950,6 +972,8 @@
     "appearances": 199,
     "nationality": "England",
     "clubs": [
+      "Chelsea",
+      "Manchester United",
       "Man Utd"
     ]
   },
@@ -960,6 +984,7 @@
     "appearances": 179,
     "nationality": "England",
     "clubs": [
+      "West Ham United",
       "Arsenal"
     ]
   },
@@ -980,6 +1005,8 @@
     "appearances": 248,
     "nationality": "England",
     "clubs": [
+      "Southampton",
+      "Manchester United",
       "Man Utd"
     ]
   },
@@ -1053,6 +1080,7 @@
     "appearances": 425,
     "nationality": "England",
     "clubs": [
+      "Brighton and Hove Albion",
       "Brighton"
     ]
   },
@@ -1063,6 +1091,9 @@
     "appearances": 307,
     "nationality": "England",
     "clubs": [
+      "Manchester United",
+      "Leicester City",
+      "Sheffield United",
       "Man Utd"
     ]
   },
@@ -1118,6 +1149,7 @@
     "appearances": 94,
     "nationality": "Sweden",
     "clubs": [
+      "Newcastle United",
       "Liverpool"
     ]
   },
@@ -1128,7 +1160,8 @@
     "appearances": 158,
     "nationality": "England",
     "clubs": [
-      "Aston Villa"
+      "Aston Villa",
+      "Brentford"
     ]
   },
   {
@@ -1150,6 +1183,9 @@
     "appearances": 266,
     "nationality": "England",
     "clubs": [
+      "Bournemouth",
+      "Newcastle United",
+      "Coventry City",
       "West Ham"
     ]
   },
@@ -1170,6 +1206,8 @@
     "appearances": 134,
     "nationality": "England",
     "clubs": [
+      "Leicester City",
+      "Tottenham Hotspur",
       "Spurs"
     ]
   },
@@ -1303,7 +1341,8 @@
     "appearances": 89,
     "nationality": "France",
     "clubs": [
-      "Chelsea"
+      "Chelsea",
+      "Leicester City"
     ]
   },
   {
@@ -1313,6 +1352,7 @@
     "appearances": 83,
     "nationality": "England",
     "clubs": [
+      "Manchester United",
       "Burnley"
     ]
   },
@@ -1353,6 +1393,7 @@
     "appearances": 185,
     "nationality": "England",
     "clubs": [
+      "Newcastle United",
       "Leeds"
     ]
   },

@@ -2,7 +2,7 @@
 // Historical players with complete club and nationality data
 // Used as base layer, enriched with live FPL stats
 
-export interface FootballPlayer {
+interface FootballPlayer {
   name: string;
   goals: number;
   appearances: number;
