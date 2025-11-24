@@ -20,12 +20,10 @@ export interface FPLHistoricalPlayer {
 }
 
 const GITHUB_BASE_URL = 'https://raw.githubusercontent.com/vaastav/Fantasy-Premier-League/master/data';
+
+// NOTE: Only using 2021-2025 to avoid overlap with TimHoare historical data (1992-2020)
+// TimHoare data is more accurate for 1992-2020 (match-based stats vs FPL fantasy scoring)
 const SEASONS = [
-  '2016-17',
-  '2017-18',
-  '2018-19',
-  '2019-20',
-  '2020-21',
   '2021-22',
   '2022-23',
   '2023-24',
