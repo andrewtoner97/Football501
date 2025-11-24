@@ -1,6 +1,11 @@
 import { randomUUID } from "crypto";
 import type { Question } from "@shared/schema";
-import { clubs, nationalities } from "./football-data";
+import { 
+  validClubsForGoals,
+  validClubsForAppearances,
+  validNationalitiesForGoals,
+  validNationalitiesForAppearances
+} from "./football-data";
 
 const goalQuestionTemplates = [
   { text: "Goals scored in the Premier League", filter: null },
@@ -24,11 +29,43 @@ export function generateRandomQuestion(): Question {
   let filter: Question["filter"] = undefined;
 
   if (template.filterType === "club") {
-    const club = clubs[Math.floor(Math.random() * clubs.length)];
+    // Use whitelisted clubs based on category
+    const validClubs = category === "goals" ? validClubsForGoals : validClubsForAppearances;
+    
+    if (validClubs.length === 0) {
+      // Fallback to unfiltered question if no valid clubs
+      const unfilteredTemplate = templates.find(t => t.filter === null);
+      if (unfilteredTemplate) {
+        return {
+          id: randomUUID(),
+          text: unfilteredTemplate.text,
+          category,
+          filter: undefined,
+        };
+      }
+    }
+    
+    const club = validClubs[Math.floor(Math.random() * validClubs.length)];
     questionText = questionText.replace("{club}", club);
     filter = { club };
   } else if (template.filterType === "nationality") {
-    const nationality = nationalities[Math.floor(Math.random() * nationalities.length)];
+    // Use whitelisted nationalities based on category
+    const validNationalities = category === "goals" ? validNationalitiesForGoals : validNationalitiesForAppearances;
+    
+    if (validNationalities.length === 0) {
+      // Fallback to unfiltered question if no valid nationalities
+      const unfilteredTemplate = templates.find(t => t.filter === null);
+      if (unfilteredTemplate) {
+        return {
+          id: randomUUID(),
+          text: unfilteredTemplate.text,
+          category,
+          filter: undefined,
+        };
+      }
+    }
+    
+    const nationality = validNationalities[Math.floor(Math.random() * validNationalities.length)];
     questionText = questionText.replace("{nationality}", nationality);
     filter = { nationality };
   }
