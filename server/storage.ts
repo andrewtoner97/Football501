@@ -104,6 +104,12 @@ export class MemStorage implements IStorage {
       if (checkout && !bust) {
         game.status = "finished";
         game.winnerId = currentPlayer.id;
+        game.currentQuestion = null;
+        
+        game.players.forEach((p) => {
+          p.isActive = p.id === currentPlayer.id;
+        });
+        
         this.games.set(gameId, game);
         
         return {
