@@ -1,6 +1,16 @@
-import { getPlayers as getTransfermarktPlayers, searchPlayers as tmSearchPlayers, findPlayerByName as tmFindPlayerByName } from './transfermarkt-api-client';
+import { 
+  getPlayers as getTransfermarktPlayers, 
+  searchPlayers as tmSearchPlayers, 
+  findPlayerByName as tmFindPlayerByName,
+  TransfermarktPlayer,
+  ClubStats,
+  getTotalGoals,
+  getTotalAppearances,
+  getClubs
+} from './transfermarkt-api-client';
 
-export interface FootballPlayer {
+// Legacy format for fallback players (only used if Transfermarkt API is unavailable)
+interface LegacyFootballPlayer {
   name: string;
   goals: number;
   appearances: number;
@@ -8,8 +18,40 @@ export interface FootballPlayer {
   nationality: string;
 }
 
-// Fallback players if Transfermarkt is unavailable
-const fallbackPlayers: FootballPlayer[] = [
+// Convert legacy flat format to TransfermarktPlayer with clubStats structure
+function convertLegacyToTransfermarkt(legacy: LegacyFootballPlayer): TransfermarktPlayer {
+  // Distribute stats evenly across clubs if multiple clubs
+  const clubStats: ClubStats[] = legacy.clubs.length === 0 
+    ? []
+    : legacy.clubs.length === 1
+    ? [{
+        club: legacy.clubs[0],
+        goals: legacy.goals,
+        appearances: legacy.appearances
+      }]
+    : legacy.clubs.map((club, i) => {
+        const goalsPerClub = Math.floor(legacy.goals / legacy.clubs.length);
+        const appsPerClub = Math.floor(legacy.appearances / legacy.clubs.length);
+        const remainingGoals = legacy.goals % legacy.clubs.length;
+        const remainingApps = legacy.appearances % legacy.clubs.length;
+        
+        return {
+          club,
+          goals: goalsPerClub + (i < remainingGoals ? 1 : 0),
+          appearances: appsPerClub + (i < remainingApps ? 1 : 0)
+        };
+      });
+  
+  return {
+    id: `legacy-${legacy.name.toLowerCase().replace(/\s+/g, '-')}`,
+    name: legacy.name,
+    clubStats,
+    nationality: legacy.nationality
+  };
+}
+
+// Fallback players if Transfermarkt API is unavailable
+const fallbackPlayers: LegacyFootballPlayer[] = [
   // Historic Greats (1990s-2000s)
   { name: "Alan Shearer", goals: 260, appearances: 441, clubs: ["Blackburn Rovers", "Newcastle United"], nationality: "England" },
   { name: "Wayne Rooney", goals: 208, appearances: 491, clubs: ["Everton", "Manchester United"], nationality: "England" },
@@ -203,72 +245,63 @@ const fallbackPlayers: FootballPlayer[] = [
 ];
 
 // Use getter to always access the latest data from Transfermarkt API
-export function getPremierLeaguePlayers(): FootballPlayer[] {
+export function getPremierLeaguePlayers(): TransfermarktPlayer[] {
   const players = getTransfermarktPlayers();
   
-  // Convert Transfermarkt players to FootballPlayer format
-  const converted = players.map(p => ({
-    name: p.name,
-    goals: p.goals,
-    appearances: p.appearances,
-    clubs: p.clubs,
-    nationality: p.nationality,
-  }));
+  // Return Transfermarkt players directly (no conversion needed)
+  if (players.length > 0) {
+    return players;
+  }
   
-  return converted.length > 0 ? converted : fallbackPlayers;
+  // Fallback: Convert legacy players to TransfermarktPlayer format
+  return fallbackPlayers.map(convertLegacyToTransfermarkt);
 }
 
-export function searchPlayers(query: string): FootballPlayer[] {
+export function searchPlayers(query: string): TransfermarktPlayer[] {
   const results = tmSearchPlayers(query);
   
+  // Return Transfermarkt search results directly (no conversion needed)
   if (results.length > 0) {
-    return results.map(p => ({
-      name: p.name,
-      goals: p.goals,
-      appearances: p.appearances,
-      clubs: p.clubs,
-      nationality: p.nationality,
-    }));
+    return results;
   }
   
-  // Fallback search
+  // Fallback search: Convert legacy players to TransfermarktPlayer format
   return fallbackPlayers
     .filter(player => player.name.toLowerCase().includes(query.toLowerCase().trim()))
-    .slice(0, 10);
+    .slice(0, 10)
+    .map(convertLegacyToTransfermarkt);
 }
 
-export function findPlayerExact(name: string): FootballPlayer | undefined {
+export function findPlayerExact(name: string): TransfermarktPlayer | undefined {
   const result = tmFindPlayerByName(name);
   
+  // Return Transfermarkt player directly (no conversion needed)
   if (result) {
-    return {
-      name: result.name,
-      goals: result.goals,
-      appearances: result.appearances,
-      clubs: result.clubs,
-      nationality: result.nationality,
-    };
+    return result;
   }
   
+  // Fallback: Find in legacy players and convert to TransfermarktPlayer format
   const normalizedName = name.toLowerCase().trim();
-  return fallbackPlayers.find(
+  const legacyPlayer = fallbackPlayers.find(
     player => player.name.toLowerCase() === normalizedName
   );
+  
+  return legacyPlayer ? convertLegacyToTransfermarkt(legacyPlayer) : undefined;
 }
 
-export function getRandomPlayers(count: number): FootballPlayer[] {
+export function getRandomPlayers(count: number): TransfermarktPlayer[] {
   const players = getPremierLeaguePlayers();
   const shuffled = [...players].sort(() => Math.random() - 0.5);
   return shuffled.slice(0, count);
 }
 
-export function filterPlayersByClub(club: string): FootballPlayer[] {
+export function filterPlayersByClub(club: string): TransfermarktPlayer[] {
   return getPremierLeaguePlayers().filter(player =>
-    player.clubs.some(c => c.toLowerCase().includes(club.toLowerCase()))
+    getClubs(player).some(c => c.toLowerCase().includes(club.toLowerCase()))
   );
 }
 
-export function filterPlayersByNationality(nationality: string): FootballPlayer[] {
+export function filterPlayersByNationality(nationality: string): TransfermarktPlayer[] {
   const allPlayers = getPremierLeaguePlayers();
   return allPlayers.filter(player =>
     player.nationality.toLowerCase() === nationality.toLowerCase()

@@ -1,6 +1,6 @@
 import * as fs from 'fs';
 import * as path from 'path';
-import { TransfermarktPlayer } from './transfermarkt-api-client';
+import { TransfermarktPlayer, ClubStats } from './transfermarkt-api-client';
 import { normalizeTeamName } from './club-normalization';
 
 // CSV file paths (handle both root and server/ cwd)
@@ -71,9 +71,7 @@ interface PlayerData {
   id: string;
   name: string;
   nationality: string;
-  appearances: number;
-  goals: number;
-  clubs: Set<string>;
+  clubStatsMap: Map<string, { goals: number; appearances: number }>;
 }
 
 // Parse CSV line handling quoted fields
@@ -190,9 +188,9 @@ export async function fetchTimHoareHistoricalPlayers(): Promise<TransfermarktPla
   const eventRows = parseCSV<EventRow>(EVENTS_CSV);
   console.log(`[TimHoare] Found ${eventRows.length} event entries`);
   
-  // Build player data map
+  // Build player data map with club-specific stats
   const playerMap = new Map<string, PlayerData>();
-  const matchAppearances = new Map<string, Set<string>>(); // player_id -> Set<match_id>
+  const playerMatchTeams = new Map<string, Map<string, string>>(); // player_id -> Map<match_id, team_id>
   
   // Process team sheets for appearances and metadata
   for (const row of teamRows) {
@@ -200,12 +198,7 @@ export async function fetchTimHoareHistoricalPlayers(): Promise<TransfermarktPla
     
     const playerId = row.player_id;
     const matchId = row.match_id;
-    
-    // Track appearances (only starting11 count as appearances)
-    if (!matchAppearances.has(playerId)) {
-      matchAppearances.set(playerId, new Set());
-    }
-    matchAppearances.get(playerId)!.add(matchId);
+    const teamId = row.team_id;
     
     // Create or update player entry
     if (!playerMap.has(playerId)) {
@@ -213,61 +206,78 @@ export async function fetchTimHoareHistoricalPlayers(): Promise<TransfermarktPla
         id: playerId,
         name: row.player_name,
         nationality: row.nationality || 'Unknown',
-        appearances: 0,
-        goals: 0,
-        clubs: new Set(),
+        clubStatsMap: new Map(),
       });
     }
     
-    // Add club from team_id
-    const teamName = teamMapping.get(row.team_id);
+    // Track which team the player was with for this match
+    if (!playerMatchTeams.has(playerId)) {
+      playerMatchTeams.set(playerId, new Map());
+    }
+    playerMatchTeams.get(playerId)!.set(matchId, teamId);
+    
+    // Increment appearances for this club
+    const teamName = teamMapping.get(teamId);
     if (teamName) {
-      playerMap.get(playerId)!.clubs.add(teamName);
+      const player = playerMap.get(playerId)!;
+      if (!player.clubStatsMap.has(teamName)) {
+        player.clubStatsMap.set(teamName, { goals: 0, appearances: 0 });
+      }
+      player.clubStatsMap.get(teamName)!.appearances += 1;
     }
   }
   
-  // Calculate appearance counts
-  matchAppearances.forEach((matchIds, playerId) => {
-    const player = playerMap.get(playerId);
-    if (player) {
-      player.appearances = matchIds.size;
-    }
-  });
-  
-  // Process events for goals
-  const goalCounts = new Map<string, number>();
+  // Process events for goals (track per club)
   for (const row of eventRows) {
     if (row.event_type === 'Goal' && row.player_id && row.player_id !== 'NA') {
-      goalCounts.set(row.player_id, (goalCounts.get(row.player_id) || 0) + 1);
+      const playerId = row.player_id;
+      const matchId = row.match_id;
+      const teamId = row.team_id;
+      
+      const teamName = teamMapping.get(teamId);
+      if (!teamName) continue;
+      
+      const player = playerMap.get(playerId);
+      if (player) {
+        // Initialize club stats if needed
+        if (!player.clubStatsMap.has(teamName)) {
+          player.clubStatsMap.set(teamName, { goals: 0, appearances: 0 });
+        }
+        player.clubStatsMap.get(teamName)!.goals += 1;
+      }
     }
   }
   
-  // Apply goal counts to players
-  goalCounts.forEach((count, playerId) => {
-    const player = playerMap.get(playerId);
-    if (player) {
-      player.goals = count;
-    }
-  });
-  
-  // Convert to TransfermarktPlayer format
+  // Convert to TransfermarktPlayer format with club-specific stats
   const players: TransfermarktPlayer[] = Array.from(playerMap.values())
-    .filter(p => p.appearances > 0) // Only include players with appearances
-    .map(p => ({
-      id: `timhoare-${p.id}`,
-      name: p.name,
-      goals: p.goals,
-      appearances: p.appearances,
-      nationality: p.nationality,
-      clubs: Array.from(p.clubs).sort(),
-    }));
+    .filter(p => p.clubStatsMap.size > 0) // Only include players with club stats
+    .map(p => {
+      const clubStats: ClubStats[] = Array.from(p.clubStatsMap.entries()).map(([club, stats]) => ({
+        club,
+        goals: stats.goals,
+        appearances: stats.appearances,
+      }));
+      
+      return {
+        id: `timhoare-${p.id}`,
+        name: p.name,
+        clubStats,
+        nationality: p.nationality,
+      };
+    });
   
   console.log(`[TimHoare] Processed ${players.length} players from 1992-2020 data`);
+  
+  // Calculate stats for logging
+  const totalGoals = players.reduce((sum, p) => sum + p.clubStats.reduce((s, cs) => s + cs.goals, 0), 0);
+  const totalApps = players.reduce((sum, p) => sum + p.clubStats.reduce((s, cs) => s + cs.appearances, 0), 0);
+  const playersWithGoals = players.filter(p => p.clubStats.some(cs => cs.goals > 0)).length;
+  
   console.log(`[TimHoare] Sample stats:`, {
     totalPlayers: players.length,
-    withGoals: players.filter(p => p.goals > 0).length,
-    avgGoals: (players.reduce((sum, p) => sum + p.goals, 0) / players.length).toFixed(2),
-    avgAppearances: (players.reduce((sum, p) => sum + p.appearances, 0) / players.length).toFixed(2),
+    withGoals: playersWithGoals,
+    avgGoals: (totalGoals / players.length).toFixed(2),
+    avgAppearances: (totalApps / players.length).toFixed(2),
   });
   
   return players;
@@ -277,6 +287,10 @@ export async function fetchTimHoareHistoricalPlayers(): Promise<TransfermarktPla
 export async function getTopScorersTimHoare(limit = 20): Promise<TransfermarktPlayer[]> {
   const players = await fetchTimHoareHistoricalPlayers();
   return players
-    .sort((a, b) => b.goals - a.goals)
+    .sort((a, b) => {
+      const aGoals = a.clubStats.reduce((sum, cs) => sum + cs.goals, 0);
+      const bGoals = b.clubStats.reduce((sum, cs) => sum + cs.goals, 0);
+      return bGoals - aGoals;
+    })
     .slice(0, limit);
 }

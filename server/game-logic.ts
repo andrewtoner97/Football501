@@ -1,4 +1,5 @@
 import { findPlayerExact, filterPlayersByClub, filterPlayersByNationality } from "./football-data";
+import { getTotalGoals, getTotalAppearances, getClubGoals, getClubAppearances } from "./transfermarkt-api-client";
 import type { Question } from "@shared/schema";
 
 export function validateAnswer(
@@ -50,12 +51,24 @@ export function validateAnswer(
     }
   }
 
+  // Get club-specific stats if club filter is present, otherwise use total stats
+  let goals: number;
+  let appearances: number;
+  
+  if (currentQuestion.filter?.club) {
+    goals = getClubGoals(player, currentQuestion.filter.club);
+    appearances = getClubAppearances(player, currentQuestion.filter.club);
+  } else {
+    goals = getTotalGoals(player);
+    appearances = getTotalAppearances(player);
+  }
+
   return {
     isCorrect: true,
     playerName: player.name,
     stats: {
-      goals: player.goals,
-      appearances: player.appearances,
+      goals,
+      appearances,
     },
   };
 }

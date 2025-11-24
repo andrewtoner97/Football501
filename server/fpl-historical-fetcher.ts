@@ -1,4 +1,5 @@
 import fetch from 'node-fetch';
+import { ClubStats } from './transfermarkt-api-client';
 
 interface FPLPlayerRaw {
   name: string;
@@ -12,9 +13,7 @@ interface FPLPlayerRaw {
 
 export interface FPLHistoricalPlayer {
   name: string;
-  goals: number;
-  appearances: number;
-  clubs: string[];
+  clubStats: ClubStats[];
   nationality: string;
   seasons: string[];
 }
@@ -193,9 +192,7 @@ export async function fetchAllHistoricalPlayers(): Promise<FPLHistoricalPlayer[]
   
   const playerMap = new Map<string, {
     name: string;
-    totalGoals: number;
-    totalMinutes: number;
-    clubs: Set<string>;
+    clubStatsMap: Map<string, { goals: number; minutes: number }>;
     seasons: Set<string>;
   }>();
   
@@ -209,37 +206,48 @@ export async function fetchAllHistoricalPlayers(): Promise<FPLHistoricalPlayer[]
       if (!playerMap.has(normalizedName)) {
         playerMap.set(normalizedName, {
           name: player.name,
-          totalGoals: 0,
-          totalMinutes: 0,
-          clubs: new Set(),
+          clubStatsMap: new Map(),
           seasons: new Set()
         });
       }
       
       const data = playerMap.get(normalizedName)!;
-      data.totalGoals += player.goals_scored;
-      data.totalMinutes += player.minutes;
       data.seasons.add(season);
       
       const teamName = TEAM_NAME_MAP[player.team] || player.team;
-      if (teamName && !data.clubs.has(teamName)) {
-        data.clubs.add(teamName);
+      if (teamName) {
+        if (!data.clubStatsMap.has(teamName)) {
+          data.clubStatsMap.set(teamName, { goals: 0, minutes: 0 });
+        }
+        
+        const clubData = data.clubStatsMap.get(teamName)!;
+        clubData.goals += player.goals_scored;
+        clubData.minutes += player.minutes;
       }
     }
   }
   
   console.log(`Processed ${playerMap.size} unique players from FPL archive`);
   
-  const result: FPLHistoricalPlayer[] = Array.from(playerMap.values()).map(data => ({
-    name: data.name,
-    goals: data.totalGoals,
-    appearances: minutesToAppearances(data.totalMinutes),
-    clubs: Array.from(data.clubs),
-    nationality: 'Unknown',
-    seasons: Array.from(data.seasons).sort()
-  }));
+  const result: FPLHistoricalPlayer[] = Array.from(playerMap.values()).map(data => {
+    const clubStats: ClubStats[] = Array.from(data.clubStatsMap.entries()).map(([club, stats]) => ({
+      club,
+      goals: stats.goals,
+      appearances: minutesToAppearances(stats.minutes)
+    }));
+    
+    return {
+      name: data.name,
+      clubStats,
+      nationality: 'Unknown',
+      seasons: Array.from(data.seasons).sort()
+    };
+  });
   
-  return result.filter(p => p.appearances > 0);
+  return result.filter(p => {
+    const totalAppearances = p.clubStats.reduce((sum, cs) => sum + cs.appearances, 0);
+    return totalAppearances > 0;
+  });
 }
 
 export async function testFetcher() {
@@ -250,18 +258,33 @@ export async function testFetcher() {
   console.log('\nSample players:');
   
   const samples = players
-    .sort((a, b) => b.goals - a.goals)
+    .sort((a, b) => {
+      const aGoals = a.clubStats.reduce((sum, cs) => sum + cs.goals, 0);
+      const bGoals = b.clubStats.reduce((sum, cs) => sum + cs.goals, 0);
+      return bGoals - aGoals;
+    })
     .slice(0, 10);
   
   samples.forEach(p => {
-    console.log(`${p.name}: ${p.goals} goals, ${p.appearances} apps, clubs: ${p.clubs.join(', ')}`);
+    const totalGoals = p.clubStats.reduce((sum, cs) => sum + cs.goals, 0);
+    const totalApps = p.clubStats.reduce((sum, cs) => sum + cs.appearances, 0);
+    const clubs = p.clubStats.map(cs => cs.club).join(', ');
+    console.log(`${p.name}: ${totalGoals} goals, ${totalApps} apps, clubs: ${clubs}`);
+    p.clubStats.forEach(cs => {
+      console.log(`  - ${cs.club}: ${cs.goals} goals, ${cs.appearances} apps`);
+    });
   });
   
   const wiganPlayers = players.filter(p => 
-    p.clubs.some(c => c.toLowerCase().includes('wigan'))
+    p.clubStats.some(cs => cs.club.toLowerCase().includes('wigan'))
   );
   console.log(`\nWigan Athletic players: ${wiganPlayers.length}`);
   wiganPlayers.forEach(p => {
-    console.log(`  ${p.name}: ${p.goals} goals, ${p.appearances} apps`);
+    const totalGoals = p.clubStats.reduce((sum, cs) => sum + cs.goals, 0);
+    const totalApps = p.clubStats.reduce((sum, cs) => sum + cs.appearances, 0);
+    console.log(`  ${p.name}: ${totalGoals} goals, ${totalApps} apps`);
+    p.clubStats.forEach(cs => {
+      console.log(`    - ${cs.club}: ${cs.goals} goals, ${cs.appearances} apps`);
+    });
   });
 }

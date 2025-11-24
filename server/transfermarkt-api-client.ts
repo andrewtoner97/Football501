@@ -18,13 +18,42 @@ const getCacheFilePath = (): string => {
 
 const CACHE_FILE = getCacheFilePath();
 
+export interface ClubStats {
+  club: string;
+  goals: number;
+  appearances: number;
+}
+
 export interface TransfermarktPlayer {
   id: string;
   name: string;
-  goals: number;
-  appearances: number;
+  clubStats: ClubStats[];
   nationality: string;
-  clubs: string[];
+}
+
+// Helper functions for club-specific stats
+export function getTotalGoals(player: TransfermarktPlayer): number {
+  return player.clubStats.reduce((sum, cs) => sum + cs.goals, 0);
+}
+
+export function getTotalAppearances(player: TransfermarktPlayer): number {
+  return player.clubStats.reduce((sum, cs) => sum + cs.appearances, 0);
+}
+
+export function getClubGoals(player: TransfermarktPlayer, club: string): number {
+  const normalizedClub = normalizeTeamNameUtil(club);
+  const clubStat = player.clubStats.find(cs => normalizeTeamNameUtil(cs.club) === normalizedClub);
+  return clubStat?.goals || 0;
+}
+
+export function getClubAppearances(player: TransfermarktPlayer, club: string): number {
+  const normalizedClub = normalizeTeamNameUtil(club);
+  const clubStat = player.clubStats.find(cs => normalizeTeamNameUtil(cs.club) === normalizedClub);
+  return clubStat?.appearances || 0;
+}
+
+export function getClubs(player: TransfermarktPlayer): string[] {
+  return player.clubStats.map(cs => cs.club);
 }
 
 // Data source imports
@@ -84,29 +113,59 @@ function hasAccents(name: string): boolean {
   return name.normalize('NFD') !== name.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 }
 
-// Merge two players, preferring accented name and higher stats
-function mergePlayers(existing: TransfermarktPlayer, incoming: TransfermarktPlayer): TransfermarktPlayer {
-  // Prefer name with accents (more accurate)
-  const name = hasAccents(incoming.name) ? incoming.name : 
-               hasAccents(existing.name) ? existing.name : 
-               existing.name;
+// Helper: Merge club stats from two players, adding stats for same clubs
+function mergeClubStats(existingStats: ClubStats[], incomingStats: ClubStats[]): ClubStats[] {
+  const clubStatsMap = new Map<string, ClubStats>();
   
-  // Sum stats (combining data from multiple sources)
-  const goals = existing.goals + incoming.goals;
-  const appearances = existing.appearances + incoming.appearances;
+  // Add existing stats to map
+  existingStats.forEach(cs => {
+    const normalizedClub = normalizeTeamNameUtil(cs.club);
+    clubStatsMap.set(normalizedClub, { ...cs });
+  });
   
-  // Combine unique clubs
-  const clubSet = new Set([...existing.clubs, ...incoming.clubs]);
-  const clubs = Array.from(clubSet);
+  // Merge or add incoming stats
+  incomingStats.forEach(cs => {
+    const normalizedClub = normalizeTeamNameUtil(cs.club);
+    if (clubStatsMap.has(normalizedClub)) {
+      // Same club: ADD stats together
+      const existing = clubStatsMap.get(normalizedClub)!;
+      existing.goals += cs.goals;
+      existing.appearances += cs.appearances;
+    } else {
+      // New club: Add new entry
+      clubStatsMap.set(normalizedClub, { ...cs });
+    }
+  });
   
-  return {
-    id: existing.id, // Keep original ID
-    name,
-    goals,
-    appearances,
-    nationality: existing.nationality !== 'Unknown' ? existing.nationality : incoming.nationality,
-    clubs,
-  };
+  return Array.from(clubStatsMap.values());
+}
+
+// Helper: Convert flat stats to clubStats structure
+function createClubStatsFromFlat(goals: number, appearances: number, clubs: string[]): ClubStats[] {
+  if (clubs.length === 0) {
+    return [];
+  }
+  
+  if (clubs.length === 1) {
+    // Single club: all stats go to that club
+    return [{
+      club: clubs[0],
+      goals,
+      appearances
+    }];
+  }
+  
+  // Multiple clubs: distribute stats evenly (best guess without club-specific data)
+  const goalsPerClub = Math.floor(goals / clubs.length);
+  const appsPerClub = Math.floor(appearances / clubs.length);
+  const remainingGoals = goals % clubs.length;
+  const remainingApps = appearances % clubs.length;
+  
+  return clubs.map((club, i) => ({
+    club,
+    goals: goalsPerClub + (i < remainingGoals ? 1 : 0),
+    appearances: appsPerClub + (i < remainingApps ? 1 : 0)
+  }));
 }
 
 // Use comprehensive club normalization
@@ -130,10 +189,8 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
       playerMap.set(normalizedKey, {
         id: p.id,
         name: p.name,
-        goals: p.goals,
-        appearances: p.appearances,
+        clubStats: p.clubStats,
         nationality: p.nationality,
-        clubs: p.clubs,
       });
     });
     
@@ -151,38 +208,38 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
     const normalizedKey = normalizeName(p.name);
     
     if (playerMap.has(normalizedKey)) {
-      // Merge with TimHoare data using intelligent merging
+      // Merge with TimHoare data
       const existing = playerMap.get(normalizedKey)!;
-      const incoming: TransfermarktPlayer = {
-        id: `hist-${normalizedKey}`,
-        name: p.name,
-        goals: p.goals,
-        appearances: p.appearances,
-        nationality: p.nationality,
-        clubs: p.clubs,
-      };
       
-      // Use mergePlayers but DON'T sum stats (choose higher)
-      // For curated data, we want to pick the better source, not combine
-      const merged = {
+      // Convert curated flat stats to clubStats
+      const incomingClubStats = createClubStatsFromFlat(p.goals, p.appearances, p.clubs);
+      
+      // For curated data, choose higher total stats (don't add)
+      const existingTotalGoals = getTotalGoals(existing);
+      const existingTotalApps = getTotalAppearances(existing);
+      const incomingTotalGoals = p.goals;
+      const incomingTotalApps = p.appearances;
+      
+      // Use whichever has better stats (curated or TimHoare)
+      const useIncoming = incomingTotalGoals > existingTotalGoals || incomingTotalApps > existingTotalApps;
+      
+      const merged: TransfermarktPlayer = {
         ...existing,
-        name: hasAccents(incoming.name) ? incoming.name : existing.name,
-        goals: Math.max(existing.goals, incoming.goals),
-        appearances: Math.max(existing.appearances, incoming.appearances),
-        clubs: p.clubs.length > existing.clubs.length ? p.clubs : existing.clubs,
+        name: hasAccents(p.name) ? p.name : existing.name,
+        clubStats: useIncoming ? incomingClubStats : existing.clubStats,
       };
       
       playerMap.set(normalizedKey, merged);
       curatedMergedCount++;
     } else {
       // New player from curated data (pre-1992 or missing from TimHoare)
+      const clubStats = createClubStatsFromFlat(p.goals, p.appearances, p.clubs);
+      
       playerMap.set(normalizedKey, {
         id: `hist-${normalizedKey}`,
         name: p.name,
-        goals: p.goals,
-        appearances: p.appearances,
+        clubStats,
         nationality: p.nationality,
-        clubs: p.clubs,
       });
       curatedNewCount++;
     }
@@ -213,27 +270,30 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
           existing.name = p.name;
         }
         
-        existing.goals += p.goals;
-        existing.appearances += p.appearances;
+        // FPL data already has clubStats, just need to normalize team names
+        const incomingClubStats = p.clubStats.map(cs => ({
+          club: normalizeTeamName(cs.club),
+          goals: cs.goals,
+          appearances: cs.appearances
+        }));
         
-        // Merge clubs (add any new clubs from recent seasons)
-        p.clubs.forEach(club => {
-          const normalizedClub = normalizeTeamName(club);
-          if (normalizedClub && !existing.clubs.some(c => normalizeTeamName(c) === normalizedClub)) {
-            existing.clubs.push(normalizedClub);
-          }
-        });
+        // Merge club stats (ADD stats for same clubs, create new entries for new clubs)
+        existing.clubStats = mergeClubStats(existing.clubStats, incomingClubStats);
         
         mergedCount++;
       } else {
         // New player from FPL archive (only played 2021-2025)
+        const clubStats = p.clubStats.map(cs => ({
+          club: normalizeTeamName(cs.club),
+          goals: cs.goals,
+          appearances: cs.appearances
+        }));
+        
         playerMap.set(normalizedKey, {
           id: `fpl-${normalizedKey}`,
           name: p.name,
-          goals: p.goals,
-          appearances: p.appearances,
+          clubStats,
           nationality: p.nationality,
-          clubs: p.clubs.map(normalizeTeamName),
         });
         newCount++;
       }
@@ -290,9 +350,17 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
             existing.name = fullName;
           }
           
-          // Update club list if new club (transfers)
-          if (!existing.clubs.some(c => normalizeTeamName(c) === teamName) && teamName !== 'Unknown') {
-            existing.clubs.push(teamName);
+          // Check if player has this club in their clubStats
+          const clubs = getClubs(existing);
+          const hasClub = clubs.some(c => normalizeTeamName(c) === teamName);
+          
+          // Add new club if needed (transfers)
+          if (!hasClub && teamName !== 'Unknown') {
+            existing.clubStats.push({
+              club: teamName,
+              goals: 0,
+              appearances: 0
+            });
           }
           
           // NOTE: Not adding stats here since FPL archive (2024-25) already includes current season
@@ -300,13 +368,17 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
           updatedCount++;
         } else {
           // New player not in historical data or archive
+          const clubStats: ClubStats[] = teamName !== 'Unknown' ? [{
+            club: teamName,
+            goals: currentSeasonGoals,
+            appearances: currentSeasonApps
+          }] : [];
+          
           playerMap.set(normalizedKey, {
             id: player.id.toString(),
             name: fullName,
-            goals: currentSeasonGoals,
-            appearances: currentSeasonApps,
+            clubStats,
             nationality: 'Unknown',
-            clubs: [teamName],
           });
           newCount++;
         }
