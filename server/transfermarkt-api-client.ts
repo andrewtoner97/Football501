@@ -518,14 +518,14 @@ export async function initializePlayerDatabase(): Promise<void> {
       setTimeout(() => {
         console.log('[Player Database] Starting background refresh...');
         fetchAllPremierLeaguePlayers()
-          .then(players => {
+          .then(async (players) => {
             if (players.length > 0) {
               cachedPlayers = players;
               console.log(`[Player Database] Background refresh complete: ${players.length} players`);
               
               // Clear question filter cache so whitelists recompute with fresh data
               try {
-                const { clearQuestionFilterCache } = require('./football-data');
+                const { clearQuestionFilterCache } = await import('./football-data.js');
                 clearQuestionFilterCache();
               } catch (err) {
                 console.warn('[Player Database] Could not clear question filter cache:', err);
@@ -551,7 +551,7 @@ export async function initializePlayerDatabase(): Promise<void> {
     } else {
       // Clear question filter cache so whitelists compute with fresh data
       try {
-        const { clearQuestionFilterCache } = require('./football-data');
+        const { clearQuestionFilterCache } = await import('./football-data.js');
         clearQuestionFilterCache();
       } catch (err) {
         console.warn('[Player Database] Could not clear question filter cache:', err);
