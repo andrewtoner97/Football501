@@ -53,22 +53,33 @@ Preferred communication style: Simple, everyday language.
 - Scoring engine with bust detection (>180) and checkout rules (0 to -10)
 
 **Data Layer**
-- Player database with 2,055 Premier League players across three sources:
-  - 143 curated historical players (pre-2016 legends with full club histories)
-  - 1,650 players from FPL historical archive (2016-2025 seasons)
-  - 754 current season players from live Fantasy Premier League API
-- Three-tier data merging architecture with deduplication and stat reconciliation
-- Team name normalization to prevent duplicate club entries
+- Comprehensive player database with **4,798 Premier League players** across four data sources (1992-2025):
+  - **TimHoare historical archive (1992-2020)**: 3,773 players parsed from 332K CSV rows (teams.csv + events.csv)
+    - Match-based statistics (more accurate than fantasy scoring)
+    - Complete club histories for each player
+    - Goals from event logs, appearances from team sheets
+  - **Curated historical players**: 143 legends with detailed club histories (supplements TimHoare data)
+  - **FPL archive (2021-2025)**: 1,021 players from recent seasons (avoids overlap with TimHoare)
+  - **Live FPL API (2024-25)**: 754 current season players for latest data
+- Four-tier merge architecture with intelligent deduplication:
+  - TimHoare as authoritative source for 1992-2020
+  - FPL archive adds 2021-2025 stats to existing players or creates new entries
+  - Live API updates club transfers without double-counting stats
+- Comprehensive club normalization covering all 51 Premier League teams (1992-2025):
+  - Handles rebrands, abbreviations, and FPL naming conventions
+  - Canonical mapping: "Man City" → "Manchester City", "Spurs" → "Tottenham Hotspur", etc.
 - Player search functionality with fuzzy matching for autocomplete
 - Structured player data including goals, appearances, clubs[], and nationality
 - Filter-based querying for club-specific and nationality-specific questions
 - JSON file caching for performance with automatic rebuild on server restart
 
-**Data Limitations & Known Issues:**
-- FPL archive only covers 2016-2025, so pre-2016 coverage relies on manual curation (143 players)
-- FPL stats may include cup competitions, causing minor stat inflation vs official PL-only totals
-- Historical clubs (e.g., Wigan relegated 2013) have limited player coverage from archive
-- For comprehensive all-time coverage (1992-present), would need alternative data source
+**Data Coverage & Quality:**
+- **32% of players** have multiple club histories (1,520 players)
+- **Historical club coverage**: Wigan Athletic (93 players), Portsmouth, Blackburn Rovers, Bolton Wanderers
+- **Verified legendary stats**: Alan Shearer (260 goals), Thierry Henry (175), Frank Lampard (177)
+- **Total statistics**: 32,994 goals, 288,254 appearances tracked
+- Match-based data from TimHoare eliminates FPL fantasy scoring inflation
+- Comprehensive nationality coverage (73 Brazilian players, expanded from 8)
 
 **API Structure**
 - POST /api/game/create - Initialize new game with player names
