@@ -56157,418 +56157,6 @@
     "nationality": "Ireland"
   },
   {
-    "id": "hist-andy cole",
-    "name": "Andy Cole",
-    "clubStats": [
-      {
-        "club": "Newcastle United",
-        "goals": 27,
-        "appearances": 60
-      },
-      {
-        "club": "Manchester United",
-        "goals": 27,
-        "appearances": 59
-      },
-      {
-        "club": "Blackburn Rovers",
-        "goals": 27,
-        "appearances": 59
-      },
-      {
-        "club": "Fulham",
-        "goals": 27,
-        "appearances": 59
-      },
-      {
-        "club": "Manchester City",
-        "goals": 27,
-        "appearances": 59
-      },
-      {
-        "club": "Portsmouth",
-        "goals": 26,
-        "appearances": 59
-      },
-      {
-        "club": "Sunderland",
-        "goals": 26,
-        "appearances": 59
-      }
-    ],
-    "nationality": "England"
-  },
-  {
-    "id": "hist-heungmin son",
-    "name": "Heung-Min Son",
-    "clubStats": [
-      {
-        "club": "Tottenham Hotspur",
-        "goals": 144,
-        "appearances": 347
-      }
-    ],
-    "nationality": "South Korea"
-  },
-  {
-    "id": "hist-erling haaland",
-    "name": "Erling Haaland",
-    "clubStats": [
-      {
-        "club": "Manchester City",
-        "goals": 160,
-        "appearances": 167
-      }
-    ],
-    "nationality": "Norway"
-  },
-  {
-    "id": "hist-thomas partey",
-    "name": "Thomas Partey",
-    "clubStats": [
-      {
-        "club": "Arsenal",
-        "goals": 13,
-        "appearances": 144
-      },
-      {
-        "club": "Atletico Madrid",
-        "goals": 3,
-        "appearances": 54
-      }
-    ],
-    "nationality": "Ghana"
-  },
-  {
-    "id": "hist-jadon sancho",
-    "name": "Jadon Sancho",
-    "clubStats": [
-      {
-        "club": "Borussia Dortmund",
-        "goals": 8,
-        "appearances": 37
-      },
-      {
-        "club": "Manchester United",
-        "goals": 17,
-        "appearances": 77
-      },
-      {
-        "club": "Chelsea",
-        "goals": 3,
-        "appearances": 19
-      },
-      {
-        "club": "Aston Villa",
-        "goals": 0,
-        "appearances": 0
-      }
-    ],
-    "nationality": "England"
-  },
-  {
-    "id": "hist-thiago alcantara",
-    "name": "Thiago Alcantara",
-    "clubStats": [
-      {
-        "club": "Liverpool",
-        "goals": 7,
-        "appearances": 131
-      }
-    ],
-    "nationality": "Spain"
-  },
-  {
-    "id": "hist-ruben dias",
-    "name": "Ruben Dias",
-    "clubStats": [
-      {
-        "club": "Manchester City",
-        "goals": 5,
-        "appearances": 141
-      }
-    ],
-    "nationality": "Portugal"
-  },
-  {
-    "id": "hist-emi martinez",
-    "name": "Emi Martinez",
-    "clubStats": [
-      {
-        "club": "Arsenal",
-        "goals": 0,
-        "appearances": 146
-      },
-      {
-        "club": "Aston Villa",
-        "goals": 0,
-        "appearances": 146
-      }
-    ],
-    "nationality": "Argentina"
-  },
-  {
-    "id": "hist-martin odegaard",
-    "name": "Martin Odegaard",
-    "clubStats": [
-      {
-        "club": "Arsenal",
-        "goals": 19,
-        "appearances": 102
-      }
-    ],
-    "nationality": "Norway"
-  },
-  {
-    "id": "hist-antony",
-    "name": "Antony",
-    "clubStats": [
-      {
-        "club": "Manchester United",
-        "goals": 13,
-        "appearances": 63
-      }
-    ],
-    "nationality": "Brazil"
-  },
-  {
-    "id": "hist-kalvin phillips",
-    "name": "Kalvin Phillips",
-    "clubStats": [
-      {
-        "club": "Leeds United",
-        "goals": 1,
-        "appearances": 37
-      },
-      {
-        "club": "Manchester City",
-        "goals": 0,
-        "appearances": 22
-      },
-      {
-        "club": "West Ham United",
-        "goals": 0,
-        "appearances": 4
-      },
-      {
-        "club": "Ipswich Town",
-        "goals": 0,
-        "appearances": 14
-      }
-    ],
-    "nationality": "England"
-  },
-  {
-    "id": "hist-julian alvarez",
-    "name": "Julián Álvarez",
-    "clubStats": [
-      {
-        "club": "Manchester City",
-        "goals": 48,
-        "appearances": 118
-      }
-    ],
-    "nationality": "Argentina"
-  },
-  {
-    "id": "hist-joe gomez",
-    "name": "Joe Gomez",
-    "clubStats": [
-      {
-        "club": "Liverpool",
-        "goals": 1,
-        "appearances": 163
-      }
-    ],
-    "nationality": "England"
-  },
-  {
-    "id": "hist-ben white",
-    "name": "Ben White",
-    "clubStats": [
-      {
-        "club": "Arsenal",
-        "goals": 1,
-        "appearances": 93
-      },
-      {
-        "club": "Brighton and Hove Albion",
-        "goals": 1,
-        "appearances": 60
-      }
-    ],
-    "nationality": "England"
-  },
-  {
-    "id": "hist-lisandro martinez",
-    "name": "Lisandro Martínez",
-    "clubStats": [
-      {
-        "club": "Manchester United",
-        "goals": 7,
-        "appearances": 126
-      }
-    ],
-    "nationality": "Argentina"
-  },
-  {
-    "id": "hist-alexander isak",
-    "name": "Alexander Isak",
-    "clubStats": [
-      {
-        "club": "Newcastle United",
-        "goals": 81,
-        "appearances": 163
-      },
-      {
-        "club": "Liverpool",
-        "goals": 0,
-        "appearances": 0
-      }
-    ],
-    "nationality": "Sweden"
-  },
-  {
-    "id": "hist-ollie watkins",
-    "name": "Ollie Watkins",
-    "clubStats": [
-      {
-        "club": "Aston Villa",
-        "goals": 85,
-        "appearances": 206
-      },
-      {
-        "club": "Brentford",
-        "goals": 23,
-        "appearances": 73
-      }
-    ],
-    "nationality": "England"
-  },
-  {
-    "id": "hist-papiss cisse",
-    "name": "Papiss Cisse",
-    "clubStats": [
-      {
-        "club": "Newcastle United",
-        "goals": 41,
-        "appearances": 149
-      }
-    ],
-    "nationality": "Senegal"
-  },
-  {
-    "id": "hist-takehiro tomiyasu",
-    "name": "Takehiro Tomiyasu",
-    "clubStats": [
-      {
-        "club": "Arsenal",
-        "goals": 4,
-        "appearances": 140
-      }
-    ],
-    "nationality": "Japan"
-  },
-  {
-    "id": "hist-marquinhos",
-    "name": "Marquinhos",
-    "clubStats": [
-      {
-        "club": "Chelsea",
-        "goals": 8,
-        "appearances": 278
-      }
-    ],
-    "nationality": "Brazil"
-  },
-  {
-    "id": "hist-wesley fofana",
-    "name": "Wesley Fofana",
-    "clubStats": [
-      {
-        "club": "Chelsea",
-        "goals": 2,
-        "appearances": 71
-      },
-      {
-        "club": "Leicester City",
-        "goals": 1,
-        "appearances": 49
-      }
-    ],
-    "nationality": "France"
-  },
-  {
-    "id": "hist-bruno guimaraes",
-    "name": "Bruno Guimaraes",
-    "clubStats": [
-      {
-        "club": "Newcastle United",
-        "goals": 8,
-        "appearances": 108
-      }
-    ],
-    "nationality": "Brazil"
-  },
-  {
-    "id": "hist-fabio silva",
-    "name": "Fabio Silva",
-    "clubStats": [
-      {
-        "club": "Wolverhampton Wanderers",
-        "goals": 6,
-        "appearances": 48
-      }
-    ],
-    "nationality": "Portugal"
-  },
-  {
-    "id": "hist-conor gallagher",
-    "name": "Conor Gallagher",
-    "clubStats": [
-      {
-        "club": "Chelsea",
-        "goals": 13,
-        "appearances": 102
-      },
-      {
-        "club": "Crystal Palace",
-        "goals": 12,
-        "appearances": 81
-      }
-    ],
-    "nationality": "England"
-  },
-  {
-    "id": "hist-ibrahim konate",
-    "name": "Ibrahim Konate",
-    "clubStats": [
-      {
-        "club": "Liverpool",
-        "goals": 3,
-        "appearances": 71
-      }
-    ],
-    "nationality": "France"
-  },
-  {
-    "id": "hist-moises caicedo",
-    "name": "Moisés Caicedo",
-    "clubStats": [
-      {
-        "club": "Brighton and Hove Albion",
-        "goals": 4,
-        "appearances": 35
-      },
-      {
-        "club": "Chelsea",
-        "goals": 2,
-        "appearances": 27
-      }
-    ],
-    "nationality": "Ecuador"
-  },
-  {
     "id": "fpl-mohamed naser el sayed elneny",
     "name": "Mohamed Naser El Sayed Elneny",
     "clubStats": [
@@ -56576,6 +56164,18 @@
         "club": "Arsenal",
         "goals": 0,
         "appearances": 9
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
+    "id": "fpl-thomas partey",
+    "name": "Thomas Partey",
+    "clubStats": [
+      {
+        "club": "Arsenal",
+        "goals": 9,
+        "appearances": 90
       }
     ],
     "nationality": "Unknown"
@@ -56612,6 +56212,18 @@
         "club": "Arsenal",
         "goals": 6,
         "appearances": 21
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
+    "id": "fpl-ben white",
+    "name": "Ben White",
+    "clubStats": [
+      {
+        "club": "Arsenal",
+        "goals": 0,
+        "appearances": 32
       }
     ],
     "nationality": "Unknown"
@@ -56680,6 +56292,18 @@
     "nationality": "Unknown"
   },
   {
+    "id": "fpl-takehiro tomiyasu",
+    "name": "Takehiro Tomiyasu",
+    "clubStats": [
+      {
+        "club": "Arsenal",
+        "goals": 2,
+        "appearances": 39
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
     "id": "fpl-morgan sanson",
     "name": "Morgan Sanson",
     "clubStats": [
@@ -56687,6 +56311,18 @@
         "club": "Aston Villa",
         "goals": 0,
         "appearances": 4
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
+    "id": "fpl-ollie watkins",
+    "name": "Ollie Watkins",
+    "clubStats": [
+      {
+        "club": "Aston Villa",
+        "goals": 61,
+        "appearances": 132
       }
     ],
     "nationality": "Unknown"
@@ -57215,6 +56851,18 @@
     "nationality": "Unknown"
   },
   {
+    "id": "fpl-moises caicedo",
+    "name": "Moisés Caicedo",
+    "clubStats": [
+      {
+        "club": "Brighton and Hove Albion",
+        "goals": 1,
+        "appearances": 7
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
     "id": "fpl-marc cucurella",
     "name": "Marc Cucurella",
     "clubStats": [
@@ -57481,6 +57129,23 @@
     "nationality": "Unknown"
   },
   {
+    "id": "fpl-conor gallagher",
+    "name": "Conor Gallagher",
+    "clubStats": [
+      {
+        "club": "Crystal Palace",
+        "goals": 8,
+        "appearances": 32
+      },
+      {
+        "club": "Chelsea",
+        "goals": 8,
+        "appearances": 53
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
     "id": "fpl-jeanphilippe mateta",
     "name": "Jean-Philippe Mateta",
     "clubStats": [
@@ -57732,6 +57397,23 @@
     "nationality": "Unknown"
   },
   {
+    "id": "fpl-wesley fofana",
+    "name": "Wesley Fofana",
+    "clubStats": [
+      {
+        "club": "Leicester City",
+        "goals": 0,
+        "appearances": 7
+      },
+      {
+        "club": "Chelsea",
+        "goals": 1,
+        "appearances": 28
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
     "id": "fpl-patson daka",
     "name": "Patson Daka",
     "clubStats": [
@@ -57845,6 +57527,33 @@
         "club": "Leeds United",
         "goals": 3,
         "appearances": 33
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
+    "id": "fpl-kalvin phillips",
+    "name": "Kalvin Phillips",
+    "clubStats": [
+      {
+        "club": "Leeds United",
+        "goals": 0,
+        "appearances": 18
+      },
+      {
+        "club": "Manchester City",
+        "goals": 0,
+        "appearances": 3
+      },
+      {
+        "club": "West Ham United",
+        "goals": 0,
+        "appearances": 4
+      },
+      {
+        "club": "Ipswich Town",
+        "goals": 0,
+        "appearances": 14
       }
     ],
     "nationality": "Unknown"
@@ -58385,6 +58094,28 @@
     "nationality": "Unknown"
   },
   {
+    "id": "fpl-jadon sancho",
+    "name": "Jadon Sancho",
+    "clubStats": [
+      {
+        "club": "Manchester United",
+        "goals": 9,
+        "appearances": 41
+      },
+      {
+        "club": "Chelsea",
+        "goals": 3,
+        "appearances": 19
+      },
+      {
+        "club": "Aston Villa",
+        "goals": 0,
+        "appearances": 0
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
     "id": "fpl-jose diogo dalot teixeira",
     "name": "José Diogo Dalot Teixeira",
     "clubStats": [
@@ -58778,6 +58509,18 @@
         "club": "Southampton",
         "goals": 0,
         "appearances": 10
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
+    "id": "fpl-heungmin son",
+    "name": "Heung-Min Son",
+    "clubStats": [
+      {
+        "club": "Tottenham Hotspur",
+        "goals": 23,
+        "appearances": 33
       }
     ],
     "nationality": "Unknown"
@@ -59257,6 +59000,18 @@
         "club": "Wolverhampton Wanderers",
         "goals": 0,
         "appearances": 3
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
+    "id": "fpl-fabio silva",
+    "name": "Fabio Silva",
+    "clubStats": [
+      {
+        "club": "Wolverhampton Wanderers",
+        "goals": 0,
+        "appearances": 9
       }
     ],
     "nationality": "Unknown"
@@ -60747,6 +60502,30 @@
     "nationality": "Unknown"
   },
   {
+    "id": "fpl-erling haaland",
+    "name": "Erling Haaland",
+    "clubStats": [
+      {
+        "club": "Manchester City",
+        "goals": 85,
+        "appearances": 90
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
+    "id": "fpl-julian alvarez",
+    "name": "Julián Álvarez",
+    "clubStats": [
+      {
+        "club": "Manchester City",
+        "goals": 20,
+        "appearances": 45
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
     "id": "fpl-stefan ortega moreno",
     "name": "Stefan Ortega Moreno",
     "clubStats": [
@@ -60850,6 +60629,18 @@
         "club": "Manchester United",
         "goals": 0,
         "appearances": 17
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
+    "id": "fpl-lisandro martinez",
+    "name": "Lisandro Martínez",
+    "clubStats": [
+      {
+        "club": "Manchester United",
+        "goals": 3,
+        "appearances": 50
       }
     ],
     "nationality": "Unknown"
@@ -60963,6 +60754,23 @@
         "club": "Nottingham Forest",
         "goals": 2,
         "appearances": 30
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
+    "id": "fpl-alexander isak",
+    "name": "Alexander Isak",
+    "clubStats": [
+      {
+        "club": "Newcastle United",
+        "goals": 54,
+        "appearances": 73
+      },
+      {
+        "club": "Liverpool",
+        "goals": 0,
+        "appearances": 0
       }
     ],
     "nationality": "Unknown"
@@ -62530,6 +62338,18 @@
         "club": "Fulham",
         "goals": 0,
         "appearances": 1
+      }
+    ],
+    "nationality": "Unknown"
+  },
+  {
+    "id": "fpl-joe gomez",
+    "name": "Joe Gomez",
+    "clubStats": [
+      {
+        "club": "Liverpool",
+        "goals": 0,
+        "appearances": 25
       }
     ],
     "nationality": "Unknown"
