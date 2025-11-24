@@ -17,6 +17,7 @@ export interface TransfermarktPlayer {
 // Historical players with comprehensive club data
 // This data is used as the base layer, then enriched with live FPL stats
 import { fallbackPlayers } from './football-data-historical';
+import { fetchAllHistoricalPlayers, FPLHistoricalPlayer } from './fpl-historical-fetcher';
 
 interface APIPlayerSearchResult {
   id: string;
@@ -53,59 +54,41 @@ interface APIClubPlayer {
 let cachedPlayers: TransfermarktPlayer[] = [];
 let isInitialized = false;
 
-// Rate limiting to avoid overwhelming the API
-const delay = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
-
-export async function searchCompetition(name: string): Promise<any> {
-  try {
-    const response = await axios.get(`${API_BASE}/competitions/search/${encodeURIComponent(name)}`);
-    return response.data;
-  } catch (error) {
-    console.error('[Transfermarkt API] Competition search failed:', error);
-    return null;
-  }
-}
-
-export async function getCompetitionClubs(competitionId: string): Promise<APIClub[]> {
-  try {
-    const response = await axios.get(`${API_BASE}/competitions/${competitionId}/clubs`);
-    return response.data.clubs || [];
-  } catch (error) {
-    console.error(`[Transfermarkt API] Failed to get clubs for competition ${competitionId}:`, error);
-    return [];
-  }
-}
-
-export async function getClubPlayers(clubId: string): Promise<APIClubPlayer[]> {
-  try {
-    const response = await axios.get(`${API_BASE}/clubs/${clubId}/players`);
-    return response.data.players || [];
-  } catch (error) {
-    console.error(`[Transfermarkt API] Failed to get players for club ${clubId}:`, error);
-    return [];
-  }
-}
-
-export async function getPlayerStats(playerId: string): Promise<APIPlayerStats | null> {
-  try {
-    const response = await axios.get(`${API_BASE}/players/${playerId}/stats`);
-    return response.data;
-  } catch (error) {
-    console.error(`[Transfermarkt API] Failed to get stats for player ${playerId}:`, error);
-    return null;
-  }
-}
-
 // Normalize name for deduplication
 function normalizeName(name: string): string {
   return name.toLowerCase().trim().replace(/[^\w\s]/g, '');
 }
 
+// Normalize team names to canonical forms
+function normalizeTeamName(teamName: string): string {
+  const canonicalNames: Record<string, string> = {
+    'Man City': 'Manchester City',
+    'Man Utd': 'Manchester United',
+    'Spurs': 'Tottenham Hotspur',
+    'Brighton': 'Brighton and Hove Albion',
+    'Wolves': 'Wolverhampton Wanderers',
+    'West Ham': 'West Ham United',
+    'Newcastle': 'Newcastle United',
+    'Nott\'m Forest': 'Nottingham Forest',
+    'Sheffield Utd': 'Sheffield United',
+    'Norwich': 'Norwich City',
+    'Leicester': 'Leicester City',
+    'QPR': 'Queens Park Rangers',
+    'Bournemouth': 'Bournemouth',
+    'Brentford': 'Brentford',
+    'Fulham': 'Fulham',
+    'Luton': 'Luton Town',
+    'Ipswich': 'Ipswich Town'
+  };
+  
+  return canonicalNames[teamName] || teamName;
+}
+
 export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlayer[]> {
   console.log('[Player Database] Starting comprehensive Premier League player fetch...');
   
-  // Step 1: Load historical players with club data
-  console.log(`[Player Database] Loading ${fallbackPlayers.length} historical players...`);
+  // Step 1: Load curated historical players (pre-2016)
+  console.log(`[Player Database] Loading ${fallbackPlayers.length} curated historical players...`);
   const playerMap = new Map<string, TransfermarktPlayer>();
   
   fallbackPlayers.forEach(p => {
@@ -120,7 +103,64 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
     });
   });
   
-  console.log(`[Player Database] Loaded ${playerMap.size} historical players with club data`);
+  console.log(`[Player Database] Loaded ${playerMap.size} curated historical players`);
+  
+  // Step 1.5: Load FPL historical archive (2016-2025)
+  try {
+    console.log('[Player Database] Fetching FPL historical archive (2016-2025)...');
+    const fplHistoricalPlayers = await fetchAllHistoricalPlayers();
+    console.log(`[Player Database] Found ${fplHistoricalPlayers.length} players from FPL archive`);
+    
+    let mergedCount = 0;
+    let newCount = 0;
+    
+    fplHistoricalPlayers.forEach(p => {
+      const normalizedKey = normalizeName(p.name);
+      
+      if (playerMap.has(normalizedKey)) {
+        // Merge with existing historical data - preserve stats and club history
+        const existing = playerMap.get(normalizedKey)!;
+        
+        // Keep higher stats (historical might have more complete career data)
+        if (p.goals > existing.goals) {
+          existing.goals = p.goals;
+        }
+        if (p.appearances > existing.appearances) {
+          existing.appearances = p.appearances;
+        }
+        
+        // Merge clubs (add any new clubs from FPL data, normalized)
+        p.clubs.forEach(club => {
+          const normalizedClub = normalizeTeamName(club);
+          if (normalizedClub && !existing.clubs.some(c => normalizeTeamName(c) === normalizedClub)) {
+            if (!existing.clubs.includes(normalizedClub)) {
+              existing.clubs.push(normalizedClub);
+            }
+          }
+        });
+        
+        mergedCount++;
+      } else {
+        // New player from FPL archive
+        playerMap.set(normalizedKey, {
+          id: `fpl-${normalizedKey}`,
+          name: p.name,
+          goals: p.goals,
+          appearances: p.appearances,
+          nationality: p.nationality,
+          clubs: p.clubs,
+        });
+        newCount++;
+      }
+    });
+    
+    console.log(`[Player Database] Merged ${mergedCount} FPL players with historical data`);
+    console.log(`[Player Database] Added ${newCount} new players from FPL archive`);
+  } catch (error) {
+    console.log(`[Player Database] FPL archive fetch failed (continuing with curated data):`, (error as any).message || error);
+  }
+  
+  console.log(`[Player Database] Total after FPL archive merge: ${playerMap.size} players`);
   
   // Step 2: Fetch current season data from FPL API
   try {
@@ -148,23 +188,35 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
       fplPlayers.forEach((player: any) => {
         const fullName = `${player.first_name} ${player.second_name}`;
         const normalizedKey = normalizeName(fullName);
-        const teamName = teamMap.get(player.team) || 'Unknown';
+        const rawTeamName = teamMap.get(player.team) || 'Unknown';
+        const teamName = normalizeTeamName(rawTeamName);
         
         const currentSeasonGoals = player.goals_scored || 0;
         const currentSeasonApps = player.starts || player.minutes > 0 ? Math.ceil(player.minutes / 90) : 0;
         
         if (playerMap.has(normalizedKey)) {
-          // Player exists historically - update with current season stats
+          // Player exists in historical or FPL archive data
+          // Only update stats if this current season data would increase totals
           const existing = playerMap.get(normalizedKey)!;
-          existing.goals += currentSeasonGoals;
-          existing.appearances += currentSeasonApps;
-          // Preserve historical clubs and add current team if not already present
-          if (!existing.clubs.includes(teamName) && teamName !== 'Unknown') {
+          
+          // Check if this player's stats are already included from FPL archive
+          // If so, don't add again (prevent double-counting)
+          // We assume if player has club data from archive, stats are already counted
+          const hasArchiveData = existing.clubs.length > 0;
+          
+          if (!hasArchiveData) {
+            // No archive data, safe to add current season
+            existing.goals += currentSeasonGoals;
+            existing.appearances += currentSeasonApps;
+          }
+          
+          // Always update club list (normalized)
+          if (!existing.clubs.some(c => normalizeTeamName(c) === teamName) && teamName !== 'Unknown') {
             existing.clubs.push(teamName);
           }
           updatedCount++;
         } else {
-          // New player not in historical data
+          // New player not in historical data or archive
           playerMap.set(normalizedKey, {
             id: player.id.toString(),
             name: fullName,

@@ -53,14 +53,22 @@ Preferred communication style: Simple, everyday language.
 - Scoring engine with bust detection (>180) and checkout rules (0 to -10)
 
 **Data Layer**
-- Comprehensive player database with 869 Premier League players (143 historical + 726 current)
-- Dual-source architecture: historical dataset (football-data-historical.ts) + live Fantasy Premier League API
-- Historical players include complete club history (e.g., Emile Heskey: Leicester, Liverpool, Birmingham, Wigan, Aston Villa)
-- Live FPL data merged with historical records, preserving full club associations
+- Player database with 2,055 Premier League players across three sources:
+  - 143 curated historical players (pre-2016 legends with full club histories)
+  - 1,650 players from FPL historical archive (2016-2025 seasons)
+  - 754 current season players from live Fantasy Premier League API
+- Three-tier data merging architecture with deduplication and stat reconciliation
+- Team name normalization to prevent duplicate club entries
 - Player search functionality with fuzzy matching for autocomplete
 - Structured player data including goals, appearances, clubs[], and nationality
 - Filter-based querying for club-specific and nationality-specific questions
 - JSON file caching for performance with automatic rebuild on server restart
+
+**Data Limitations & Known Issues:**
+- FPL archive only covers 2016-2025, so pre-2016 coverage relies on manual curation (143 players)
+- FPL stats may include cup competitions, causing minor stat inflation vs official PL-only totals
+- Historical clubs (e.g., Wigan relegated 2013) have limited player coverage from archive
+- For comprehensive all-time coverage (1992-present), would need alternative data source
 
 **API Structure**
 - POST /api/game/create - Initialize new game with player names
