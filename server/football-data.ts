@@ -59,6 +59,21 @@ export const premierLeaguePlayers: FootballPlayer[] = [
   { name: "Emile Heskey", goals: 110, appearances: 516, clubs: ["Leicester City", "Liverpool", "Birmingham City", "Wigan Athletic", "Aston Villa"], nationality: "England" },
   { name: "Peter Crouch", goals: 108, appearances: 468, clubs: ["Aston Villa", "Southampton", "Liverpool", "Portsmouth", "Tottenham Hotspur", "Stoke City"], nationality: "England" },
   { name: "Darren Bent", goals: 106, appearances: 276, clubs: ["Ipswich Town", "Charlton Athletic", "Tottenham Hotspur", "Sunderland", "Aston Villa", "Fulham"], nationality: "England" },
+  { name: "Leroy Sane", goals: 39, appearances: 135, clubs: ["Manchester City", "Chelsea"], nationality: "Germany" },
+  { name: "Bukayo Saka", goals: 47, appearances: 184, clubs: ["Arsenal"], nationality: "England" },
+  { name: "Martin Odegaard", goals: 19, appearances: 102, clubs: ["Arsenal"], nationality: "Norway" },
+  { name: "Antony", goals: 13, appearances: 63, clubs: ["Manchester United"], nationality: "Brazil" },
+  { name: "Gabriel Jesus", goals: 60, appearances: 180, clubs: ["Arsenal", "Manchester City"], nationality: "Brazil" },
+  { name: "Vinícius Júnior", goals: 34, appearances: 117, clubs: ["Manchester City"], nationality: "Brazil" },
+  { name: "Willian", goals: 48, appearances: 322, clubs: ["Chelsea", "Arsenal"], nationality: "Brazil" },
+  { name: "Leandro Trossard", goals: 36, appearances: 115, clubs: ["Brighton and Hove Albion", "Arsenal"], nationality: "Belgium" },
+  { name: "Michy Batshuayi", goals: 21, appearances: 73, clubs: ["Chelsea"], nationality: "Belgium" },
+  { name: "Marouane Fellaini", goals: 11, appearances: 108, clubs: ["Everton", "Manchester United"], nationality: "Belgium" },
+  { name: "Adnan Januzaj", goals: 6, appearances: 58, clubs: ["Manchester United"], nationality: "Belgium" },
+  { name: "Son Heung-min", goals: 121, appearances: 329, clubs: ["Tottenham Hotspur"], nationality: "South Korea" },
+  { name: "Maddison", goals: 27, appearances: 134, clubs: ["Leicester City", "Tottenham Hotspur"], nationality: "England" },
+  { name: "Romain Saïss", goals: 1, appearances: 59, clubs: ["Angers", "Besiktas", "West Bromwich Albion"], nationality: "Morocco" },
+  { name: "Moussa Sissoko", goals: 11, appearances: 240, clubs: ["Newcastle United", "Tottenham Hotspur"], nationality: "France" },
 ];
 
 export function searchPlayers(query: string): FootballPlayer[] {

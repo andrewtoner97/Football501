@@ -163,11 +163,7 @@ export function AnswerInput({ gameId, question, currentPlayer }: AnswerInputProp
                 <div>
                   <p className="font-semibold">{selectedPlayer.name}</p>
                   <p className="text-sm text-muted-foreground">
-                    {question.category === "goals" && selectedPlayer.goals !== undefined
-                      ? `${selectedPlayer.goals} Premier League goals`
-                      : question.category === "appearances" && selectedPlayer.appearances !== undefined
-                      ? `${selectedPlayer.appearances} Premier League appearances`
-                      : "Statistics available"}
+                    Selected - submit to check answer
                   </p>
                 </div>
               </div>

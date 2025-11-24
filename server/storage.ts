@@ -133,7 +133,9 @@ export class MemStorage implements IStorage {
         p.isActive = i === game.currentPlayerIndex;
       });
 
-      await this.generateQuestion(game);
+      if (!game.currentQuestion) {
+        await this.generateQuestion(game);
+      }
       
       this.games.set(gameId, game);
       
