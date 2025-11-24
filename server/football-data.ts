@@ -327,3 +327,72 @@ export const nationalities = [
   "Japan", "Greece", "Tunisia", "Guinea", "Morocco", "Sweden", "Serbia",
   "Chile", "Ecuador", "Peru", "Australia", "Paraguay", "Denmark", "Czech Republic"
 ];
+
+// Aggregate stats calculation for clubs and nationalities
+interface AggregateStats {
+  name: string;
+  totalGoals: number;
+  totalAppearances: number;
+  playerCount: number;
+}
+
+function calculateClubAggregates(): AggregateStats[] {
+  return clubs.map(club => {
+    const players = filterPlayersByClub(club);
+    const totalGoals = players.reduce((sum, p) => sum + getTotalGoals(p), 0);
+    const totalApps = players.reduce((sum, p) => sum + getTotalAppearances(p), 0);
+    return {
+      name: club,
+      totalGoals,
+      totalAppearances: totalApps,
+      playerCount: players.length
+    };
+  });
+}
+
+function calculateNationalityAggregates(): AggregateStats[] {
+  return nationalities.map(nat => {
+    const players = filterPlayersByNationality(nat);
+    const totalGoals = players.reduce((sum, p) => sum + getTotalGoals(p), 0);
+    const totalApps = players.reduce((sum, p) => sum + getTotalAppearances(p), 0);
+    return {
+      name: nat,
+      totalGoals,
+      totalAppearances: totalApps,
+      playerCount: players.length
+    };
+  });
+}
+
+// Generate whitelists for valid question filters
+// Only clubs/nationalities with sufficient total stats should be used in questions
+const CLUB_GOALS_THRESHOLD = 300;
+const CLUB_APPEARANCES_THRESHOLD = 2000;
+const NATIONALITY_GOALS_THRESHOLD = 300;
+const NATIONALITY_APPEARANCES_THRESHOLD = 1000;
+
+// Calculate and cache whitelists on module load
+const clubAggregates = calculateClubAggregates();
+const nationalityAggregates = calculateNationalityAggregates();
+
+export const validClubsForGoals = clubAggregates
+  .filter(c => c.totalGoals >= CLUB_GOALS_THRESHOLD)
+  .map(c => c.name);
+
+export const validClubsForAppearances = clubAggregates
+  .filter(c => c.totalAppearances >= CLUB_APPEARANCES_THRESHOLD)
+  .map(c => c.name);
+
+export const validNationalitiesForGoals = nationalityAggregates
+  .filter(n => n.totalGoals >= NATIONALITY_GOALS_THRESHOLD)
+  .map(n => n.name);
+
+export const validNationalitiesForAppearances = nationalityAggregates
+  .filter(n => n.totalAppearances >= NATIONALITY_APPEARANCES_THRESHOLD)
+  .map(n => n.name);
+
+// Log whitelists on startup for debugging
+console.log(`[Question Filtering] Valid clubs for goals: ${validClubsForGoals.length}/${clubs.length}`);
+console.log(`[Question Filtering] Valid clubs for appearances: ${validClubsForAppearances.length}/${clubs.length}`);
+console.log(`[Question Filtering] Valid nationalities for goals: ${validNationalitiesForGoals.length}/${nationalities.length}`);
+console.log(`[Question Filtering] Valid nationalities for appearances: ${validNationalitiesForAppearances.length}/${nationalities.length}`);
