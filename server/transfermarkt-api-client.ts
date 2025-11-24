@@ -200,6 +200,8 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
   }
   
   // Step 2: Load curated historical players (supplement with legends/detailed club data)
+  // IMPORTANT: Curated players have flat totals, not per-club breakdowns
+  // NEVER overwrite TimHoare club-specific data with synthetic evenly-split data
   console.log(`[Player Database] Loading ${fallbackPlayers.length} curated historical players...`);
   let curatedMergedCount = 0;
   let curatedNewCount = 0;
@@ -208,31 +210,22 @@ export async function fetchAllPremierLeaguePlayers(): Promise<TransfermarktPlaye
     const normalizedKey = normalizeName(p.name);
     
     if (playerMap.has(normalizedKey)) {
-      // Merge with TimHoare data
+      // Player already exists in TimHoare data (which has accurate club-specific stats)
+      // Only update the name if curated has accents (preserve player identity)
+      // DO NOT overwrite clubStats - TimHoare data is authoritative for club breakdowns
       const existing = playerMap.get(normalizedKey)!;
-      
-      // Convert curated flat stats to clubStats
-      const incomingClubStats = createClubStatsFromFlat(p.goals, p.appearances, p.clubs);
-      
-      // For curated data, choose higher total stats (don't add)
-      const existingTotalGoals = getTotalGoals(existing);
-      const existingTotalApps = getTotalAppearances(existing);
-      const incomingTotalGoals = p.goals;
-      const incomingTotalApps = p.appearances;
-      
-      // Use whichever has better stats (curated or TimHoare)
-      const useIncoming = incomingTotalGoals > existingTotalGoals || incomingTotalApps > existingTotalApps;
       
       const merged: TransfermarktPlayer = {
         ...existing,
         name: hasAccents(p.name) ? p.name : existing.name,
-        clubStats: useIncoming ? incomingClubStats : existing.clubStats,
+        // Keep existing clubStats from TimHoare - it's more accurate than flat totals
       };
       
       playerMap.set(normalizedKey, merged);
       curatedMergedCount++;
     } else {
       // New player from curated data (pre-1992 or missing from TimHoare)
+      // For these players only, split stats evenly across clubs as a best guess
       const clubStats = createClubStatsFromFlat(p.goals, p.appearances, p.clubs);
       
       playerMap.set(normalizedKey, {

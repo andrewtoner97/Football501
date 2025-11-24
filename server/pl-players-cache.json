@@ -437,13 +437,13 @@
     "clubStats": [
       {
         "club": "Nottingham Forest",
-        "goals": 17,
-        "appearances": 183
+        "goals": 6,
+        "appearances": 40
       },
       {
         "club": "Manchester United",
-        "goals": 16,
-        "appearances": 183
+        "goals": 33,
+        "appearances": 309
       }
     ],
     "nationality": "Ireland"
@@ -466,28 +466,28 @@
     "clubStats": [
       {
         "club": "Nottingham Forest",
-        "goals": 30,
-        "appearances": 84
+        "goals": 1,
+        "appearances": 3
       },
       {
         "club": "Tottenham Hotspur",
-        "goals": 29,
-        "appearances": 84
+        "goals": 82,
+        "appearances": 230
       },
       {
         "club": "Manchester United",
-        "goals": 29,
-        "appearances": 84
+        "goals": 30,
+        "appearances": 73
       },
       {
         "club": "Portsmouth",
-        "goals": 29,
-        "appearances": 83
+        "goals": 8,
+        "appearances": 25
       },
       {
         "club": "West Ham United",
-        "goals": 29,
-        "appearances": 83
+        "goals": 7,
+        "appearances": 19
       }
     ],
     "nationality": "England"
@@ -1451,13 +1451,13 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 57,
-        "appearances": 107
+        "goals": 88,
+        "appearances": 182
       },
       {
         "club": "West Ham United",
-        "goals": 56,
-        "appearances": 106
+        "goals": 9,
+        "appearances": 20
       }
     ],
     "nationality": "England"
@@ -1732,28 +1732,28 @@
     "clubStats": [
       {
         "club": "Aston Villa",
-        "goals": 25,
-        "appearances": 75
+        "goals": 55,
+        "appearances": 160
       },
       {
         "club": "Manchester United",
-        "goals": 25,
-        "appearances": 75
+        "goals": 48,
+        "appearances": 80
       },
       {
         "club": "Blackburn Rovers",
-        "goals": 25,
-        "appearances": 75
+        "goals": 11,
+        "appearances": 42
       },
       {
         "club": "Birmingham City",
-        "goals": 24,
-        "appearances": 75
+        "goals": 2,
+        "appearances": 4
       },
       {
         "club": "Sunderland",
-        "goals": 24,
-        "appearances": 75
+        "goals": 1,
+        "appearances": 21
       }
     ],
     "nationality": "Trinidad And Tobago"
@@ -2424,23 +2424,23 @@
     "clubStats": [
       {
         "club": "Liverpool",
-        "goals": 41,
-        "appearances": 95
+        "goals": 115,
+        "appearances": 225
       },
       {
         "club": "Leeds United",
-        "goals": 41,
-        "appearances": 95
+        "goals": 13,
+        "appearances": 24
       },
       {
         "club": "Manchester City",
-        "goals": 41,
-        "appearances": 95
+        "goals": 19,
+        "appearances": 63
       },
       {
         "club": "Blackburn Rovers",
-        "goals": 40,
-        "appearances": 94
+        "goals": 0,
+        "appearances": 1
       }
     ],
     "nationality": "England"
@@ -2594,14 +2594,14 @@
     "name": "Eric Cantona",
     "clubStats": [
       {
-        "club": "Leeds United",
-        "goals": 32,
-        "appearances": 78
+        "club": "Manchester United",
+        "goals": 50,
+        "appearances": 142
       },
       {
-        "club": "Manchester United",
-        "goals": 32,
-        "appearances": 78
+        "club": "Leeds United",
+        "goals": 6,
+        "appearances": 12
       }
     ],
     "nationality": "France"
@@ -2977,13 +2977,13 @@
     "clubStats": [
       {
         "club": "Blackburn Rovers",
-        "goals": 130,
-        "appearances": 221
+        "goals": 93,
+        "appearances": 132
       },
       {
         "club": "Newcastle United",
-        "goals": 130,
-        "appearances": 220
+        "goals": 111,
+        "appearances": 295
       }
     ],
     "nationality": "England"
@@ -4482,33 +4482,33 @@
     "clubStats": [
       {
         "club": "Queens Park Rangers",
-        "goals": 25,
-        "appearances": 59
+        "goals": 60,
+        "appearances": 109
       },
       {
         "club": "Newcastle United",
-        "goals": 25,
-        "appearances": 59
+        "goals": 41,
+        "appearances": 67
       },
       {
         "club": "Tottenham Hotspur",
-        "goals": 25,
-        "appearances": 59
+        "goals": 34,
+        "appearances": 97
       },
       {
         "club": "West Ham United",
-        "goals": 25,
-        "appearances": 58
+        "goals": 2,
+        "appearances": 12
       },
       {
         "club": "Leicester City",
-        "goals": 25,
-        "appearances": 58
+        "goals": 12,
+        "appearances": 20
       },
       {
         "club": "Bolton Wanderers",
-        "goals": 24,
-        "appearances": 58
+        "goals": 1,
+        "appearances": 1
       }
     ],
     "nationality": "England"
@@ -4782,19 +4782,19 @@
     "name": "Dion Dublin",
     "clubStats": [
       {
-        "club": "Manchester United",
-        "goals": 37,
-        "appearances": 104
-      },
-      {
         "club": "Coventry City",
-        "goals": 37,
-        "appearances": 104
+        "goals": 55,
+        "appearances": 144
       },
       {
         "club": "Aston Villa",
-        "goals": 37,
-        "appearances": 104
+        "goals": 44,
+        "appearances": 120
+      },
+      {
+        "club": "Manchester United",
+        "goals": 2,
+        "appearances": 4
       }
     ],
     "nationality": "England"
@@ -6087,8 +6087,8 @@
     "clubStats": [
       {
         "club": "Manchester United",
-        "goals": 109,
-        "appearances": 632
+        "goals": 107,
+        "appearances": 522
       }
     ],
     "nationality": "Wales"
@@ -7189,8 +7189,8 @@
     "clubStats": [
       {
         "club": "Manchester United",
-        "goals": 107,
-        "appearances": 499
+        "goals": 106,
+        "appearances": 404
       }
     ],
     "nationality": "England"
@@ -8912,18 +8912,13 @@
     "clubStats": [
       {
         "club": "Bournemouth",
-        "goals": 27,
-        "appearances": 87
+        "goals": 36,
+        "appearances": 109
       },
       {
         "club": "Newcastle United",
-        "goals": 61,
-        "appearances": 138
-      },
-      {
-        "club": "Coventry City",
-        "goals": 26,
-        "appearances": 87
+        "goals": 35,
+        "appearances": 51
       },
       {
         "club": "West Ham United",
@@ -9245,13 +9240,8 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 24,
-        "appearances": 161
-      },
-      {
-        "club": "Arsenal",
-        "goals": 24,
-        "appearances": 161
+        "goals": 32,
+        "appearances": 168
       }
     ],
     "nationality": "Brazil"
@@ -9289,8 +9279,8 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 85,
-        "appearances": 245
+        "goals": 68,
+        "appearances": 222
       }
     ],
     "nationality": "Belgium"
@@ -9314,7 +9304,7 @@
       {
         "club": "Chelsea",
         "goals": 41,
-        "appearances": 492
+        "appearances": 473
       }
     ],
     "nationality": "England"
@@ -9337,8 +9327,8 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 59,
-        "appearances": 135
+        "goals": 51,
+        "appearances": 86
       }
     ],
     "nationality": "Spain"
@@ -9360,14 +9350,14 @@
     "name": "Cesc Fàbregas",
     "clubStats": [
       {
-        "club": "Arsenal",
-        "goals": 20,
-        "appearances": 228
+        "club": "Chelsea",
+        "goals": 13,
+        "appearances": 105
       },
       {
-        "club": "Chelsea",
-        "goals": 19,
-        "appearances": 227
+        "club": "Arsenal",
+        "goals": 32,
+        "appearances": 190
       }
     ],
     "nationality": "Spain"
@@ -9390,13 +9380,13 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 6,
-        "appearances": 152
+        "goals": 4,
+        "appearances": 108
       },
       {
         "club": "Manchester United",
-        "goals": 5,
-        "appearances": 167
+        "goals": 2,
+        "appearances": 96
       }
     ],
     "nationality": "Serbia"
@@ -9424,13 +9414,13 @@
     "clubStats": [
       {
         "club": "Swansea City",
-        "goals": 2,
-        "appearances": 128
+        "goals": 4,
+        "appearances": 181
       },
       {
         "club": "Everton",
         "goals": 2,
-        "appearances": 127
+        "appearances": 55
       }
     ],
     "nationality": "Wales"
@@ -9645,24 +9635,24 @@
     "name": "Gareth Barry",
     "clubStats": [
       {
-        "club": "Aston Villa",
-        "goals": 14,
-        "appearances": 164
-      },
-      {
-        "club": "Manchester City",
-        "goals": 13,
-        "appearances": 163
-      },
-      {
         "club": "Everton",
-        "goals": 13,
-        "appearances": 163
+        "goals": 5,
+        "appearances": 120
       },
       {
         "club": "West Bromwich Albion",
-        "goals": 13,
-        "appearances": 163
+        "goals": 1,
+        "appearances": 22
+      },
+      {
+        "club": "Aston Villa",
+        "goals": 23,
+        "appearances": 353
+      },
+      {
+        "club": "Manchester City",
+        "goals": 6,
+        "appearances": 123
       }
     ],
     "nationality": "England"
@@ -9689,24 +9679,24 @@
     "name": "Romelu Lukaku",
     "clubStats": [
       {
-        "club": "Chelsea",
-        "goals": 39,
-        "appearances": 88
-      },
-      {
-        "club": "West Bromwich Albion",
-        "goals": 30,
-        "appearances": 70
-      },
-      {
         "club": "Everton",
-        "goals": 30,
-        "appearances": 69
+        "goals": 64,
+        "appearances": 133
       },
       {
         "club": "Manchester United",
-        "goals": 30,
-        "appearances": 69
+        "goals": 28,
+        "appearances": 55
+      },
+      {
+        "club": "Chelsea",
+        "goals": 8,
+        "appearances": 19
+      },
+      {
+        "club": "West Bromwich Albion",
+        "goals": 15,
+        "appearances": 20
       }
     ],
     "nationality": "Belgium"
@@ -10049,8 +10039,8 @@
     "clubStats": [
       {
         "club": "Leicester City",
-        "goals": 169,
-        "appearances": 421
+        "goals": 112,
+        "appearances": 268
       }
     ],
     "nationality": "England"
@@ -10350,29 +10340,29 @@
     "name": "Jermain Defoe",
     "clubStats": [
       {
-        "club": "West Ham United",
-        "goals": 33,
-        "appearances": 100
-      },
-      {
-        "club": "Tottenham Hotspur",
-        "goals": 33,
-        "appearances": 99
-      },
-      {
-        "club": "Portsmouth",
-        "goals": 32,
-        "appearances": 99
-      },
-      {
         "club": "Sunderland",
-        "goals": 32,
-        "appearances": 99
+        "goals": 28,
+        "appearances": 82
       },
       {
         "club": "Bournemouth",
-        "goals": 32,
-        "appearances": 99
+        "goals": 4,
+        "appearances": 11
+      },
+      {
+        "club": "West Ham United",
+        "goals": 18,
+        "appearances": 43
+      },
+      {
+        "club": "Tottenham Hotspur",
+        "goals": 87,
+        "appearances": 182
+      },
+      {
+        "club": "Portsmouth",
+        "goals": 11,
+        "appearances": 29
       }
     ],
     "nationality": "England"
@@ -10453,14 +10443,14 @@
     "name": "Wayne Rooney",
     "clubStats": [
       {
-        "club": "Everton",
-        "goals": 104,
-        "appearances": 246
+        "club": "Manchester United",
+        "goals": 163,
+        "appearances": 354
       },
       {
-        "club": "Manchester United",
-        "goals": 104,
-        "appearances": 245
+        "club": "Everton",
+        "goals": 22,
+        "appearances": 67
       }
     ],
     "nationality": "England"
@@ -10572,14 +10562,14 @@
     "name": "Luke Shaw",
     "clubStats": [
       {
-        "club": "Southampton",
-        "goals": 1,
-        "appearances": 119
-      },
-      {
         "club": "Manchester United",
         "goals": 2,
-        "appearances": 179
+        "appearances": 147
+      },
+      {
+        "club": "Southampton",
+        "goals": 0,
+        "appearances": 57
       }
     ],
     "nationality": "England"
@@ -10618,14 +10608,19 @@
     "name": "Kyle Walker",
     "clubStats": [
       {
-        "club": "Manchester City",
-        "goals": 3,
-        "appearances": 334
+        "club": "Tottenham Hotspur",
+        "goals": 4,
+        "appearances": 180
       },
       {
-        "club": "Sheffield United",
-        "goals": 3,
-        "appearances": 251
+        "club": "Manchester City",
+        "goals": 2,
+        "appearances": 173
+      },
+      {
+        "club": "Aston Villa",
+        "goals": 1,
+        "appearances": 15
       },
       {
         "club": "Burnley",
@@ -10733,8 +10728,13 @@
     "clubStats": [
       {
         "club": "Tottenham Hotspur",
-        "goals": 260,
-        "appearances": 394
+        "goals": 170,
+        "appearances": 266
+      },
+      {
+        "club": "Norwich City",
+        "goals": 0,
+        "appearances": 1
       }
     ],
     "nationality": "England"
@@ -11073,8 +11073,13 @@
     "clubStats": [
       {
         "club": "Crystal Palace",
-        "goals": 91,
-        "appearances": 427
+        "goals": 57,
+        "appearances": 242
+      },
+      {
+        "club": "Cardiff City",
+        "goals": 0,
+        "appearances": 5
       }
     ],
     "nationality": "Cote D'Ivoire"
@@ -11207,18 +11212,8 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 22,
-        "appearances": 122
-      },
-      {
-        "club": "Juventus",
-        "goals": 21,
-        "appearances": 122
-      },
-      {
-        "club": "Cardiff City",
-        "goals": 21,
-        "appearances": 121
+        "goals": 40,
+        "appearances": 181
       },
       {
         "club": "Burnley",
@@ -11234,13 +11229,13 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 5,
-        "appearances": 111
+        "goals": 9,
+        "appearances": 68
       },
       {
         "club": "Liverpool",
-        "goals": 7,
-        "appearances": 123
+        "goals": 10,
+        "appearances": 43
       }
     ],
     "nationality": "England"
@@ -11251,13 +11246,13 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 37,
-        "appearances": 126
+        "goals": 71,
+        "appearances": 119
       },
       {
         "club": "Chelsea",
-        "goals": 36,
-        "appearances": 125
+        "goals": 13,
+        "appearances": 25
       }
     ],
     "nationality": "France"
@@ -11291,14 +11286,14 @@
     "name": "Petr Cech",
     "clubStats": [
       {
-        "club": "Chelsea",
-        "goals": 0,
-        "appearances": 222
-      },
-      {
         "club": "Arsenal",
         "goals": 0,
-        "appearances": 221
+        "appearances": 110
+      },
+      {
+        "club": "Chelsea",
+        "goals": 0,
+        "appearances": 332
       }
     ],
     "nationality": "Czech Republic"
@@ -11338,13 +11333,8 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 15,
-        "appearances": 190
-      },
-      {
-        "club": "Villarreal",
-        "goals": 14,
-        "appearances": 190
+        "goals": 17,
+        "appearances": 122
       }
     ],
     "nationality": "Spain"
@@ -11614,13 +11604,13 @@
     "clubStats": [
       {
         "club": "Newcastle United",
-        "goals": 6,
-        "appearances": 120
+        "goals": 11,
+        "appearances": 118
       },
       {
         "club": "Tottenham Hotspur",
-        "goals": 5,
-        "appearances": 120
+        "goals": 3,
+        "appearances": 78
       },
       {
         "club": "Watford",
@@ -11757,13 +11747,13 @@
     "clubStats": [
       {
         "club": "Southampton",
-        "goals": 56,
-        "appearances": 135
+        "goals": 21,
+        "appearances": 54
       },
       {
         "club": "Liverpool",
-        "goals": 71,
-        "appearances": 165
+        "goals": 79,
+        "appearances": 151
       }
     ],
     "nationality": "Senegal"
@@ -11775,12 +11765,12 @@
       {
         "club": "Southampton",
         "goals": 1,
-        "appearances": 124
+        "appearances": 117
       },
       {
         "club": "Arsenal",
-        "goals": 1,
-        "appearances": 139
+        "goals": 2,
+        "appearances": 19
       }
     ],
     "nationality": "Portugal"
@@ -12118,29 +12108,29 @@
     "name": "James Milner",
     "clubStats": [
       {
+        "club": "Liverpool",
+        "goals": 6,
+        "appearances": 127
+      },
+      {
         "club": "Leeds United",
-        "goals": 12,
-        "appearances": 128
+        "goals": 5,
+        "appearances": 28
       },
       {
         "club": "Newcastle United",
-        "goals": 12,
-        "appearances": 128
+        "goals": 6,
+        "appearances": 72
       },
       {
         "club": "Aston Villa",
-        "goals": 12,
-        "appearances": 127
+        "goals": 9,
+        "appearances": 95
       },
       {
         "club": "Manchester City",
         "goals": 12,
-        "appearances": 127
-      },
-      {
-        "club": "Liverpool",
-        "goals": 12,
-        "appearances": 146
+        "appearances": 89
       },
       {
         "club": "Brighton and Hove Albion",
@@ -12195,13 +12185,13 @@
     "clubStats": [
       {
         "club": "Liverpool",
-        "goals": 12,
-        "appearances": 307
+        "goals": 27,
+        "appearances": 281
       },
       {
         "club": "Sunderland",
-        "goals": 9,
-        "appearances": 255
+        "goals": 4,
+        "appearances": 60
       },
       {
         "club": "Brentford",
@@ -12531,8 +12521,8 @@
     "clubStats": [
       {
         "club": "Manchester City",
-        "goals": 59,
-        "appearances": 316
+        "goals": 51,
+        "appearances": 211
       }
     ],
     "nationality": "Cote D'Ivoire"
@@ -12638,8 +12628,8 @@
     "clubStats": [
       {
         "club": "Manchester City",
-        "goals": 77,
-        "appearances": 309
+        "goals": 60,
+        "appearances": 281
       }
     ],
     "nationality": "Spain"
@@ -12673,19 +12663,19 @@
     "name": "Raheem Sterling",
     "clubStats": [
       {
-        "club": "Liverpool",
-        "goals": 41,
-        "appearances": 127
+        "club": "Manchester City",
+        "goals": 80,
+        "appearances": 166
       },
       {
-        "club": "Manchester City",
-        "goals": 54,
-        "appearances": 150
+        "club": "Liverpool",
+        "goals": 18,
+        "appearances": 77
       },
       {
         "club": "Chelsea",
-        "goals": 55,
-        "appearances": 169
+        "goals": 14,
+        "appearances": 43
       },
       {
         "club": "Arsenal",
@@ -12701,8 +12691,13 @@
     "clubStats": [
       {
         "club": "Manchester United",
-        "goals": 6,
-        "appearances": 58
+        "goals": 5,
+        "appearances": 24
+      },
+      {
+        "club": "Sunderland",
+        "goals": 0,
+        "appearances": 18
       }
     ],
     "nationality": "Belgium"
@@ -13019,13 +13014,13 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 37,
-        "appearances": 94
+        "goals": 57,
+        "appearances": 115
       },
       {
         "club": "Manchester United",
-        "goals": 37,
-        "appearances": 94
+        "goals": 3,
+        "appearances": 21
       }
     ],
     "nationality": "Chile"
@@ -13036,8 +13031,8 @@
     "clubStats": [
       {
         "club": "Manchester City",
-        "goals": 184,
-        "appearances": 275
+        "goals": 154,
+        "appearances": 228
       }
     ],
     "nationality": "Argentina"
@@ -13366,8 +13361,13 @@
     "clubStats": [
       {
         "club": "Southampton",
-        "goals": 3,
-        "appearances": 294
+        "goals": 4,
+        "appearances": 131
+      },
+      {
+        "club": "Chelsea",
+        "goals": 0,
+        "appearances": 15
       }
     ],
     "nationality": "Spain"
@@ -13461,18 +13461,23 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 3,
-        "appearances": 93
+        "goals": 1,
+        "appearances": 56
+      },
+      {
+        "club": "Stoke City",
+        "goals": 1,
+        "appearances": 32
       },
       {
         "club": "Everton",
         "goals": 2,
-        "appearances": 93
+        "appearances": 29
       },
       {
         "club": "West Ham United",
-        "goals": 8,
-        "appearances": 169
+        "goals": 6,
+        "appearances": 77
       }
     ],
     "nationality": "France"
@@ -13596,9 +13601,14 @@
     "name": "N'Golo Kanté",
     "clubStats": [
       {
+        "club": "Leicester City",
+        "goals": 1,
+        "appearances": 33
+      },
+      {
         "club": "Chelsea",
-        "goals": 10,
-        "appearances": 251
+        "goals": 11,
+        "appearances": 150
       }
     ],
     "nationality": "France"
@@ -13939,19 +13949,24 @@
     "name": "Danny Ings",
     "clubStats": [
       {
-        "club": "Southampton",
-        "goals": 22,
-        "appearances": 96
+        "club": "Liverpool",
+        "goals": 3,
+        "appearances": 6
       },
       {
-        "club": "Liverpool",
-        "goals": 21,
-        "appearances": 95
+        "club": "Southampton",
+        "goals": 25,
+        "appearances": 55
+      },
+      {
+        "club": "Burnley",
+        "goals": 10,
+        "appearances": 35
       },
       {
         "club": "Aston Villa",
-        "goals": 28,
-        "appearances": 116
+        "goals": 7,
+        "appearances": 21
       },
       {
         "club": "West Ham United",
@@ -14066,9 +14081,14 @@
     "name": "Virgil van Dijk",
     "clubStats": [
       {
+        "club": "Southampton",
+        "goals": 4,
+        "appearances": 66
+      },
+      {
         "club": "Liverpool",
-        "goals": 23,
-        "appearances": 404
+        "goals": 20,
+        "appearances": 228
       }
     ],
     "nationality": "Netherlands"
@@ -14236,14 +14256,14 @@
     "name": "Kevin De Bruyne",
     "clubStats": [
       {
-        "club": "Chelsea",
-        "goals": 36,
-        "appearances": 134
+        "club": "Manchester City",
+        "goals": 64,
+        "appearances": 218
       },
       {
-        "club": "Manchester City",
-        "goals": 66,
-        "appearances": 217
+        "club": "Chelsea",
+        "goals": 0,
+        "appearances": 2
       }
     ],
     "nationality": "Belgium"
@@ -14487,13 +14507,23 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 14,
-        "appearances": 58
+        "goals": 8,
+        "appearances": 9
+      },
+      {
+        "club": "Crystal Palace",
+        "goals": 0,
+        "appearances": 1
+      },
+      {
+        "club": "Queens Park Rangers",
+        "goals": 5,
+        "appearances": 15
       },
       {
         "club": "Newcastle United",
         "goals": 14,
-        "appearances": 58
+        "appearances": 24
       }
     ],
     "nationality": "France"
@@ -15352,8 +15382,8 @@
     "clubStats": [
       {
         "club": "Manchester United",
-        "goals": 35,
-        "appearances": 236
+        "goals": 19,
+        "appearances": 90
       },
       {
         "club": "Nottingham Forest",
@@ -16267,34 +16297,34 @@
     "name": "Peter Crouch",
     "clubStats": [
       {
+        "club": "Stoke City",
+        "goals": 45,
+        "appearances": 137
+      },
+      {
         "club": "Aston Villa",
-        "goals": 18,
-        "appearances": 78
+        "goals": 6,
+        "appearances": 20
       },
       {
         "club": "Southampton",
-        "goals": 18,
-        "appearances": 78
+        "goals": 11,
+        "appearances": 18
       },
       {
         "club": "Liverpool",
-        "goals": 18,
-        "appearances": 78
+        "goals": 22,
+        "appearances": 55
       },
       {
         "club": "Portsmouth",
-        "goals": 18,
-        "appearances": 78
+        "goals": 11,
+        "appearances": 38
       },
       {
         "club": "Tottenham Hotspur",
-        "goals": 18,
-        "appearances": 78
-      },
-      {
-        "club": "Stoke City",
-        "goals": 18,
-        "appearances": 78
+        "goals": 12,
+        "appearances": 42
       }
     ],
     "nationality": "England"
@@ -17159,8 +17189,23 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 10,
-        "appearances": 198
+        "goals": 7,
+        "appearances": 92
+      },
+      {
+        "club": "Bournemouth",
+        "goals": 0,
+        "appearances": 22
+      },
+      {
+        "club": "West Ham United",
+        "goals": 0,
+        "appearances": 6
+      },
+      {
+        "club": "Bolton Wanderers",
+        "goals": 1,
+        "appearances": 13
       }
     ],
     "nationality": "England"
@@ -17282,28 +17327,28 @@
     "clubStats": [
       {
         "club": "Leicester City",
-        "goals": 22,
-        "appearances": 104
+        "goals": 33,
+        "appearances": 123
       },
       {
         "club": "Liverpool",
-        "goals": 22,
-        "appearances": 103
+        "goals": 39,
+        "appearances": 118
       },
       {
         "club": "Birmingham City",
-        "goals": 22,
-        "appearances": 103
+        "goals": 14,
+        "appearances": 68
       },
       {
         "club": "Wigan Athletic",
-        "goals": 22,
-        "appearances": 103
+        "goals": 15,
+        "appearances": 80
       },
       {
         "club": "Aston Villa",
-        "goals": 22,
-        "appearances": 103
+        "goals": 9,
+        "appearances": 56
       }
     ],
     "nationality": "England"
@@ -17562,8 +17607,8 @@
     "clubStats": [
       {
         "club": "Manchester United",
-        "goals": 62,
-        "appearances": 265
+        "goals": 60,
+        "appearances": 237
       }
     ],
     "nationality": "England"
@@ -18168,8 +18213,8 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 87,
-        "appearances": 315
+        "goals": 82,
+        "appearances": 253
       }
     ],
     "nationality": "Netherlands"
@@ -19141,8 +19186,8 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 20,
-        "appearances": 377
+        "goals": 16,
+        "appearances": 183
       },
       {
         "club": "Sunderland",
@@ -19226,8 +19271,8 @@
     "clubStats": [
       {
         "club": "Manchester United",
-        "goals": 33,
-        "appearances": 241
+        "goals": 19,
+        "appearances": 116
       }
     ],
     "nationality": "France"
@@ -19848,19 +19893,19 @@
     "name": "Harry Maguire",
     "clubStats": [
       {
-        "club": "Manchester United",
-        "goals": 6,
-        "appearances": 175
+        "club": "Hull City",
+        "goals": 2,
+        "appearances": 25
       },
       {
         "club": "Leicester City",
-        "goals": 2,
-        "appearances": 101
+        "goals": 5,
+        "appearances": 69
       },
       {
-        "club": "Sheffield United",
-        "goals": 1,
-        "appearances": 101
+        "club": "Manchester United",
+        "goals": 5,
+        "appearances": 112
       }
     ],
     "nationality": "England"
@@ -19905,13 +19950,8 @@
     "clubStats": [
       {
         "club": "Manchester City",
-        "goals": 20,
+        "goals": 25,
         "appearances": 68
-      },
-      {
-        "club": "Chelsea",
-        "goals": 19,
-        "appearances": 67
       }
     ],
     "nationality": "Germany"
@@ -20431,8 +20471,8 @@
     "clubStats": [
       {
         "club": "Liverpool",
-        "goals": 15,
-        "appearances": 361
+        "goals": 16,
+        "appearances": 196
       }
     ],
     "nationality": "England"
@@ -20524,14 +20564,9 @@
     "name": "Gabriel Jesus",
     "clubStats": [
       {
-        "club": "Arsenal",
-        "goals": 30,
-        "appearances": 90
-      },
-      {
         "club": "Manchester City",
-        "goals": 30,
-        "appearances": 90
+        "goals": 39,
+        "appearances": 56
       }
     ],
     "nationality": "Brazil"
@@ -20737,8 +20772,13 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 21,
-        "appearances": 73
+        "goals": 8,
+        "appearances": 5
+      },
+      {
+        "club": "Crystal Palace",
+        "goals": 5,
+        "appearances": 9
       }
     ],
     "nationality": "Belgium"
@@ -20766,8 +20806,8 @@
     "clubStats": [
       {
         "club": "Manchester United",
-        "goals": 1,
-        "appearances": 83
+        "goals": 0,
+        "appearances": 12
       },
       {
         "club": "Ipswich Town",
@@ -20993,8 +21033,8 @@
     "clubStats": [
       {
         "club": "Manchester United",
-        "goals": 16,
-        "appearances": 246
+        "goals": 15,
+        "appearances": 97
       }
     ],
     "nationality": "Scotland"
@@ -22433,18 +22473,18 @@
     "clubStats": [
       {
         "club": "West Ham United",
-        "goals": 59,
-        "appearances": 203
+        "goals": 22,
+        "appearances": 132
       },
       {
         "club": "Chelsea",
-        "goals": 59,
-        "appearances": 203
+        "goals": 106,
+        "appearances": 404
       },
       {
         "club": "Manchester City",
-        "goals": 59,
-        "appearances": 203
+        "goals": 6,
+        "appearances": 10
       }
     ],
     "nationality": "England"
@@ -23393,13 +23433,13 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 17,
-        "appearances": 154
+        "goals": 28,
+        "appearances": 272
       },
       {
         "club": "Manchester City",
-        "goals": 16,
-        "appearances": 153
+        "goals": 3,
+        "appearances": 12
       }
     ],
     "nationality": "France"
@@ -23818,8 +23858,8 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 59,
-        "appearances": 229
+        "goals": 58,
+        "appearances": 185
       }
     ],
     "nationality": "Italy"
@@ -24205,8 +24245,8 @@
     "clubStats": [
       {
         "club": "Liverpool",
-        "goals": 5,
-        "appearances": 508
+        "goals": 3,
+        "appearances": 484
       }
     ],
     "nationality": "England"
@@ -24336,22 +24376,22 @@
       {
         "club": "West Ham United",
         "goals": 2,
-        "appearances": 126
+        "appearances": 122
       },
       {
         "club": "Leeds United",
         "goals": 2,
-        "appearances": 126
+        "appearances": 54
       },
       {
         "club": "Manchester United",
-        "goals": 2,
-        "appearances": 126
+        "goals": 7,
+        "appearances": 305
       },
       {
         "club": "Queens Park Rangers",
-        "goals": 2,
-        "appearances": 126
+        "goals": 0,
+        "appearances": 11
       }
     ],
     "nationality": "England"
@@ -24781,23 +24821,23 @@
     "clubStats": [
       {
         "club": "Liverpool",
-        "goals": 38,
-        "appearances": 82
+        "goals": 107,
+        "appearances": 193
       },
       {
         "club": "Newcastle United",
-        "goals": 38,
-        "appearances": 82
+        "goals": 23,
+        "appearances": 58
       },
       {
         "club": "Manchester United",
-        "goals": 37,
-        "appearances": 81
+        "goals": 5,
+        "appearances": 6
       },
       {
         "club": "Stoke City",
-        "goals": 37,
-        "appearances": 81
+        "goals": 1,
+        "appearances": 0
       }
     ],
     "nationality": "England"
@@ -25171,23 +25211,23 @@
     "clubStats": [
       {
         "club": "Leeds United",
-        "goals": 32,
-        "appearances": 72
+        "goals": 33,
+        "appearances": 66
       },
       {
         "club": "Chelsea",
-        "goals": 32,
-        "appearances": 72
+        "goals": 57,
+        "appearances": 119
       },
       {
         "club": "Middlesbrough",
-        "goals": 32,
-        "appearances": 72
+        "goals": 21,
+        "appearances": 48
       },
       {
         "club": "Charlton Athletic",
-        "goals": 31,
-        "appearances": 72
+        "goals": 2,
+        "appearances": 11
       }
     ],
     "nationality": "Netherlands"
@@ -25962,8 +26002,8 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 1,
-        "appearances": 125
+        "goals": 2,
+        "appearances": 67
       }
     ],
     "nationality": "Bosnia And Herzegovina"
@@ -26034,8 +26074,8 @@
     "clubStats": [
       {
         "club": "Brighton and Hove Albion",
-        "goals": 12,
-        "appearances": 533
+        "goals": 11,
+        "appearances": 230
       }
     ],
     "nationality": "England"
@@ -26169,13 +26209,8 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 7,
-        "appearances": 136
-      },
-      {
-        "club": "Real Madrid",
-        "goals": 4,
-        "appearances": 102
+        "goals": 8,
+        "appearances": 111
       }
     ],
     "nationality": "Germany"
@@ -26497,14 +26532,14 @@
     "name": "Mohamed Salah",
     "clubStats": [
       {
-        "club": "Chelsea",
-        "goals": 82,
-        "appearances": 135
+        "club": "Liverpool",
+        "goals": 155,
+        "appearances": 237
       },
       {
-        "club": "Liverpool",
-        "goals": 171,
-        "appearances": 267
+        "club": "Chelsea",
+        "goals": 2,
+        "appearances": 6
       }
     ],
     "nationality": "Egypt"
@@ -26645,8 +26680,8 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 51,
-        "appearances": 135
+        "goals": 16,
+        "appearances": 35
       }
     ],
     "nationality": "Spain"
@@ -26682,12 +26717,12 @@
       {
         "club": "West Ham United",
         "goals": 8,
-        "appearances": 156
+        "appearances": 159
       },
       {
         "club": "Arsenal",
-        "goals": 13,
-        "appearances": 151
+        "goals": 11,
+        "appearances": 67
       }
     ],
     "nationality": "England"
@@ -27273,24 +27308,14 @@
     "name": "Dominic Solanke",
     "clubStats": [
       {
-        "club": "Bournemouth",
-        "goals": 36,
-        "appearances": 113
-      },
-      {
         "club": "Liverpool",
-        "goals": 11,
-        "appearances": 44
+        "goals": 1,
+        "appearances": 5
       },
       {
-        "club": "Vitesse",
-        "goals": 11,
-        "appearances": 44
-      },
-      {
-        "club": "Chelsea",
-        "goals": 10,
-        "appearances": 43
+        "club": "Bournemouth",
+        "goals": 28,
+        "appearances": 88
       }
     ],
     "nationality": "England"
@@ -27842,8 +27867,8 @@
     "clubStats": [
       {
         "club": "Leicester City",
-        "goals": 2,
-        "appearances": 120
+        "goals": 1,
+        "appearances": 26
       }
     ],
     "nationality": "England"
@@ -27912,33 +27937,33 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 21,
-        "appearances": 61
+        "goals": 23,
+        "appearances": 50
       },
       {
         "club": "Liverpool",
-        "goals": 21,
-        "appearances": 61
+        "goals": 4,
+        "appearances": 13
       },
       {
         "club": "Manchester City",
-        "goals": 21,
-        "appearances": 61
+        "goals": 30,
+        "appearances": 87
       },
       {
         "club": "Bolton Wanderers",
         "goals": 21,
-        "appearances": 61
+        "appearances": 53
       },
       {
         "club": "Chelsea",
-        "goals": 21,
-        "appearances": 60
+        "goals": 38,
+        "appearances": 104
       },
       {
         "club": "West Bromwich Albion",
-        "goals": 20,
-        "appearances": 60
+        "goals": 2,
+        "appearances": 11
       }
     ],
     "nationality": "France"
@@ -30256,8 +30281,8 @@
     "clubStats": [
       {
         "club": "Liverpool",
-        "goals": 120,
-        "appearances": 504
+        "goals": 88,
+        "appearances": 466
       }
     ],
     "nationality": "England"
@@ -31638,8 +31663,8 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 175,
-        "appearances": 258
+        "goals": 152,
+        "appearances": 235
       }
     ],
     "nationality": "France"
@@ -31715,33 +31740,33 @@
     "clubStats": [
       {
         "club": "Coventry City",
-        "goals": 21,
-        "appearances": 59
+        "goals": 12,
+        "appearances": 31
       },
       {
         "club": "Leeds United",
-        "goals": 21,
-        "appearances": 58
+        "goals": 12,
+        "appearances": 28
       },
       {
         "club": "Tottenham Hotspur",
-        "goals": 21,
-        "appearances": 58
+        "goals": 75,
+        "appearances": 189
       },
       {
         "club": "Liverpool",
-        "goals": 21,
-        "appearances": 58
+        "goals": 5,
+        "appearances": 16
       },
       {
         "club": "West Ham United",
-        "goals": 21,
-        "appearances": 58
+        "goals": 2,
+        "appearances": 5
       },
       {
         "club": "Aston Villa",
-        "goals": 21,
-        "appearances": 58
+        "goals": 3,
+        "appearances": 5
       }
     ],
     "nationality": "Ireland"
@@ -33007,13 +33032,13 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 0,
-        "appearances": 193
+        "goals": 8,
+        "appearances": 151
       },
       {
         "club": "Chelsea",
-        "goals": 0,
-        "appearances": 192
+        "goals": 7,
+        "appearances": 221
       }
     ],
     "nationality": "England"
@@ -34269,8 +34294,8 @@
     "clubStats": [
       {
         "club": "Newcastle United",
-        "goals": 42,
-        "appearances": 234
+        "goals": 38,
+        "appearances": 156
       }
     ],
     "nationality": "Nigeria"
@@ -35206,13 +35231,18 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 14,
-        "appearances": 114
+        "goals": 12,
+        "appearances": 147
       },
       {
         "club": "Arsenal",
-        "goals": 14,
-        "appearances": 113
+        "goals": 12,
+        "appearances": 101
+      },
+      {
+        "club": "Tottenham Hotspur",
+        "goals": 1,
+        "appearances": 57
       }
     ],
     "nationality": "France"
@@ -35626,33 +35656,33 @@
     "clubStats": [
       {
         "club": "Ipswich Town",
-        "goals": 18,
-        "appearances": 46
+        "goals": 1,
+        "appearances": 2
       },
       {
         "club": "Charlton Athletic",
-        "goals": 18,
-        "appearances": 46
+        "goals": 25,
+        "appearances": 68
       },
       {
         "club": "Tottenham Hotspur",
-        "goals": 18,
-        "appearances": 46
+        "goals": 17,
+        "appearances": 32
       },
       {
         "club": "Sunderland",
-        "goals": 18,
-        "appearances": 46
+        "goals": 24,
+        "appearances": 58
       },
       {
         "club": "Aston Villa",
-        "goals": 17,
-        "appearances": 46
+        "goals": 19,
+        "appearances": 45
       },
       {
         "club": "Fulham",
-        "goals": 17,
-        "appearances": 46
+        "goals": 3,
+        "appearances": 11
       }
     ],
     "nationality": "England"
@@ -35755,8 +35785,8 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 1,
-        "appearances": 79
+        "goals": 0,
+        "appearances": 42
       }
     ],
     "nationality": "France"
@@ -36081,13 +36111,8 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 5,
-        "appearances": 141
-      },
-      {
-        "club": "Arsenal",
-        "goals": 5,
-        "appearances": 140
+        "goals": 2,
+        "appearances": 64
       }
     ],
     "nationality": "Italy"
@@ -36127,8 +36152,8 @@
     "clubStats": [
       {
         "club": "Liverpool",
-        "goals": 6,
-        "appearances": 133
+        "goals": 7,
+        "appearances": 41
       }
     ],
     "nationality": "Guinea"
@@ -36216,13 +36241,13 @@
     "clubStats": [
       {
         "club": "Leicester City",
-        "goals": 36,
-        "appearances": 122
+        "goals": 34,
+        "appearances": 119
       },
       {
         "club": "Tottenham Hotspur",
-        "goals": 26,
-        "appearances": 111
+        "goals": 13,
+        "appearances": 44
       }
     ],
     "nationality": "England"
@@ -36339,8 +36364,8 @@
     "clubStats": [
       {
         "club": "Wolverhampton Wanderers",
-        "goals": 43,
-        "appearances": 186
+        "goals": 30,
+        "appearances": 112
       },
       {
         "club": "Fulham",
@@ -36373,8 +36398,8 @@
     "clubStats": [
       {
         "club": "Wolverhampton Wanderers",
-        "goals": 5,
-        "appearances": 288
+        "goals": 4,
+        "appearances": 113
       },
       {
         "club": "Everton",
@@ -36973,8 +36998,8 @@
     "clubStats": [
       {
         "club": "Liverpool",
-        "goals": 9,
-        "appearances": 239
+        "goals": 3,
+        "appearances": 43
       }
     ],
     "nationality": "Brazil"
@@ -37280,7 +37305,7 @@
       {
         "club": "Newcastle United",
         "goals": 10,
-        "appearances": 258
+        "appearances": 105
       },
       {
         "club": "Leeds United",
@@ -37354,8 +37379,8 @@
     "clubStats": [
       {
         "club": "Leicester City",
-        "goals": 28,
-        "appearances": 253
+        "goals": 15,
+        "appearances": 100
       },
       {
         "club": "Aston Villa",
@@ -37400,8 +37425,8 @@
     "clubStats": [
       {
         "club": "Newcastle United",
-        "goals": 11,
-        "appearances": 181
+        "goals": 5,
+        "appearances": 63
       }
     ],
     "nationality": "Paraguay"
@@ -37477,8 +37502,8 @@
     "clubStats": [
       {
         "club": "Manchester City",
-        "goals": 114,
-        "appearances": 296
+        "goals": 52,
+        "appearances": 107
       }
     ],
     "nationality": "England"
@@ -39745,8 +39770,8 @@
     "clubStats": [
       {
         "club": "Manchester United",
-        "goals": 103,
-        "appearances": 236
+        "goals": 73,
+        "appearances": 157
       }
     ],
     "nationality": "Portugal"
@@ -41399,13 +41424,13 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 27,
-        "appearances": 142
+        "goals": 21,
+        "appearances": 76
       },
       {
         "club": "Manchester United",
-        "goals": 14,
-        "appearances": 109
+        "goals": 2,
+        "appearances": 12
       }
     ],
     "nationality": "England"
@@ -41416,8 +41441,8 @@
     "clubStats": [
       {
         "club": "Newcastle United",
-        "goals": 11,
-        "appearances": 155
+        "goals": 2,
+        "appearances": 32
       }
     ],
     "nationality": "Brazil"
@@ -41469,13 +41494,13 @@
     "clubStats": [
       {
         "club": "Brighton and Hove Albion",
-        "goals": 26,
-        "appearances": 89
+        "goals": 13,
+        "appearances": 53
       },
       {
         "club": "Arsenal",
-        "goals": 46,
-        "appearances": 128
+        "goals": 28,
+        "appearances": 71
       }
     ],
     "nationality": "Belgium"
@@ -41816,8 +41841,8 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 94,
-        "appearances": 304
+        "goals": 48,
+        "appearances": 139
       }
     ],
     "nationality": "England"
@@ -41864,8 +41889,8 @@
     "clubStats": [
       {
         "club": "Wolverhampton Wanderers",
-        "goals": 13,
-        "appearances": 79
+        "goals": 3,
+        "appearances": 9
       }
     ],
     "nationality": "Portugal"
@@ -41905,13 +41930,8 @@
     "clubStats": [
       {
         "club": "Manchester City",
-        "goals": 6,
-        "appearances": 105
-      },
-      {
-        "club": "Bayern Munich",
-        "goals": 4,
-        "appearances": 90
+        "goals": 2,
+        "appearances": 27
       }
     ],
     "nationality": "Portugal"
@@ -41970,8 +41990,8 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 2,
-        "appearances": 189
+        "goals": 3,
+        "appearances": 45
       }
     ],
     "nationality": "Scotland"
@@ -42023,8 +42043,8 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 13,
-        "appearances": 183
+        "goals": 7,
+        "appearances": 67
       }
     ],
     "nationality": "England"
@@ -42392,8 +42412,8 @@
     "clubStats": [
       {
         "club": "Manchester United",
-        "goals": 55,
-        "appearances": 182
+        "goals": 4,
+        "appearances": 14
       }
     ],
     "nationality": "Portugal"
@@ -42672,8 +42692,8 @@
     "clubStats": [
       {
         "club": "Wolverhampton Wanderers",
-        "goals": 13,
-        "appearances": 120
+        "goals": 1,
+        "appearances": 3
       }
     ],
     "nationality": "Portugal"
@@ -43277,8 +43297,8 @@
     "clubStats": [
       {
         "club": "Chelsea",
-        "goals": 104,
-        "appearances": 254
+        "goals": 100,
+        "appearances": 187
       }
     ],
     "nationality": "Cote D'Ivoire"
@@ -44143,13 +44163,13 @@
     "clubStats": [
       {
         "club": "Arsenal",
-        "goals": 72,
-        "appearances": 140
+        "goals": 87,
+        "appearances": 149
       },
       {
         "club": "Manchester United",
-        "goals": 72,
-        "appearances": 140
+        "goals": 42,
+        "appearances": 78
       }
     ],
     "nationality": "Netherlands"
